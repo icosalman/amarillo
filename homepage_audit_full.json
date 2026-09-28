@@ -1,0 +1,364 @@
+{
+  "technical": {
+    "status": 200,
+    "ttfbMs": 1428,
+    "htmlSizeKb": "160.99",
+    "litespeedCache": "hit",
+    "server": "LiteSpeed"
+  },
+  "meta": {
+    "title": "Roofing Contractor in Amarillo Tx | Trusted Local Roofers",
+    "titleLength": 57,
+    "metaDesc": "Roofing Contractor in Amarillo, TX: We offer expert roof repairs, replacement & storm damage restoration. Fast, local & reliable.",
+    "metaDescLength": 129,
+    "canonical": "https://amarilloroofingcontractor.com/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogTitle": "Roofing Contractor in Amarillo Tx | Trusted Local Roofers",
+    "ogDesc": "Roofing Contractor in Amarillo, TX: We offer expert roof repairs, replacement & storm damage restoration. Fast, local & reliable.",
+    "ogImage": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Flat-Roof.jpg"
+  },
+  "headings": {
+    "h1s": [
+      "Roofing Contractor in Amarillo TX — Free Estimates & 24/7 Emergency Response"
+    ],
+    "h2Count": 20,
+    "h2s": [
+      "Get Your Free Estimate Today",
+      "Understanding Roofing in the Texas Panhandle",
+      "Why Homeowners and Businesses Choose Local Roofing Experts",
+      "Our Proven Roofing Process",
+      "Request a Free Roof Inspection today",
+      "Common Roofing Problems in Amarillo",
+      "Our Roofing Services for Amarillo Properties",
+      "Residential Roofing Services",
+      "Commercial Roofing Solutions",
+      "Storm Damage Repair and Restoration",
+      "Gutter and Drainage Systems",
+      "Siding Services for Exterior Protection",
+      "Serving Amarillo, Canyon, Hereford, Bushland & Nearby Areas",
+      "Roofing Materials Built for Amarillo Weather",
+      "Proactive Maintenance Tips from Local Experts",
+      "Looking for a Dependable Roofing Contractor in Amarillo TX?",
+      "FAQ: Everything You Need to Know About Amarillo Roofing",
+      "Quick Links",
+      "Services",
+      "Our Address"
+    ],
+    "h3Count": 22,
+    "h3Sample": [
+      "Built for High Plains Conditions",
+      "Knowledge of Local Materials",
+      "Precision Installation",
+      "Fast and Reliable Response",
+      "Solutions Built for Your Property",
+      "Step 1: Inspection",
+      "Step 2: Clear Plan",
+      "Step 3: Professional Work",
+      "Step 4: Final Check",
+      "Weather-Related Wear"
+    ]
+  },
+  "schemas": {
+    "count": 2,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://amarilloroofingcontractor.com/",
+            "url": "https://amarilloroofingcontractor.com/",
+            "name": "Roofing Contractor in Amarillo Tx | Trusted Local Roofers",
+            "isPartOf": {
+              "@id": "https://amarilloroofingcontractor.com/#website"
+            },
+            "about": {
+              "@id": "https://amarilloroofingcontractor.com/#/schema/person/886e9c076ad4557989d396f5e261c6e8"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://amarilloroofingcontractor.com/#primaryimage"
+            },
+            "image": {
+              "@id": "https://amarilloroofingcontractor.com/#primaryimage"
+            },
+            "thumbnailUrl": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Flat-Roof.jpg",
+            "datePublished": "2025-12-03T06:20:33+00:00",
+            "dateModified": "2026-09-27T05:58:20+00:00",
+            "description": "Roofing Contractor in Amarillo, TX: We offer expert roof repairs, replacement & storm damage restoration. Fast, local & reliable.",
+            "breadcrumb": {
+              "@id": "https://amarilloroofingcontractor.com/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://amarilloroofingcontractor.com/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://amarilloroofingcontractor.com/#primaryimage",
+            "url": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Flat-Roof.jpg",
+            "contentUrl": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Flat-Roof.jpg",
+            "width": 500,
+            "height": 333
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://amarilloroofingcontractor.com/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://amarilloroofingcontractor.com/#website",
+            "url": "https://amarilloroofingcontractor.com/",
+            "name": "Amarillo Roofing Contractor",
+            "description": "Reliable Roofing & Exterior Services in Amarillo, TX",
+            "publisher": {
+              "@id": "https://amarilloroofingcontractor.com/#/schema/person/886e9c076ad4557989d396f5e261c6e8"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://amarilloroofingcontractor.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": [
+              "Person",
+              "Organization"
+            ],
+            "@id": "https://amarilloroofingcontractor.com/#/schema/person/886e9c076ad4557989d396f5e261c6e8",
+            "name": "Amarillo Roofing Contractor",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Logo.png",
+              "url": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Logo.png",
+              "contentUrl": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Logo.png",
+              "width": 1536,
+              "height": 1024,
+              "caption": "Amarillo Roofing Contractor"
+            },
+            "logo": {
+              "@id": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Logo.png"
+            },
+            "sameAs": [
+              "https://amarilloroofingcontractor.com"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "RoofingContractor",
+            "@id": "https://amarilloroofingcontractor.com/#roofingcontractor",
+            "name": "Amarillo Roofing Contractor",
+            "alternateName": "Amarillo Roofing & Exterior Services",
+            "url": "https://amarilloroofingcontractor.com/",
+            "logo": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Logo.png",
+            "image": "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Flat-Roof.jpg",
+            "telephone": "(806) 699-8464",
+            "priceRange": "$$",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Amarillo",
+              "addressRegion": "TX",
+              "postalCode": "79101",
+              "addressCountry": "US"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 35.221997,
+              "longitude": -101.831297
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday",
+                  "Saturday"
+                ],
+                "opens": "08:00",
+                "closes": "19:00"
+              }
+            ],
+            "areaServed": [
+              {
+                "@type": "City",
+                "name": "Amarillo"
+              },
+              {
+                "@type": "City",
+                "name": "Canyon"
+              },
+              {
+                "@type": "City",
+                "name": "Hereford"
+              },
+              {
+                "@type": "City",
+                "name": "Bushland"
+              },
+              {
+                "@type": "City",
+                "name": "Borger"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "Potter County"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "Randall County"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "Hutchinson County"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://amarilloroofingcontractor.com/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do I know if I need a repair or replacement?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on damage and age. Small issues require simple repair, while large or repeated damage typically requires full roof replacement."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do storms always cause visible damage?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Many issues like shingle bruising and micro-fractures are hidden from ground view. A professional roof inspection is always recommended."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How often should I inspect my roof?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "At least twice a year (in spring and fall), and also immediately after major hail or wind storms."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can roofing improve energy efficiency?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Proper attic insulation and reflective materials like TPO or metal reduce heat transfer and lower cooling bills."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you offer free roof inspections in Amarillo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We offer complete, obligation-free roof inspections to identify problems early and prevent costly structural damage."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "links": {
+    "totalInternal": 64,
+    "uniqueInternalUrls": [
+      "https://amarilloroofingcontractor.com/",
+      "https://amarilloroofingcontractor.com/residential-roofing/",
+      "https://amarilloroofingcontractor.com/commercial-roofing/",
+      "https://amarilloroofingcontractor.com/storm-damage-roofing/",
+      "https://amarilloroofingcontractor.com/gutter-installation/",
+      "https://amarilloroofingcontractor.com/siding/",
+      "https://amarilloroofingcontractor.com/about-us/",
+      "https://amarilloroofingcontractor.com/canyon-tx-roofing/",
+      "https://amarilloroofingcontractor.com/hereford-tx/",
+      "https://amarilloroofingcontractor.com/bushland-tx-roofing/",
+      "https://amarilloroofingcontractor.com/borger-tx-roofing/",
+      "https://amarilloroofingcontractor.com/blog/",
+      "https://amarilloroofingcontractor.com/2026/09/27/hail-damage-roof-repair-amarillo-guide/",
+      "https://amarilloroofingcontractor.com/contact/",
+      "https://amarilloroofingcontractor.com/gutter-downspout/"
+    ],
+    "externalLinksCount": 0,
+    "telLinksCount": 4,
+    "telLinksSample": [
+      {
+        "href": "tel:8066998464",
+        "text": "Call (806) 699-8464"
+      },
+      {
+        "href": "tel:8066998464",
+        "text": "Call Now (806) 699-8464"
+      },
+      {
+        "href": "tel:8066998464",
+        "text": "CALL US (806) 699-8464"
+      },
+      {
+        "href": "tel:8066998464",
+        "text": "CALL (806) 699-8464 — FREE INSPECTION"
+      }
+    ],
+    "mailLinksCount": 0,
+    "deadHashLinksCount": 8
+  },
+  "images": {
+    "totalRealImages": 0,
+    "missingAltCount": 0,
+    "missingAltList": [],
+    "sampleImages": []
+  },
+  "content": {
+    "wordCount": 1626,
+    "keywordCounts": {
+      "amarillo": 26,
+      "roofing": 50,
+      "contractor": 10,
+      "repair": 13,
+      "inspection": 15
+    }
+  },
+  "localSeo": {
+    "phonesFound": [
+      "(806) 699-8464"
+    ],
+    "emailsFound": [
+      "info@amarilloroofingcontractor.com"
+    ],
+    "hasMapEmbed": false
+  }
+}
