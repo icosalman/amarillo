@@ -1,0 +1,512 @@
+[
+  {
+    "url": "https://amarilloroofingcontractor.com/",
+    "status": 200,
+    "ttfbMs": 320,
+    "title": "Roofing Contractor in Amarillo Tx | Trusted Local Roofers",
+    "titleLen": 57,
+    "description": "MISSING",
+    "descLen": 7,
+    "canonical": "MISSING",
+    "canonicalMatch": false,
+    "robotsMeta": "DEFAULT",
+    "h1Count": 1,
+    "h1s": [
+      "Roofing Contractor in Amarillo TX — Free Estimates & 24/7 Emergency Response"
+    ],
+    "h2Count": 20,
+    "h2sSample": [
+      "Get Your Free Estimate Today",
+      "Understanding Roofing in the Texas Panhandle",
+      "Why Homeowners and Businesses Choose Local Roofing Experts",
+      "Our Proven Roofing Process",
+      "Request a Free Roof Inspection today"
+    ],
+    "schemaTypes": [],
+    "totalImages": 6,
+    "missingAlt": 3,
+    "sampleMissing": [
+      "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=",
+      "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=",
+      "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs="
+    ],
+    "wordCount": 1626
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/blog/",
+    "status": 200,
+    "ttfbMs": 1918,
+    "title": "Blog - Amarillo Roofing Contractor",
+    "titleLen": 34,
+    "description": "MISSING",
+    "descLen": 7,
+    "canonical": "https://amarilloroofingcontractor.com/blog/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "Blog"
+    ],
+    "h2Count": 3,
+    "h2sSample": [
+      "Quick Links",
+      "Services",
+      "Our Address"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 176
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/contact/",
+    "status": 200,
+    "ttfbMs": 1911,
+    "title": "Contact - Amarillo Roofing Contractor",
+    "titleLen": 37,
+    "description": "MISSING",
+    "descLen": 7,
+    "canonical": "https://amarilloroofingcontractor.com/contact/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 0,
+    "h1s": [],
+    "h2Count": 12,
+    "h2sSample": [
+      "Add Your Heading Text Here",
+      "Request a Quote From  Amarillo Roofing Contractor",
+      "Alternate METHODS",
+      "For ImmediateASSISTANCE CALL",
+      "Amarillo Roofing(806) 699-8464"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 245
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/about-us/",
+    "status": 200,
+    "ttfbMs": 1924,
+    "title": "About Us - Amarillo Roofing Contractor",
+    "titleLen": 38,
+    "description": "MISSING",
+    "descLen": 7,
+    "canonical": "https://amarilloroofingcontractor.com/about-us/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "Trusted Roofing, Siding &amp; Exterior Experts in Amarillo, TX"
+    ],
+    "h2Count": 12,
+    "h2sSample": [
+      "About Us",
+      "Our Mission​",
+      "Local Experience That Makes a Difference",
+      "Comprehensive Roofing &amp; Exterior Services",
+      "Storm Damage &amp; Insurance Claim Assistance"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 945
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/hereford-tx/",
+    "status": 200,
+    "ttfbMs": 2183,
+    "title": "Hereford TX - Amarillo Roofing Contractor",
+    "titleLen": 41,
+    "description": "MISSING",
+    "descLen": 7,
+    "canonical": "https://amarilloroofingcontractor.com/hereford-tx/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "Professional Roofing Contractor in Hereford TX"
+    ],
+    "h2Count": 10,
+    "h2sSample": [
+      "Get Your Free Estimate",
+      "Trusted Roofing Company Serving Hereford &amp; the Texas Panhandle",
+      "Reliable Roofing Services from a Trusted Roofing Contractor in Hereford TX",
+      "Why Hereford Homeowners Choose Our Roofing Company",
+      "Insurance Claims Assistance &amp; Stress-Free Roofing Process"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization",
+      "RoofingContractor",
+      "FAQPage"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 1030
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/residential-roofing/",
+    "status": 200,
+    "ttfbMs": 2287,
+    "title": "Residential Roofing in Amarillo TX | Get a Free Inspection",
+    "titleLen": 58,
+    "description": "Trusted residential roofing in Amarillo TX. We offer expert repairs, replacements, and storm restoration. Schedule your free inspection today.",
+    "descLen": 142,
+    "canonical": "https://amarilloroofingcontractor.com/residential-roofing/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "Residential Roofing in Amarillo TX"
+    ],
+    "h2Count": 13,
+    "h2sSample": [
+      "Get Your Free Residential Roofing Estimate",
+      "Trusted Local Specialists for Amarillo Homeowners",
+      "Why Homeowners Choose Our Roofing Expertise",
+      "Comprehensive Services for Every Homeowner",
+      "Don't Wait Until Damage Gets Worse"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization",
+      "Service",
+      "FAQPage"
+    ],
+    "totalImages": 7,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 1347
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/commercial-roofing/",
+    "status": 200,
+    "ttfbMs": 2173,
+    "title": "Commercial Roofing Amarillo TX – Trusted Experts",
+    "titleLen": 48,
+    "description": "Expert Commercial Roofing Services in Amarillo TX. Roof repair, replacement, energy-efficient coatings, and free inspections for your business",
+    "descLen": 142,
+    "canonical": "https://amarilloroofingcontractor.com/commercial-roofing/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "Commercial Roofing Amarillo TX"
+    ],
+    "h2Count": 19,
+    "h2sSample": [
+      "Request Your Free Inspection",
+      "Understanding Commercial Roofing Systems",
+      "Why Climate Matters in Amarillo",
+      "Common Problems in Commercial Roofs",
+      "Commercial Roof Repair: When Small Fixes Matter"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization",
+      "Service",
+      "FAQPage"
+    ],
+    "totalImages": 8,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 1483
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/storm-damage-roofing/",
+    "status": 200,
+    "ttfbMs": 2989,
+    "title": "Storm Damage Roofing Amarillo | Emergency Roof Repair",
+    "titleLen": 53,
+    "description": "Storm damage roofing in Amarillo TX for hail &amp; wind damage. Fast inspections, expert roof repair &amp; insurance claim support. Call today!",
+    "descLen": 143,
+    "canonical": "https://amarilloroofingcontractor.com/storm-damage-roofing/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "Storm Damage Roofing in Amarillo TX"
+    ],
+    "h2Count": 15,
+    "h2sSample": [
+      "Request Your Free Inspection",
+      "It Hailed at My House! What Do I Do Now?",
+      "Our Expert Storm Damage Roof Repair &amp; Restoration Services",
+      "Why Fast Action Matters",
+      "Our Storm Damage Repair Approach"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization",
+      "Service",
+      "FAQPage"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 1472
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/gutter-installation/",
+    "status": 200,
+    "ttfbMs": 2758,
+    "title": "Gutter Installation Amarillo TX | Expert Gutter &amp; Downspout Service",
+    "titleLen": 71,
+    "description": "Gutter Installation Amarillo TX: Protect your home with seamless gutters &amp; expert downspouts. Reliable, local &amp; affordable. Get a free quote!",
+    "descLen": 149,
+    "canonical": "https://amarilloroofingcontractor.com/gutter-installation/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "Gutter &amp; Downspout in Amarillo TX"
+    ],
+    "h2Count": 31,
+    "h2sSample": [
+      "Request Your Free Inspection",
+      "Our Professional  Services",
+      "Why Proper Gutter Installation Matters in Amarillo",
+      "Foundation Protection and Soil Movement",
+      "Preventing Erosion and Yard Damage"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization",
+      "Service",
+      "FAQPage"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 1633
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/siding/",
+    "status": 200,
+    "ttfbMs": 3670,
+    "title": "Siding - Amarillo Roofing Contractor",
+    "titleLen": 36,
+    "description": "MISSING",
+    "descLen": 7,
+    "canonical": "https://amarilloroofingcontractor.com/siding/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "Professional Siding Services in Amarillo TX"
+    ],
+    "h2Count": 20,
+    "h2sSample": [
+      "Get Your Free Siding Estimate",
+      "Why Siding Matters in Amarillo’s Climate",
+      "Signs Your Siding Needs Attention",
+      "Our Complete Siding Services",
+      "Siding Installation for New Homes"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization",
+      "Service",
+      "FAQPage"
+    ],
+    "totalImages": 8,
+    "missingAlt": 1,
+    "sampleMissing": [
+      "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs="
+    ],
+    "wordCount": 1343
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/canyon-tx-roofing/",
+    "status": 200,
+    "ttfbMs": 1735,
+    "title": "#1 Roofing Contractor in Canyon TX | Roof Repair &amp; Storm Damage",
+    "titleLen": 67,
+    "description": "Trusted roofing contractor in Canyon, TX. We offer 24/7 emergency roof leak repair, storm damage restoration &amp; full roof replacements. Call (806) 699-8464.",
+    "descLen": 159,
+    "canonical": "https://amarilloroofingcontractor.com/canyon-tx-roofing/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "Roofing &amp; Exterior Services in Canyon TX"
+    ],
+    "h2Count": 14,
+    "h2sSample": [
+      "Book Your Free Consultation",
+      "Residential Roofing Services in Canyon TX",
+      "Reliable Commercial Roofing Solutions in Canyon TX",
+      "Canyon’s Trusted Storm Damage Restoration Services",
+      "Professional Gutter &amp; Downspout Services in Canyon TX"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization",
+      "RoofingContractor",
+      "FAQPage"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 2671
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/borger-tx-roofing/",
+    "status": 200,
+    "ttfbMs": 313,
+    "title": "Roofing Contractor in Borger TX | Roof Repair &amp; Replacement",
+    "titleLen": 63,
+    "description": "Reliable roofing contractor in Borger, TX. Fast storm damage repair, commercial flat roofing &amp; residential roof replacement. Call (806) 699-8464 today.",
+    "descLen": 155,
+    "canonical": "https://amarilloroofingcontractor.com/borger-tx-roofing/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 2,
+    "h1s": [
+      "Roofing Contractor in Borger TX — Roof Repair &amp; Replacement",
+      "Roofing Contractor in Borger TX — Roof Repair &amp; Replacement"
+    ],
+    "h2Count": 7,
+    "h2sSample": [
+      "Our Comprehensive Borger Roofing &amp; Exterior Services",
+      "Navigating Borger Roof Insurance Claims",
+      "Why Homeowners in Borger, TX Choose Us",
+      "Schedule Your Free Borger Roof Inspection Today",
+      "Quick Links"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization",
+      "RoofingContractor",
+      "FAQPage"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 647
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/bushland-tx-roofing/",
+    "status": 200,
+    "ttfbMs": 336,
+    "title": "Roofing Contractor in Bushland TX | Emergency Roof Repair",
+    "titleLen": 57,
+    "description": "Expert roofing contractor in Bushland, TX. Prompt hail damage inspections, Class 4 shingle installations &amp; full insurance claim help. Call (806) 699-8464.",
+    "descLen": 158,
+    "canonical": "https://amarilloroofingcontractor.com/bushland-tx-roofing/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 2,
+    "h1s": [
+      "Roofing Contractor in Bushland TX — Roof Repair &amp; Replacement",
+      "Roofing Contractor in Bushland TX — Roof Repair &amp; Replacement"
+    ],
+    "h2Count": 7,
+    "h2sSample": [
+      "Our Bushland, TX Roofing &amp; Exterior Services",
+      "Built for Bushland Weather: Class 4 Impact-Resistant Roofs",
+      "Why Bushland Homeowners Choose Us",
+      "Schedule Your Free Bushland Roof Inspection Today",
+      "Quick Links"
+    ],
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization",
+      "RoofingContractor",
+      "FAQPage"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 583
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/2026/09/27/hail-damage-roof-repair-amarillo-guide/",
+    "status": 200,
+    "ttfbMs": 1985,
+    "title": "How to Handle Roof Hail Damage in Amarillo, TX: Repair &amp; Insurance Claim Guide - Amarillo Roofing Contractor",
+    "titleLen": 112,
+    "description": "Did a recent Texas Panhandle storm hit your roof? Learn how to spot hail damage, navigate Texas insurance claims, and get reliable roof repairs in Amarillo, TX.",
+    "descLen": 160,
+    "canonical": "https://amarilloroofingcontractor.com/2026/09/27/hail-damage-roof-repair-amarillo-guide/",
+    "canonicalMatch": true,
+    "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1Count": 1,
+    "h1s": [
+      "How to Handle Roof Hail Damage in Amarillo, TX: Repair &#038; Insurance Claim Guide"
+    ],
+    "h2Count": 8,
+    "h2sSample": [
+      "Hidden vs. Visible Hail Damage: What Homeowners Often Miss",
+      "Navigating the Texas Roof Insurance Claim Process",
+      "Upgrading to Class 4 Impact-Resistant Shingles",
+      "Need a Professional Storm Damage Inspection in Amarillo, TX?",
+      "Leave a Reply Cancel reply"
+    ],
+    "schemaTypes": [
+      "Article",
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization"
+    ],
+    "totalImages": 2,
+    "missingAlt": 0,
+    "sampleMissing": [],
+    "wordCount": 776
+  }
+]

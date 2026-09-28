@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Amarillo Roofing Contractor - Modern Dynamic Design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #023E8A;
+            --primary-dark: #002554;
+            --secondary: #0b2545;
+            --accent: #EC7505;
+            --accent-hover: #d96800;
+            --accent-light: #fff5eb;
+            --surface: #ffffff;
+            --surface-subtle: #f8fafc;
+            --border: #e2e8f0;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
+            --shadow-subtle: 0 4px 20px rgba(2, 62, 138, 0.06);
+            --shadow-hover: 0 12px 36px rgba(2, 62, 138, 0.14);
+            --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* --- CONTACT HERO SECTION --- */
+        .contact-hero {
+            background: linear-gradient(135deg, #023E8A 0%, #0b2545 100%);
+            color: #ffffff;
+            padding: 60px 20px 75px;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .contact-hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -20%;
+            width: 140%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(236, 117, 5, 0.15) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-container {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .live-status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: #ffbc7d;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 18px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .pulse-dot {
+            width: 10px;
+            height: 10px;
+            background-color: #10b981;
+            border-radius: 50%;
+            box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+            animation: pulseDot 1.8s infinite;
+        }
+
+        @keyframes pulseDot {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { transform: scale(1.1); box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+
+        .contact-hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            color: #ffffff;
+        }
+
+        .contact-hero h1 span {
+            color: #ff9838;
+            background: linear-gradient(90deg, #ff9838, #ffbe76);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .contact-hero p {
+            font-size: clamp(1rem, 1.8vw, 1.15rem);
+            color: #e2e8f0;
+            max-width: 680px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* --- MAIN WRAPPER & GRID --- */
+        .contact-main-wrapper {
+            max-width: 1200px;
+            margin: -40px auto 70px;
+            padding: 0 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.45fr 1fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        @media (max-width: 960px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 28px;
+            }
+        }
+
+        /* --- LEFT COLUMN: DYNAMIC FORM CARD --- */
+        .form-card {
+            background: var(--surface);
+            border-radius: var(--radius-lg);
+            padding: 40px 36px;
+            box-shadow: var(--shadow-subtle);
+            border: 1px solid var(--border);
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .form-card:hover {
+            box-shadow: var(--shadow-hover);
+        }
+
+        .card-header-badge {
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(236, 117, 5, 0.2);
+        }
+
+        .form-card h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .form-card .form-subtitle {
+            font-size: 14.5px;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        /* Interactive Service Selectors Chips */
+        .service-chips-label {
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .service-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        .service-chip {
+            background: #f1f5f9;
+            color: #334155;
+            padding: 8px 14px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1.5px solid transparent;
+            transition: var(--transition);
+            user-select: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .service-chip:hover {
+            background: #e2e8f0;
+            transform: translateY(-1px);
+        }
+
+        .service-chip.active {
+            background: #fff4e8;
+            color: var(--accent);
+            border-color: var(--accent);
+            box-shadow: 0 2px 8px rgba(236, 117, 5, 0.2);
+            font-weight: 700;
+        }
+
+        /* Form Inputs */
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 600px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-bottom: 16px;
+            position: relative;
+        }
+
+        .form-group label {
+            font-size: 13.5px;
+            font-weight: 700;
+            color: #334155;
+        }
+
+        .form-group label .req {
+            color: #e11d48;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            border: 1.5px solid #cbd5e1;
+            font-size: 14.5px;
+            font-family: inherit;
+            color: var(--text-main);
+            background: #ffffff;
+            transition: var(--transition);
+            outline: none;
+        }
+
+        .form-control:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3.5px rgba(236, 117, 5, 0.15);
+        }
+
+        .form-control::placeholder {
+            color: #94a3b8;
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        .submit-btn-wrap {
+            margin-top: 10px;
+        }
+
+        .btn-dynamic-submit {
+            width: 100%;
+            background: linear-gradient(135deg, #EC7505 0%, #ff8c1a 100%);
+            color: #ffffff;
+            border: none;
+            padding: 15px 28px;
+            border-radius: var(--radius-sm);
+            font-size: 16px;
+            font-weight: 800;
+            font-family: 'Open Sans', sans-serif;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(236, 117, 5, 0.38);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-dynamic-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(236, 117, 5, 0.45);
+            background: linear-gradient(135deg, #e06d02 0%, #ff8205 100%);
+        }
+
+        .btn-dynamic-submit:active {
+            transform: translateY(0);
+        }
+
+        .btn-dynamic-submit::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: 0.6s;
+        }
+
+        .btn-dynamic-submit:hover::after {
+            left: 120%;
+        }
+
+        /* Form Trust Assurances */
+        .form-trust-guarantee {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 18px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 12.5px;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .form-trust-guarantee span {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* --- RIGHT COLUMN: DIRECT CONTACT HUBS --- */
+        .contact-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Call Priority Card */
+        .direct-call-card {
+            background: linear-gradient(135deg, #023E8A 0%, #0b2545 100%);
+            color: #ffffff;
+            border-radius: var(--radius-lg);
+            padding: 28px 24px;
+            box-shadow: var(--shadow-subtle);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .direct-call-card::before {
+            content: '';
+            position: absolute;
+            right: -20px;
+            bottom: -20px;
+            width: 140px;
+            height: 140px;
+            background: radial-gradient(circle, rgba(236, 117, 5, 0.28) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .call-card-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #EC7505;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 4px 10px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        .direct-call-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: #ffffff;
+        }
+
+        .direct-call-card p {
+            font-size: 13.5px;
+            color: #cbd5e1;
+            margin-bottom: 18px;
+            line-height: 1.45;
+        }
+
+        .big-phone-btn {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #ffffff;
+            color: #023E8A;
+            padding: 13px 20px;
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 800;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+            transition: var(--transition);
+        }
+
+        .big-phone-btn svg {
+            width: 24px;
+            height: 24px;
+            fill: #EC7505;
+            flex-shrink: 0;
+            transition: var(--transition);
+        }
+
+        .big-phone-btn:hover {
+            transform: scale(1.02);
+            background: #fff8f0;
+            color: #EC7505;
+        }
+
+        .big-phone-btn:hover svg {
+            transform: rotate(15deg);
+        }
+
+        /* Sidebar Info Tiles */
+        .info-tile-card {
+            background: var(--surface);
+            border-radius: var(--radius-md);
+            padding: 22px 20px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-subtle);
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            transition: var(--transition);
+        }
+
+        .info-tile-card:hover {
+            transform: translateY(-2px);
+            border-color: #cbd5e1;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .info-tile-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            background: #eff6ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--primary);
+        }
+
+        .info-tile-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: var(--primary);
+        }
+
+        .info-tile-content h4 {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 4px;
+        }
+
+        .info-tile-content p, .info-tile-content a {
+            font-size: 13.5px;
+            color: var(--text-muted);
+            line-height: 1.4;
+            text-decoration: none;
+        }
+
+        .info-tile-content a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .status-badge-open {
+            display: inline-block;
+            background: #ecfdf5;
+            color: #059669;
+            font-size: 11.5px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 6px;
+            margin-top: 4px;
+        }
+
+        /* Coverage Tags */
+        .coverage-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+
+        .coverage-tag {
+            background: #f1f5f9;
+            color: #475569;
+            font-size: 11.5px;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: 4px;
+        }
+
+        /* Copy Button for Email */
+        .copy-email-btn {
+            background: none;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            font-size: 11.5px;
+            font-weight: 600;
+            padding: 3px 8px;
+            color: #64748b;
+            cursor: pointer;
+            margin-left: 8px;
+            transition: var(--transition);
+        }
+
+        .copy-email-btn:hover {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+
+        /* --- TRUST PROOF BAR --- */
+        .trust-banner-section {
+            background: #ffffff;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+            padding: 28px 30px;
+            margin-top: 35px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .trust-feature {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .trust-feature-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #fff5eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .trust-feature-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #EC7505;
+        }
+
+        .trust-feature h5 {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 2px;
+        }
+
+        .trust-feature p {
+            font-size: 12.5px;
+            color: var(--text-muted);
+            margin: 0;
+            line-height: 1.35;
+        }
+
+        /* --- FAQ ACCORDION SECTION --- */
+        .faq-section {
+            margin-top: 50px;
+            background: #ffffff;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+            padding: 36px 32px;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .faq-section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 6px;
+            text-align: center;
+        }
+
+        .faq-section p.faq-intro {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 26px;
+        }
+
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .faq-item.active {
+            border-color: #cbd5e1;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 16px 20px;
+            background: #f8fafc;
+            border: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 15px;
+            font-weight: 700;
+            color: #1e293b;
+            cursor: pointer;
+            text-align: left;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            background: #f1f5f9;
+            color: var(--primary);
+        }
+
+        .faq-question svg {
+            width: 18px;
+            height: 18px;
+            fill: #64748b;
+            transition: transform 0.25s ease;
+            flex-shrink: 0;
+        }
+
+        .faq-item.active .faq-question svg {
+            transform: rotate(180deg);
+            fill: var(--accent);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s cubic-bezier(0, 1, 0, 1);
+            background: #ffffff;
+        }
+
+        .faq-answer-inner {
+            padding: 16px 20px;
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.6;
+            border-top: 1px solid #f1f5f9;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 400px;
+            transition: max-height 0.35s ease-in-out;
+        }
+
+        /* Toast notification */
+        #contact-toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #023E8A;
+            color: #ffffff;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 600;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+            display: none;
+            z-index: 999999;
+            align-items: center;
+            gap: 8px;
+        }
+
+        #contact-toast.show {
+            display: flex;
+            animation: toastIn 0.3s ease;
+        }
+
+        @keyframes toastIn {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. DYNAMIC HERO SECTION -->
+    <section class="contact-hero">
+        <div class="hero-container">
+            <div class="live-status-pill">
+                <div class="pulse-dot"></div>
+                <span>Emergency Storm Dispatch Available 24/7 in Amarillo</span>
+            </div>
+            <h1>Get In Touch With <span>Amarillo's Roofing Experts</span></h1>
+            <p>Need urgent hail damage inspection or planning a full roof replacement? Fill out the quick form below or call our live local hotline for immediate service.</p>
+        </div>
+    </section>
+
+    <!-- 2. MAIN INTERACTIVE CONTENT GRID -->
+    <main class="contact-main-wrapper">
+        <div class="contact-grid">
+            
+            <!-- LEFT: MODERN DYNAMIC FORM CARD -->
+            <div class="form-card">
+                <span class="card-header-badge">Free Inspection & Estimate</span>
+                <h2>Request Your Free Roof Quote</h2>
+                <p class="form-subtitle">Fill out the details below. Our Amarillo roofing specialists will inspect and respond within 15 minutes.</p>
+
+                <!-- Interactive Service Selector Chips -->
+                <span class="service-chips-label">Select Service Needed:</span>
+                <div class="service-chips" id="service-chips-container">
+                    <div class="service-chip active" data-service="Residential Roofing">🏠 Residential Roofing</div>
+                    <div class="service-chip" data-service="Commercial Roofing">🏢 Commercial Roofing</div>
+                    <div class="service-chip" data-service="Storm Damage Roofing">⛈️ Storm & Hail Damage</div>
+                    <div class="service-chip" data-service="Gutter & Downspout">🌧️ Gutter Installation</div>
+                    <div class="service-chip" data-service="Siding">🛡️ Siding Repair</div>
+                </div>
+
+                <!-- FORM -->
+                <form id="dynamic-contact-form" action="#" method="POST">
+                    <input type="hidden" name="selected_service" id="selected-service-input" value="Residential Roofing">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="c-name">Full Name <span class="req">*</span></label>
+                            <input type="text" id="c-name" name="name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="c-phone">Phone Number <span class="req">*</span></label>
+                            <input type="tel" id="c-phone" name="phone" class="form-control" placeholder="(806) 000-0000" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="c-email">Email Address <span class="req">*</span></label>
+                            <input type="email" id="c-email" name="email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="c-address">Street Address</label>
+                            <input type="text" id="c-address" name="address" class="form-control" placeholder="1234 Main St">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="c-city">City</label>
+                            <input type="text" id="c-city" name="city" class="form-control" placeholder="Amarillo" value="Amarillo">
+                        </div>
+                        <div class="form-group">
+                            <label for="c-zip">Zip Code</label>
+                            <input type="text" id="c-zip" name="zip" class="form-control" placeholder="79101">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="c-message">How Can We Help You?</label>
+                        <textarea id="c-message" name="message" class="form-control" placeholder="Briefly describe your roof condition, leak location, or inspection needs..."></textarea>
+                    </div>
+
+                    <div class="submit-btn-wrap">
+                        <button type="submit" class="btn-dynamic-submit">
+                            <span>Get My Free Roof Estimate Now</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-7.85-1.42 1.42L16.86 11H5v2z"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="form-trust-guarantee">
+                        <span>🔒 100% Privacy Protected</span>
+                        <span>⚡ 15-Minute Fast Response</span>
+                        <span>💰 Zero Obligation & Free</span>
+                    </div>
+                </form>
+            </div>
+
+            <!-- RIGHT: DIRECT CONTACT HUB -->
+            <div class="contact-sidebar">
+                
+                <!-- 24/7 Hotline Priority Card -->
+                <div class="direct-call-card">
+                    <span class="call-card-badge">⚡ Instant Assistance</span>
+                    <h3>Speak Directly With A Roofer</h3>
+                    <p>Have an active roof leak or urgent hail storm damage? Call our Amarillo hotline for immediate dispatch.</p>
+                    
+                    <a href="tel:8066998464" class="big-phone-btn">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                        </svg>
+                        <span>(806) 699-8464</span>
+                    </a>
+                </div>
+
+                <!-- Office Hours & Status -->
+                <div class="info-tile-card">
+                    <div class="info-tile-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/>
+                        </svg>
+                    </div>
+                    <div class="info-tile-content">
+                        <h4>Regular Office Hours</h4>
+                        <p><strong>Monday – Saturday:</strong> 8:00 AM – 7:00 PM</p>
+                        <p><strong>Sunday:</strong> Emergency Service Only</p>
+                        <span class="status-badge-open" id="live-hours-status">● Open Today for Estimates</span>
+                    </div>
+                </div>
+
+                <!-- Direct Email -->
+                <div class="info-tile-card">
+                    <div class="info-tile-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                    </div>
+                    <div class="info-tile-content">
+                        <h4>Email Us Directly</h4>
+                        <p>
+                            <a href="mailto:info@amarilloroofingcontractor.com">info@amarilloroofingcontractor.com</a>
+                            <button type="button" class="copy-email-btn" onclick="copyEmail()">Copy</button>
+                        </p>
+                        <p style="font-size: 12px; margin-top: 4px;">Send plans, drone photos, or claim docs.</p>
+                    </div>
+                </div>
+
+                <!-- Service Coverage Area -->
+                <div class="info-tile-card">
+                    <div class="info-tile-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                        </svg>
+                    </div>
+                    <div class="info-tile-content">
+                        <h4>Service Coverage Area</h4>
+                        <p>Proudly serving Amarillo & entire Texas Panhandle:</p>
+                        <div class="coverage-tags">
+                            <span class="coverage-tag">Amarillo, TX</span>
+                            <span class="coverage-tag">Canyon</span>
+                            <span class="coverage-tag">Hereford</span>
+                            <span class="coverage-tag">Bushland</span>
+                            <span class="coverage-tag">Borger</span>
+                            <span class="coverage-tag">Potter County</span>
+                            <span class="coverage-tag">Randall County</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- 3. TRUST BANNER -->
+        <div class="trust-banner-section">
+            <div class="trust-feature">
+                <div class="trust-feature-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                </div>
+                <div>
+                    <h5>Fully Licensed & Insured</h5>
+                    <p>Protected by comprehensive Texas general liability coverage.</p>
+                </div>
+            </div>
+            <div class="trust-feature">
+                <div class="trust-feature-icon">
+                    <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm4.24 16L12 15.45 7.77 18l1.12-4.81-3.73-3.23 4.92-.42L12 5l1.92 4.53 4.92.42-3.73 3.23L16.23 18z"/></svg>
+                </div>
+                <div>
+                    <h5>100% Free Inspection</h5>
+                    <p>Zero high-pressure sales pitch. Transparent roof analysis report.</p>
+                </div>
+            </div>
+            <div class="trust-feature">
+                <div class="trust-feature-icon">
+                    <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm6 12H6v-1.4c0-2 4-3.1 6-3.1s6 1.1 6 3.1V18z"/></svg>
+                </div>
+                <div>
+                    <h5>Insurance Claim Help</h5>
+                    <p>We work directly with your adjuster to maximize your claim.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. FAQ ACCORDION -->
+        <div class="faq-section">
+            <h3>Frequently Asked Questions</h3>
+            <p class="faq-intro">Common questions before scheduling a roof estimate in Amarillo</p>
+
+            <div class="faq-accordion">
+                <div class="faq-item active">
+                    <button class="faq-question" type="button">
+                        <span>How soon can you come out to inspect my roof?</span>
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            For standard inspections in Amarillo, Canyon, and Bushland, we usually arrive within 24 to 48 hours. If you have an active storm leak or emergency situation, our 24/7 crew can respond within hours or same-day.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span>Do you charge anything for the roof estimate or inspection?</span>
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            No, our 21-point roof inspection and detailed estimates are 100% free of charge with zero obligation to hire us.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span>Can you help me file my hail or wind damage insurance claim?</span>
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Yes! Dealing with insurance adjusters in Texas can be tricky. We provide photographic hail and wind damage documentation and meet your insurance adjuster on-site to ensure all storm damage is properly covered.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span>What roofing materials do you install and repair?</span>
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            We specialize in Class 4 impact-resistant architectural shingles, standing seam metal roofs, TPO/EPDM commercial flat roofs, tile, gutters, and siding.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Toast -->
+    <div id="contact-toast">
+        <span>✓ Email address copied to clipboard!</span>
+    </div>
+
+    <!-- SCRIPT FOR DYNAMIC INTERACTIONS -->
+    <script>
+        // 1. Service Chips Click Handler
+        const chips = document.querySelectorAll('.service-chip');
+        const hiddenInput = document.getElementById('selected-service-input');
+        chips.forEach(chip => {
+            chip.addEventListener('click', () => {
+                chips.forEach(c => c.classList.remove('active'));
+                chip.classList.add('active');
+                if (hiddenInput) {
+                    hiddenInput.value = chip.getAttribute('data-service');
+                }
+            });
+        });
+
+        // 2. FAQ Accordion Click Handler
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                // Close others
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // 3. One-click Email Copy with Toast
+        function copyEmail() {
+            navigator.clipboard.writeText('info@amarilloroofingcontractor.com').then(() => {
+                const toast = document.getElementById('contact-toast');
+                toast.classList.add('show');
+                setTimeout(() => toast.classList.remove('show'), 2500);
+            });
+        }
+    </script>
+</body>
+</html>
