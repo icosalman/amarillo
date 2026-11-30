@@ -1,0 +1,102 @@
+[
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "581e77e",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center;max-width:1180px;margin:0 auto;\"\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"display:inline-block;background:rgba(234,88,12,0.18);border:1px solid rgba(234,88,12,0.45);color:#FED7AA;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px;margin-bottom:12px;\"\u003eOUR NETWORK \u0026amp; QUALITY STANDARDS\u003c/div\u003e\n    \u003ch1 style=\"color:#FFFFFF;font-size:clamp(26px,3.5vw,40px);font-weight:800;line-height:1.18;margin:0 0 14px 0;\"\u003eAbout Amarillo Roofing Contractor\u003c/h1\u003e\n    \u003cp style=\"color:#F1F5F9;font-size:16.5px;line-height:1.6;margin:0 0 20px 0;\"\u003eConnecting Texas Panhandle homeowners and commercial property owners with qualified, insured local roofing specialists committed to honest inspections and code-compliant builds.\u003c/p\u003e\n    \u003ca href=\"tel:8066998464\" style=\"background:#EA580C;color:#FFFFFF;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;\"\u003e\u0026#9742; Call (806) 699-8464\u003c/a\u003e\n  \u003c/div\u003e\n  \u003cdiv\u003e\n    \u003cimg src=\"{{IMG_CRAFT}}\" alt=\"Skilled local roofers installing breathable underlayment and metal flashing in Amarillo TX\" width=\"640\" height=\"357\" fetchpriority=\"high\" loading=\"eager\" style=\"width:100%;height:auto;border-radius:14px;display:block;\"\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "50a5872",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "44",
+                                         "top":  "48",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#0B2545",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "6815e8b",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1040px;margin:0 auto;\"\u003e\n  \u003ch2 style=\"color:#0B2545;font-size:26px;font-weight:800;margin:0 0 14px 0;\"\u003eHow Our Amarillo Roofing Referral Network Protects Property Owners\u003c/h2\u003e\n  \u003cp style=\"color:#334155;font-size:16px;line-height:1.75;margin:0 0 16px 0;\"\u003e\n    After major spring hailstorms strike Potter and Randall Counties, Amarillo neighborhoods are flooded with temporary out-of-state storm chasers making impossible promises—including illegal offers to \"waive deductibles.\" Amarillo Roofing Contractor was created to give High Plains property owners a trustworthy, transparent local resource.\n  \u003c/p\u003e\n  \u003cp style=\"color:#334155;font-size:16px;line-height:1.75;margin:0 0 28px 0;\"\u003e\n    As an independent local referral and roofing information platform, we route inspection requests, 24/7 emergency tarping needs, and replacement inquiries to experienced, insured Panhandle roofing professionals who build to City of Amarillo wind codes and Texas statutory rules.\n  \u003c/p\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:32px;\"\u003e\n    \u003cdiv style=\"background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\"\u003e\n      \u003ch3 style=\"color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\"\u003eZero High-Pressure Tactics\u003c/h3\u003e\n      \u003cp style=\"color:#475569;font-size:14.5px;line-height:1.6;margin:0;\"\u003ePre-claim 21-point photo audits help you verify whether storm damage actually warrants an insurance claim first.\u003c/p\u003e\n    \u003c/div\u003e\n    \u003cdiv style=\"background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\"\u003e\n      \u003ch3 style=\"color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\"\u003eStrict Texas HB 2102 Integrity\u003c/h3\u003e\n      \u003cp style=\"color:#475569;font-size:14.5px;line-height:1.6;margin:0;\"\u003eWe exclusively connect homeowners with contractors who follow Texas Insurance Code deductible documentation rules.\u003c/p\u003e\n    \u003c/div\u003e\n    \u003cdiv style=\"background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\"\u003e\n      \u003ch3 style=\"color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\"\u003ePanhandle-Tested Specs\u003c/h3\u003e\n      \u003cp style=\"color:#475569;font-size:14.5px;line-height:1.6;margin:0;\"\u003eEmphasis on UL 2218 Class 4 shingles, 24-gauge standing seam steel, and heat-welded TPO membranes.\u003c/p\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003cdiv style=\"display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px;\"\u003e\n    \u003ca href=\"/emergency-roof-repair/\" style=\"background:#EA580C;color:#FFFFFF;padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none;\"\u003e24/7 Emergency Roofing\u003c/a\u003e\n    \u003ca href=\"/residential-roofing/\" style=\"background:#0B2545;color:#FFFFFF;padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none;\"\u003eResidential Roofing\u003c/a\u003e\n    \u003ca href=\"/storm-damage-roofing/\" style=\"background:#023E8A;color:#FFFFFF;padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none;\"\u003eStorm Damage Audit\u003c/a\u003e\n  \u003c/div\u003e\n  \u003cp style=\"text-align:center;color:#94A3B8;font-size:13px;max-width:920px;margin:24px auto 0 auto;line-height:1.6;\"\u003e\nDisclaimer: Amarillo Roofing Contractor is an independent local referral and information platform connecting residential and commercial property owners with qualified, licensed, and insured roofing professionals serving Amarillo and the surrounding Texas Panhandle. All inspections, written estimates, contracts, and roofing warranties are provided directly by independent local contractor partners.\n\u003c/p\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "ce0d9e5",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "60",
+                                         "top":  "56",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#FFFFFF",
+                         "flex_direction":  "column"
+                     }
+    }
+]

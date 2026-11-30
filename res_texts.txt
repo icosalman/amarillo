@@ -1,0 +1,119 @@
+=== res_page_raw.json ===
+
+[d91c6c9] (heading)
+Title: Residential Roofing in Amarillo TX
+
+[8b726bf] (heading)
+Title: Get Your Free Residential Roofing Estimate
+
+[24584a2] (heading)
+Title: Trusted Local Specialists for Amarillo Homeowners
+
+[1c03ac7] (text-editor)
+Editor:
+<p data-start="107" data-end="203">The High Plains climate is hard on roofs.<br data-start="148" data-end="151" />You face high winds, hail, and strong UV exposure.</p><p data-start="205" data-end="326">Standard materials break down faster here.<br data-start="247" data-end="250" />That is why <strong data-start="262" data-end="297">residential roofing in Amarillo</strong> must match local conditions.</p><p data-start="328" data-end="407">Do you want a system built for real weather?<br data-start="372" data-end="375" />Or a one-size-fits-all approach?</p><p data-start="409" data-end="421">We focus on:</p><ul data-start="423" data-end="563"><li data-start="423" data-end="464"><p data-start="425" data-end="464">Climate-specific installation methods</p></li><li data-start="465" data-end="512"><p data-start="467" data-end="512">Durable materials tested for Panhandle wind</p></li><li data-start="513" data-end="563"><p data-start="515" data-end="563">Detailed inspections and proactive maintenance</p></li></ul><p data-start="565" data-end="665">Local expertise means fewer surprises.<br data-start="603" data-end="606" />It also means clearer communication and steady workmanship.</p><p data-start="667" data-end="718" data-is-last-node="" data-is-only-node="">You get long-term protection, not short-term fixes.</p>
+
+[8c88b67] (heading)
+Title: Why Homeowners Choose Our Roofing Expertise 
+
+[cae3c3c] (text-editor)
+Editor:
+<p data-start="52" data-end="186">Living in the Panhandle demands more than basic installation.<br data-start="113" data-end="116" />Many roofs fail because they are not rated for 60–80 MPH wind gusts.</p><p data-start="188" data-end="285" data-is-last-node="" data-is-only-node="">Our <strong data-start="192" data-end="227">residential roofing in Amarillo</strong> is engineered for these demanding High Plains conditions.</p>
+
+[74d9fbd] (icon-box)
+Title: Impact-Resistant Material Selection
+Description:
+We recommend Class 4 shingles that are specifically tested to withstand hail impact, which may also help reduce your annual insurance premiums.
+
+[8d77b7a] (icon-box)
+Title: Enhanced Fastening Patterns
+Description:
+
+Our installers follow a strict six-nail pattern and use manufacturer-approved methods to ensure every shingle stays put during intense spring storms.
+
+[09e9509] (icon-box)
+Title: Regional Expertise
+Description:
+We proudly serve Amarillo, Bushland, Canyon, Hereford, and surrounding communities with plans tailored to local building codes.
+
+[3e5f7d7] (icon-box)
+Title: Structural Integrity Focus
+Description:
+We don't just cover up problems. We inspect the decking and ventilation to provide long-term protection and prevent premature failure.
+
+[9848ccf] (heading)
+Title: Comprehensive Services for Every Homeowner 
+
+[d717a1f] (text-editor)
+Editor:
+<p>Our residential roofing services cover every stage of your roof’s lifecycle. From the initial installation on a new build to emergency restoration after a storm, we provide home roofing systems designed to withstand the elements.</p>
+
+[867e3d3] (heading)
+Title: Don't Wail Until Damage Gets Worse
+
+[c7bf5c4] (heading)
+Title: Proudly Serving Amarillo, Canyon, Bushland, Hereford & Nearby Areas
+
+[ce938d6] (text-editor)
+Editor:
+<p data-start="76" data-end="235">Our residential roofing services cover Amarillo and nearby Panhandle communities.<br data-start="157" data-end="160" />You receive consistent quality and clear communication wherever you live.</p><p data-start="237" data-end="421" data-is-last-node="" data-is-only-node="">From family homes in Canyon to rural properties near Hereford or Bushland, every project follows the same process—careful planning, skilled workmanship, and strong attention to detail.</p>
+
+[e3ff628] (heading)
+Title: Storm and Hail Damage Restoration Specialists 
+
+[0d9b8e4] (text-editor)
+Editor:
+<p data-start="54" data-end="246">Did a recent storm damage your home?<br data-start="90" data-end="93" />In Amarillo, hail and strong winds often cause <em data-start="140" data-end="155">hidden damage</em>. That means problems like shingle bruising or broken seals you cannot see from the ground.</p><p data-start="248" data-end="356">Hail bruising weakens the shingle’s protective layer.<br data-start="301" data-end="304" />Seal failure allows wind to lift shingles over time.</p><p data-start="358" data-end="474">We provide detailed roof inspections and high-resolution photo reports.<br data-start="429" data-end="432" />You see the true condition of your system.</p><p data-start="476" data-end="626" data-is-last-node="" data-is-only-node="">While we are not insurance adjusters, we document the facts clearly.<br data-start="544" data-end="547" />That helps you move forward with repairs and restore your home with confidence.</p>
+
+[97f9381] (heading)
+Title: Our Simple & Transparent 4-Step Process
+
+[313d090] (icon-box)
+Title: Comprehensive Roof Evaluation
+Description:
+We perform a 25-point check to identify leaks, wear, and storm impact.
+
+[b3a608d] (icon-box)
+Title: Detailed Plan & Estimate
+Description:
+You receive a transparent quote with no hidden fees and a clear timeline.
+
+[925d994] (icon-box)
+Title: Expert Execution
+Description:
+Our experienced contractors handle the project with precision and high-quality materials.
+
+[79b4ead] (icon-box)
+Title: Final Walkthrough & Cleanup
+Description:
+We ensure your property is spotless and your new system is flawless.
+
+[09cb403] (heading)
+Title: Your Roof Looks After You<br>So Look After It Too
+
+[2b917a0] (heading)
+Title: FAQ
+
+[6e9517e] (text-editor)
+Editor:
+<p data-start="81" data-end="232">In many cases, homeowners insurance may cover hail or wind damage.<br data-start="147" data-end="150" />Coverage depends on your policy terms, roof age, deductible, and type of damage.</p><p data-start="234" data-end="370" data-is-last-node="" data-is-only-node="">Every policy is different.<br data-start="260" data-end="263" />Review your documents carefully or speak directly with your insurance provider to confirm what is included.</p>
+
+[72f4260] (text-editor)
+Editor:
+<p data-start="77" data-end="162">Yes. A professional roof inspection helps identify visible and hidden storm damage.</p><p data-start="164" data-end="311" data-is-last-node="" data-is-only-node="">Clear photo documentation of your roof’s condition can support your discussion with your insurance provider and help you understand the next steps.</p>
+
+[0c84169] (text-editor)
+Editor:
+<p data-start="73" data-end="197">Yes. We provide detailed roof inspections, clear photos, and written assessments often requested during insurance reviews.</p><p data-start="199" data-end="335" data-is-last-node="" data-is-only-node="">While we do not manage insurance claims, we help you understand your roof’s condition so you can move forward with accurate information.</p>
+
+[694a8ee] (text-editor)
+Editor:
+<p data-start="59" data-end="174">Not always. Some hail damage cannot be seen from the ground but still weakens shingles and reduces roof lifespan.</p><p data-start="176" data-end="303" data-is-last-node="" data-is-only-node="">A professional inspection helps identify hidden impact marks and performance issues before they lead to leaks or early failure.</p>
+
+[4e06c8f] (text-editor)
+Editor:
+<p data-start="64" data-end="167">Your roofing options depend on your policy terms, coverage limits, and your roof’s current condition.</p><p data-start="169" data-end="318" data-is-last-node="" data-is-only-node="">A professional inspection helps you understand whether repair or full replacement makes sense before you make any insurance or restoration decisions.</p>
+
+[c9c0302] (text-editor)
+Editor:
+<p data-start="2112" data-end="2251">Yes, we offer free residential roof inspections to help homeowners identify potential storm-related damage and understand their next steps.</p>

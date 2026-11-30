@@ -3,6 +3,8 @@
 .env*.local
 *.key
 *.pem
+auth_credentials.json
+
 
 # Dependencies & logs
 node_modules/

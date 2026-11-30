@@ -1,0 +1,60 @@
+=== bushland_page_raw.json ===
+NO ELEMENTOR DATA (Standard post_content):
+
+<!-- wp:paragraph -->
+<p>Looking for a dependable, trusted <strong>roofing contractor in Bushland, TX</strong>? Located just west of Amarillo in Potter County, Bushland homes and ranches face severe Texas Panhandle windstorms, frequent hail, and intense High Plains weather swings. At <strong>Amarillo Roofing Contractor</strong>, we provide local homeowners and businesses with fast, comprehensive roof inspections, emergency storm damage repairs, and full residential roof replacements.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>Our Bushland, TX Roofing Services</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Whether you need a quick leak repair after a high-wind storm or a durable new roofing system for your home or acreage, our team delivers superior craftsmanship:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul>
+<li><strong>Hail &amp; Wind Storm Damage Repair:</strong> Prompt 21-point roof inspections, emergency tarping, and full insurance claim support.</li>
+<li><strong>Residential Shingle &amp; Metal Roofing:</strong> Heavy-duty architectural shingles and long-lasting standing seam metal roofs engineered for Panhandle wind resistance.</li>
+<li><strong>Roof Leak Detection &amp; Flashing Repair:</strong> Accurate leak tracing around chimneys, pipe boots, skylights, and valleys.</li>
+<li><strong>Seamless Gutter Installation:</strong> Protect your home's foundation from heavy rainwater runoff with custom 5-inch and 6-inch seamless gutters.</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":2} -->
+<h2>Built for Bushland Weather: Class 4 Impact-Resistant Roofs</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Due to the open terrain in Bushland, winds regularly exceed 50+ mph during Panhandle thunderstorm season. We specialize in installing <strong>Class 4 impact-resistant shingles</strong> that withstand large hailstones and qualify Bushland homeowners for substantial annual discounts on their home insurance premiums.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>Why Bushland Homeowners Choose Us</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul>
+<li>✅ <strong>Fast Local Response:</strong> Located right next door in the Amarillo metro area for same-day inspection appointments.</li>
+<li>✅ <strong>Zero-Stress Insurance Claims:</strong> We meet your adjuster on your roof to ensure full compensation.</li>
+<li>✅ <strong>Honest, Line-Item Quotes:</strong> Free written estimates with no hidden fees or high-pressure sales tactics.</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:heading {"level":2} -->
+<h2>Schedule Your Free Bushland Roof Inspection Today</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Don't let minor roof damage become a major problem inside your home. Call Bushland's reliable local roofers today.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>📞 <strong>Call Today: <a href="tel:8066998464">(806) 699-8464</a></strong><br>
+🌐 <strong>Also serving: <a href="https://amarilloroofingcontractor.com/">Amarillo</a> | <a href="https://amarilloroofingcontractor.com/service-area/">Canyon TX</a> | <a href="https://amarilloroofingcontractor.com/hereford-tx/">Hereford TX</a></strong></p>
+<!-- /wp:paragraph -->

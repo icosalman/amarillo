@@ -1,0 +1,299 @@
+﻿{
+    "id":  "95387da",
+    "elType":  "container",
+    "settings":  {
+                     "flex_direction":  "column",
+                     "flex_gap":  {
+                                      "unit":  "px",
+                                      "size":  0,
+                                      "column":  "0",
+                                      "row":  "0"
+                                  },
+                     "margin":  {
+                                    "unit":  "px",
+                                    "top":  "0",
+                                    "right":  "0",
+                                    "bottom":  "0",
+                                    "left":  "0",
+                                    "isLinked":  false
+                                },
+                     "padding":  {
+                                     "unit":  "px",
+                                     "top":  "80",
+                                     "right":  "0",
+                                     "bottom":  "80",
+                                     "left":  "0",
+                                     "isLinked":  false
+                                 },
+                     "_title":  "Serving Area",
+                     "background_background":  "classic",
+                     "shape_divider_top_height":  {
+                                                      "unit":  "px",
+                                                      "size":  51,
+                                                      "sizes":  [
+
+                                                                ]
+                                                  },
+                     "shape_divider_bottom_height":  {
+                                                         "unit":  "px",
+                                                         "size":  232,
+                                                         "sizes":  [
+
+                                                                   ]
+                                                     },
+                     "__globals__":  {
+                                         "shape_divider_bottom_color":  "globals/colors?id=4d061c3",
+                                         "shape_divider_top_color":  "globals/colors?id=4d061c3",
+                                         "background_color":  "globals/colors?id=dc6b10f"
+                                     },
+                     "shape_divider_top_height_mobile":  {
+                                                             "unit":  "px",
+                                                             "size":  51,
+                                                             "sizes":  [
+
+                                                                       ]
+                                                         },
+                     "shape_divider_top_negative":  "yes",
+                     "shape_divider_bottom_width":  {
+                                                        "unit":  "%",
+                                                        "size":  100,
+                                                        "sizes":  [
+
+                                                                  ]
+                                                    },
+                     "padding_mobile":  {
+                                            "unit":  "px",
+                                            "top":  "80",
+                                            "right":  "0",
+                                            "bottom":  "80",
+                                            "left":  "0",
+                                            "isLinked":  false
+                                        },
+                     "element_pack_agbg_color_list":  [
+                                                          {
+                                                              "_id":  "c2d764f"
+                                                          },
+                                                          {
+                                                              "start_color":  "#567445",
+                                                              "end_color":  "#1D1BE0",
+                                                              "_id":  "b8d6ea4"
+                                                          }
+                                                      ]
+                 },
+    "elements":  [
+                     {
+                         "id":  "9cbfa93",
+                         "elType":  "widget",
+                         "settings":  {
+                                          "title":  "Serving Amarillo, Canyon, Hereford, Bushland \u0026 Nearby Areas",
+                                          "align":  "start",
+                                          "typography_typography":  "custom",
+                                          "typography_font_family":  "Poppins",
+                                          "typography_font_size":  {
+                                                                       "unit":  "rem",
+                                                                       "size":  3.052,
+                                                                       "sizes":  [
+
+                                                                                 ]
+                                                                   },
+                                          "typography_font_size_tablet":  {
+                                                                              "unit":  "rem",
+                                                                              "size":  2.8,
+                                                                              "sizes":  [
+
+                                                                                        ]
+                                                                          },
+                                          "typography_font_size_mobile":  {
+                                                                              "unit":  "rem",
+                                                                              "size":  1.6,
+                                                                              "sizes":  [
+
+                                                                                        ]
+                                                                          },
+                                          "typography_font_weight":  "600",
+                                          "_margin":  {
+                                                          "unit":  "px",
+                                                          "top":  "0",
+                                                          "right":  "15",
+                                                          "bottom":  "15",
+                                                          "left":  "15",
+                                                          "isLinked":  false
+                                                      },
+                                          "_padding":  {
+                                                           "unit":  "px",
+                                                           "top":  "0",
+                                                           "right":  "0",
+                                                           "bottom":  "0",
+                                                           "left":  "0",
+                                                           "isLinked":  false
+                                                       },
+                                          "_element_width":  "initial",
+                                          "_element_custom_width":  {
+                                                                        "unit":  "%",
+                                                                        "size":  95.87
+                                                                    },
+                                          "_flex_size":  "none",
+                                          "__globals__":  {
+                                                              "typography_typography":  ""
+                                                          },
+                                          "typography_line_height":  {
+                                                                         "unit":  "px",
+                                                                         "size":  62,
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                          "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                          "element_pack_widget_effect_transition_duration":  "300",
+                                          "element_pack_widget_effect_transition_easing":  "ease-out"
+                                      },
+                         "elements":  [
+
+                                      ],
+                         "widgetType":  "heading"
+                     },
+                     {
+                         "id":  "06bb309",
+                         "elType":  "container",
+                         "settings":  {
+                                          "content_width":  "full",
+                                          "flex_direction":  "row",
+                                          "flex_justify_content":  "flex-start",
+                                          "flex_align_items":  "center",
+                                          "margin":  {
+                                                         "unit":  "px",
+                                                         "top":  "0",
+                                                         "right":  "0",
+                                                         "bottom":  "0",
+                                                         "left":  "0",
+                                                         "isLinked":  false
+                                                     },
+                                          "padding":  {
+                                                          "unit":  "px",
+                                                          "top":  "0",
+                                                          "right":  "0",
+                                                          "bottom":  "0",
+                                                          "left":  "0",
+                                                          "isLinked":  false
+                                                      },
+                                          "element_pack_agbg_color_list":  [
+                                                                               {
+                                                                                   "_id":  "aa387dc"
+                                                                               },
+                                                                               {
+                                                                                   "start_color":  "#567445",
+                                                                                   "end_color":  "#1D1BE0",
+                                                                                   "_id":  "eb7df66"
+                                                                               }
+                                                                           ]
+                                      },
+                         "elements":  [
+                                          {
+                                              "id":  "3027a78",
+                                              "elType":  "container",
+                                              "settings":  {
+                                                               "content_width":  "full",
+                                                               "flex_direction":  "column",
+                                                               "padding":  {
+                                                                               "unit":  "px",
+                                                                               "top":  "0",
+                                                                               "right":  "0",
+                                                                               "bottom":  "0",
+                                                                               "left":  "0",
+                                                                               "isLinked":  false
+                                                                           },
+                                                               "element_pack_agbg_color_list":  [
+                                                                                                    "@{_id=149c4cc}",
+                                                                                                    "@{start_color=#567445; end_color=#1D1BE0; _id=7f355f8}"
+                                                                                                ]
+                                                           },
+                                              "elements":  [
+                                                               {
+                                                                   "id":  "c847849",
+                                                                   "elType":  "widget",
+                                                                   "settings":  "@{editor=\u003cp\u003eWe proudly serve homeowners and businesses across the Texas Panhandle:\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eAmarillo\u003c/strong\u003e (Potter \u0026amp; Randall Counties)\u003c/li\u003e\u003cli\u003e\u003ca href=\"https://amarilloroofingcontractor.com/canyon-tx-roofing/\"\u003e\u003cstrong\u003eCanyon, TX Roofing Services\u003c/strong\u003e\u003c/a\u003e\u003c/li\u003e\u003cli\u003e\u003ca href=\"https://amarilloroofingcontractor.com/hereford-tx/\"\u003e\u003cstrong\u003eHereford, TX Roofing Services\u003c/strong\u003e\u003c/a\u003e\u003c/li\u003e\u003cli\u003e\u003ca href=\"https://amarilloroofingcontractor.com/bushland-tx-roofing/\"\u003e\u003cstrong\u003eBushland, TX Roofing Services\u003c/strong\u003e\u003c/a\u003e\u003c/li\u003e\u003cli\u003e\u003ca href=\"https://amarilloroofingcontractor.com/borger-tx-roofing/\"\u003e\u003cstrong\u003eBorger, TX Roofing Services\u003c/strong\u003e\u003c/a\u003e\u003c/li\u003e\u003cli\u003eNearby High Plains communities\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eLocal service means faster emergency response and roofing systems built specifically for Panhandle conditions.\u003c/p\u003e; _margin=; _padding=; element_pack_widget_tooltip_text=This is Tooltip; element_pack_widget_effect_transition_duration=300; element_pack_widget_effect_transition_easing=ease-out}",
+                                                                   "elements":  "",
+                                                                   "widgetType":  "text-editor"
+                                                               },
+                                                               {
+                                                                   "id":  "7ea3005",
+                                                                   "elType":  "widget",
+                                                                   "settings":  "@{text=LOCATIONS WE COVER; align=center; align_tablet=left; typography_typography=custom; typography_font_family=Open Sans; typography_font_size=; typography_font_size_tablet=; typography_font_size_mobile=; typography_font_weight=500; typography_line_height=; typography_line_height_tablet=; typography_line_height_mobile=; border_radius=; text_padding=; _margin=; _margin_tablet=; _margin_mobile=; _padding=; _element_width=initial; _element_width_tablet=initial; _element_custom_width=; _element_custom_width_tablet=; _element_custom_width_mobile=; _flex_align_self=flex-start; _flex_align_self_tablet=flex-start; _flex_size=none; _offset_x=; _offset_y=; __globals__=; element_pack_widget_tooltip_text=This is Tooltip; element_pack_widget_effect_transition_duration=300; element_pack_widget_effect_transition_easing=ease-out; link=}",
+                                                                   "elements":  "",
+                                                                   "widgetType":  "button"
+                                                               }
+                                                           ],
+                                              "isInner":  true
+                                          },
+                                          {
+                                              "id":  "3f78eac",
+                                              "elType":  "container",
+                                              "settings":  {
+                                                               "content_width":  "full",
+                                                               "min_height":  {
+                                                                                  "unit":  "px",
+                                                                                  "size":  358,
+                                                                                  "sizes":  ""
+                                                                              },
+                                                               "min_height_tablet":  {
+                                                                                         "unit":  "px",
+                                                                                         "size":  250,
+                                                                                         "sizes":  ""
+                                                                                     },
+                                                               "min_height_mobile":  {
+                                                                                         "unit":  "px",
+                                                                                         "size":  239,
+                                                                                         "sizes":  ""
+                                                                                     },
+                                                               "flex_justify_content":  "center",
+                                                               "flex_align_items":  "center",
+                                                               "background_background":  "classic",
+                                                               "background_image":  {
+                                                                                        "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Serving-Area.png",
+                                                                                        "id":  2119,
+                                                                                        "size":  "",
+                                                                                        "alt":  "Serving Area",
+                                                                                        "source":  "library"
+                                                                                    },
+                                                               "background_position":  "center center",
+                                                               "background_size":  "cover",
+                                                               "margin":  {
+                                                                              "unit":  "px",
+                                                                              "top":  "0",
+                                                                              "right":  "0",
+                                                                              "bottom":  "30",
+                                                                              "left":  "0",
+                                                                              "isLinked":  false
+                                                                          },
+                                                               "margin_mobile":  {
+                                                                                     "unit":  "px",
+                                                                                     "top":  "0",
+                                                                                     "right":  "0",
+                                                                                     "bottom":  "20",
+                                                                                     "left":  "0",
+                                                                                     "isLinked":  false
+                                                                                 },
+                                                               "padding":  {
+                                                                               "unit":  "px",
+                                                                               "top":  "0",
+                                                                               "right":  "0",
+                                                                               "bottom":  "0",
+                                                                               "left":  "0",
+                                                                               "isLinked":  false
+                                                                           },
+                                                               "element_pack_agbg_color_list":  [
+                                                                                                    "@{_id=8856d7c}",
+                                                                                                    "@{start_color=#567445; end_color=#1D1BE0; _id=0b484ff}"
+                                                                                                ]
+                                                           },
+                                              "elements":  [
+
+                                                           ],
+                                              "isInner":  true
+                                          }
+                                      ],
+                         "isInner":  true
+                     }
+                 ],
+    "isInner":  false
+}

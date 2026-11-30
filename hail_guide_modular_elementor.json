@@ -1,0 +1,960 @@
+﻿[
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "cea111b",
+                             "settings":  {
+                                              "editor":  "\u003cp class=\"lead\" style=\"font-size: 1.15rem; line-height: 1.8; color: #334155; margin-bottom: 20px;\"\u003eLiving in the Texas Panhandle means contending with some of the most volatile weather patterns in North America. Situated in the heart of the southern Great Plains \"Hail Alley,\" properties across Amarillo, Canyon, and surrounding Potter and Randall Counties endure frequent convective supercells that unleash damaging hail, straight-line winds exceeding 70 mph, and sudden barometric pressure swings. When a severe thunderstorm sweeps across the High Plains, your roofing system absorbs extreme kinetic energy. At \u003ca href=\"https://amarilloroofingcontractor.com/\"\u003eAmarillo Roofing Contractor\u003c/a\u003e, we believe every property owner deserves transparent guidance. Knowing how to identify subtle hail bruising, navigate complex Texas insurance restoration laws, and choose between localized repairs and a full \u003ca href=\"https://amarilloroofingcontractor.com/residential-roofing/\"\u003eresidential roof replacement\u003c/a\u003e is essential for preserving your property\u0027s value and structural integrity.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "isInner":  true,
+                             "elements":  [
+                                              {
+                                                  "widgetType":  "heading",
+                                                  "elements":  [
+
+                                                               ],
+                                                  "elType":  "widget",
+                                                  "id":  "8b751b1",
+                                                  "settings":  {
+                                                                   "header_size":  "h3",
+                                                                   "typography_font_weight":  "700",
+                                                                   "title_color":  "#023E8A",
+                                                                   "align":  "left",
+                                                                   "typography_typography":  "custom",
+                                                                   "typography_font_family":  "Open Sans",
+                                                                   "title":  "Key Takeaways: Amarillo Hail Damage Protocol"
+                                                               }
+                                              },
+                                              {
+                                                  "widgetType":  "text-editor",
+                                                  "elements":  [
+
+                                                               ],
+                                                  "elType":  "widget",
+                                                  "id":  "bb4965c",
+                                                  "settings":  {
+                                                                   "editor":  "\u003cul style=\"margin-bottom: 0; padding-left: 20px; line-height: 1.75; color: #1e293b;\"\u003e\n\u003cli\u003e\u003cstrong\u003eCritical Hail Size:\u003c/strong\u003e Hailstones measuring 1.0 inch (quarter-sized) or larger reliably fracture asphalt fiberglass matting, creating invisible micro-leaks that lead to moisture infiltration.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003ePre-Claim Inspection:\u003c/strong\u003e Always secure an independent, photographic 21-point roof assessment from a local specialist in \u003ca href=\"https://amarilloroofingcontractor.com/storm-damage-roofing/\"\u003estorm damage roof repair\u003c/a\u003e before filing a formal insurance claim.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eTexas HB 2102 Compliance:\u003c/strong\u003e Under Texas law, it is illegal for roofing contractors to pay, waive, rebate, or absorb your homeowner insurance deductible.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eClass 4 Premium Reductions:\u003c/strong\u003e Upgrading to UL 2218 Class 4 impact-resistant shingles qualifies Texas homeowners for up to a 15% to 25% annual reduction on property insurance premiums.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eStatutory Filing Window:\u003c/strong\u003e Most Texas property insurance policies require hail claims to be initiated within one year (365 days) of the certified storm date.\u003c/li\u003e\n\u003c/ul\u003e",
+                                                                   "align":  "left"
+                                                               }
+                                              }
+                                          ],
+                             "elType":  "container",
+                             "id":  "21e2919",
+                             "settings":  {
+                                              "border_border":  "solid",
+                                              "border_radius":  {
+                                                                    "left":  "8",
+                                                                    "bottom":  "8",
+                                                                    "top":  "8",
+                                                                    "right":  "8",
+                                                                    "isLinked":  true,
+                                                                    "unit":  "px"
+                                                                },
+                                              "background_color":  "#EFF6FF",
+                                              "background_background":  "classic",
+                                              "border_width":  {
+                                                                   "left":  "2",
+                                                                   "bottom":  "2",
+                                                                   "top":  "2",
+                                                                   "right":  "2",
+                                                                   "isLinked":  true,
+                                                                   "unit":  "px"
+                                                               },
+                                              "flex_direction":  "column",
+                                              "border_color":  "#023E8A",
+                                              "padding":  {
+                                                              "left":  "28",
+                                                              "bottom":  "24",
+                                                              "top":  "24",
+                                                              "right":  "28",
+                                                              "isLinked":  false,
+                                                              "unit":  "px"
+                                                          },
+                                              "margin":  {
+                                                             "left":  "0",
+                                                             "bottom":  "35",
+                                                             "top":  "25",
+                                                             "right":  "0",
+                                                             "isLinked":  false,
+                                                             "unit":  "px"
+                                                         }
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "94251ec",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  960
+                                         },
+                         "content_width":  "boxed",
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "20",
+                                         "top":  "30",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     }
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "5ab295a",
+                             "settings":  {
+                                              "header_size":  "h2",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Amarillo Climate Reality: Understanding Panhandle Hailstorms"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "63c9f53",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eAmarillo\u0027s geographic position on the Llano Estacado plateau at 3,600 feet elevation creates an active atmospheric collision zone. Warm, moisture-laden air moving northward from the Gulf of Mexico collides with cool, dry air descending from the Rocky Mountains. This dryline dynamic triggers rapid convective updrafts capable of suspending raindrops in sub-freezing atmospheric layers multiple times, producing dense, hard hailstones ranging from marble to baseball dimensions.\u003c/p\u003e\n\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eThe destructive potential of hail depends on diameter, density, and concurrent wind velocity. When straight-line Panhandle winds propel hailstones horizontally, the kinetic impact angle targets roof rakes, eaves, side laps, and vertical architectural elements:\u003c/p\u003e\n\u003cul style=\"line-height: 1.75; color: #334155; padding-left: 20px;\"\u003e\n\u003cli\u003e\u003cstrong\u003e0.75 Inch (Penny Size):\u003c/strong\u003e Causes minor granule displacement and cosmetic abrasions on aged 3-tab shingles, but rarely punctures sound fiberglass mats.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003e1.00 Inch (Quarter Size):\u003c/strong\u003e Represents the recognized threshold for insurance-carrier storm damage. Impacts rupture the asphalt binder, crush protective granules, and dent aluminum soft metals.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003e1.75 Inch (Golf Ball Size):\u003c/strong\u003e Generates sufficient impact force to crack underlying wooden decking, fracture slate, shatter ceramic tile, and completely tear shingle reinforcement layers.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003e2.50+ Inches (Tennis to Baseball Size):\u003c/strong\u003e Causes catastrophic structural failure, puncturing roof decking, dislodging exhaust vents, and permitting immediate interior water inundation.\u003c/li\u003e\n\u003c/ul\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "image",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "eeb92ff",
+                             "settings":  {
+                                              "caption":  "Professional roof hail inspection in Amarillo, TX verifying crushed fiberglass matting and granule displacement.",
+                                              "image_size":  "full",
+                                              "align":  "center",
+                                              "caption_source":  "custom",
+                                              "image":  {
+                                                            "id":  4006,
+                                                            "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2026/01/storm-damage-roofing-and-emergency-roof-repair.jpg"
+                                                        }
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "5fd6cea",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  960
+                                         },
+                         "content_width":  "boxed",
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "20",
+                                         "top":  "20",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     }
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "2529a2f",
+                             "settings":  {
+                                              "header_size":  "h2",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Hidden vs. Visible Hail Damage: What Homeowners Often Miss"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "557bba2",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eA common mistake among Panhandle homeowners is assuming their roof is undamaged because no shingles blew off and no water stains appeared on the ceiling immediately following a storm. In reality, over 80% of severe hail damage remains completely invisible from the ground level.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "3ddb906",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "1. Subtle Shingle Bruising and Fiberglass Mat Fracture"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "a6c317c",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eWhen high-density hail strikes an asphalt shingle, the impact crushes the granules inward and fractures the underlying fiberglass matrix. While the surface may appear intact, the structural bond is permanently severed. Over subsequent weeks, Texas High Plains ultraviolet radiation and thermal expansion cycles degrade the exposed bitumen, creating pinpoint water intrusion channels down into the plywood sheathing. If left unattended, localized shingle rot necessitates prompt \u003ca href=\"https://amarilloroofingcontractor.com/residential-roofing/\"\u003eroof leak repair in Amarillo\u003c/a\u003e before structural rafters decay.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "d26e0c5",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "2. Progressive Mineral Granule Stripping"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "c58be91",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eProtective ceramic granules shield the asphalt shingle core from harmful solar UV rays. Hail impacts dislodge these granules, creating dark circular depressions. Once washed away through your downspouts, the unprotected asphalt rapidly hardens, curls, and cracks, drastically shortening the roof\u0027s operational lifespan by 5 to 10 years.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "1949e16",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "3. Dented Soft Metals and Collateral Evidence"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "be6aabd",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eInsurance adjusters rely heavily on collateral damage indicators when determining whether to approve a total roof replacement claim. Homeowners should inspect these ground-accessible components:\u003c/p\u003e\n\u003cul style=\"line-height: 1.75; color: #334155; padding-left: 20px;\"\u003e\n\u003cli\u003e\u003cstrong\u003eRoof Vents and Turbines:\u003c/strong\u003e Dents on turtle vents, power fans, and ridge caps.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eGutters and Downspouts:\u003c/strong\u003e Dimpled aluminum gutters and crushed downspout elbows. If your drainage system is damaged, consider upgrading to heavy-gauge \u003ca href=\"https://amarilloroofingcontractor.com/gutter-installation/\"\u003eseamless gutter installation in Amarillo\u003c/a\u003e to protect your foundation from pooling stormwater.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eHVAC Condenser Fins:\u003c/strong\u003e Flattened aluminum cooling fins on outdoor air conditioning units.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eMetal Flashing, Siding and Drip Edges:\u003c/strong\u003e Dents on chimney flashing, valley tin, and perimeter drip metal, as well as impact dents on \u003ca href=\"https://amarilloroofingcontractor.com/siding/\"\u003eexterior siding installation\u003c/a\u003e panels.\u003c/li\u003e\n\u003c/ul\u003e",
+                                              "align":  "left"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "d1d02da",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  960
+                                         },
+                         "content_width":  "boxed",
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "20",
+                                         "top":  "20",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     }
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "8c0eb52",
+                             "settings":  {
+                                              "header_size":  "h2",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Hail Damage Repair vs. Full Roof Replacement: Decision Matrix"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "b5d7739",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eDetermining whether a storm-impacted roof requires localized repair or complete removal involves objective engineering thresholds. In Texas insurance adjusting, the standardized metric is the \u003cstrong\u003eTest Square\u003c/strong\u003e: a 10-foot by 10-foot (100 square feet) section evaluated across each directional roof plane (North, South, East, West).\u003c/p\u003e\n\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eFor commercial properties and flat roofs across the Panhandle, hail impacts often tear seams and puncture single-ply membranes. Learn more about our specialized \u003ca href=\"https://amarilloroofingcontractor.com/commercial-roofing/\"\u003ecommercial roofing and flat roof repair\u003c/a\u003e solutions.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "0c3df1a",
+                             "settings":  {
+                                              "editor":  "\u003cdiv style=\"overflow-x: auto; margin: 25px 0; border: 1px solid #cbd5e1; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);\"\u003e\n  \u003ctable style=\"width: 100%; border-collapse: collapse; font-size: 0.95rem; text-align: left;\"\u003e\n    \u003cthead\u003e\n      \u003ctr style=\"background-color: #023E8A; color: #FFFFFF;\"\u003e\n        \u003cth style=\"padding: 14px 18px; border-bottom: 2px solid #002855;\"\u003eEvaluation Criteria\u003c/th\u003e\n        \u003cth style=\"padding: 14px 18px; border-bottom: 2px solid #002855;\"\u003eLocalized Shingle Repair\u003c/th\u003e\n        \u003cth style=\"padding: 14px 18px; border-bottom: 2px solid #002855;\"\u003eComplete Roof Replacement\u003c/th\u003e\n      \u003c/tr\u003e\n    \u003c/thead\u003e\n    \u003ctbody\u003e\n      \u003ctr style=\"background-color: #F8FAFC; border-bottom: 1px solid #e2e8f0;\"\u003e\n        \u003ctd style=\"padding: 14px 18px; font-weight: 600; color: #1e293b;\"\u003eHail Strike Density\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003eFewer than 4 to 6 strikes per 100 sq. ft. test square\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003e8 to 10+ validated impacts per test square on multiple slopes\u003c/td\u003e\n      \u003c/tr\u003e\n      \u003ctr style=\"background-color: #FFFFFF; border-bottom: 1px solid #e2e8f0;\"\u003e\n        \u003ctd style=\"padding: 14px 18px; font-weight: 600; color: #1e293b;\"\u003eShingle Age \u0026amp; Brittleness\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003eUnder 8 years old; passes standard shingle brittleness bend test\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003eOver 12 to 15 years old; shingles crack upon lifting for repairs\u003c/td\u003e\n      \u003c/tr\u003e\n      \u003ctr style=\"background-color: #F8FAFC; border-bottom: 1px solid #e2e8f0;\"\u003e\n        \u003ctd style=\"padding: 14px 18px; font-weight: 600; color: #1e293b;\"\u003eCollateral Damage\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003eIsolated to single soft metal vent or single pipe boot\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003eGutters, vents, valley metals, and skylights heavily dented\u003c/td\u003e\n      \u003c/tr\u003e\n      \u003ctr style=\"background-color: #FFFFFF; border-bottom: 1px solid #e2e8f0;\"\u003e\n        \u003ctd style=\"padding: 14px 18px; font-weight: 600; color: #1e293b;\"\u003eInsurance Coverage Scope\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003eEstimated repair cost falls below policy deductible threshold\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003eDamage estimate exceeds deductible; full RCV replacement approved\u003c/td\u003e\n      \u003c/tr\u003e\n      \u003ctr style=\"background-color: #F8FAFC;\"\u003e\n        \u003ctd style=\"padding: 14px 18px; font-weight: 600; color: #1e293b;\"\u003eBuilding Code Compatibility\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003eShingles of identical size and color remain commercially available\u003c/td\u003e\n        \u003ctd style=\"padding: 14px 18px; color: #334155;\"\u003eDiscontinued shingles prevent code-compliant uniform repairs\u003c/td\u003e\n      \u003c/tr\u003e\n    \u003c/tbody\u003e\n  \u003c/table\u003e\n\u003c/div\u003e",
+                                              "align":  "left"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "47fb051",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  960
+                                         },
+                         "content_width":  "boxed",
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "20",
+                                         "top":  "20",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     }
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "147d02a",
+                             "settings":  {
+                                              "header_size":  "h2",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Step-by-Step Guide to Filing a Texas Roof Insurance Claim"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "75a1f46",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eFiling a property insurance claim in the Texas Panhandle requires precise adherence to state statutes, policy provisions, and documentation protocols. Following these disciplined steps maximizes your approved scope and eliminates out-of-pocket billing surprises:\u003c/p\u003e\n\u003col style=\"line-height: 1.8; color: #334155; padding-left: 20px;\"\u003e\n\u003cli style=\"margin-bottom: 12px;\"\u003e\u003cstrong\u003eConduct an Independent Professional Inspection:\u003c/strong\u003e Before calling your insurance company, have a licensed local contractor perform a complete 21-point physical and drone roof assessment. You can \u003ca href=\"https://amarilloroofingcontractor.com/contact/\"\u003eschedule a free roof inspection\u003c/a\u003e to verify valid damage first. Filing a claim without verifiable damage creates a zero-dollar claim entry on your Comprehensive Loss Underwriting Exchange (C.L.U.E.) report, which can negatively affect your insurance score.\u003c/li\u003e\n\u003cli style=\"margin-bottom: 12px;\"\u003e\u003cstrong\u003eFile the Claim Within Statutory Deadlines:\u003c/strong\u003e Contact your insurance claims hotline promptly. Provide the exact date and estimated time of the hailstorm event. While most Texas policies allow up to 365 days to initiate a claim, prompt filing ensures timely adjuster scheduling before seasonal rainstorms cause secondary attic leaks.\u003c/li\u003e\n\u003cli style=\"margin-bottom: 12px;\"\u003e\u003cstrong\u003eCoordinate the On-Roof Adjuster Meeting:\u003c/strong\u003e Ensure your roofing contractor is physically present during the insurance adjuster\u0027s inspection. A knowledgeable local roofer ensures the adjuster records all roof slopes, collateral metal damage, pipe flashings, and mandatory municipal building code upgrade line items (such as ice and water shield and drip edge flashing). Review our full \u003ca href=\"https://amarilloroofingcontractor.com/storm-damage-roofing/\"\u003estorm damage restoration process\u003c/a\u003e for details.\u003c/li\u003e\n\u003cli style=\"margin-bottom: 12px;\"\u003e\u003cstrong\u003eReview the Insurance Scope of Work (Summary of Loss):\u003c/strong\u003e Your adjuster will deliver an estimate detailing line-item pricing (typically generated via Xactimate software). Verify whether your policy provides \u003cstrong\u003eReplacement Cost Value (RCV)\u003c/strong\u003e or \u003cstrong\u003eActual Cash Value (ACV)\u003c/strong\u003e. RCV policies pay the full current cost of replacement minus your deductible, releasing the depreciation holdback upon completion proof.\u003c/li\u003e\n\u003cli style=\"margin-bottom: 12px;\"\u003e\u003cstrong\u003eSubmit Necessary Contractor Supplements:\u003c/strong\u003e If the initial insurance estimate misses required components, such as rotted decking replacement, permit fees, or starter strip courses, your contractor submits a detailed supplement packet with photo documentation directly to the desk adjuster for approval.\u003c/li\u003e\n\u003cli style=\"margin-bottom: 12px;\"\u003e\u003cstrong\u003eComply Strictly with Texas House Bill 2102:\u003c/strong\u003e Effective September 1, 2019, Texas law strictly prohibits contractors from waiving, paying, rebating, or absorbing any portion of an insured\u0027s property deductible. Insurers routinely require certified proof of payment (such as a canceled check or credit transaction) before disbursing the final recoverable depreciation payment.\u003c/li\u003e\n\u003c/ol\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "image",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "782eb24",
+                             "settings":  {
+                                              "caption":  "Our licensed team meets your insurance adjuster on-site in Amarillo to ensure complete hail damage line-item coverage.",
+                                              "image_size":  "full",
+                                              "align":  "center",
+                                              "caption_source":  "custom",
+                                              "image":  {
+                                                            "id":  3987,
+                                                            "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2026/01/insurance-claims-assistance-and-stress-free-roofing-process.jpeg"
+                                                        }
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "abf5e90",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  960
+                                         },
+                         "content_width":  "boxed",
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "20",
+                                         "top":  "20",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     }
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "4402a9c",
+                             "settings":  {
+                                              "header_size":  "h2",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Upgrading to Class 4 Impact-Resistant Shingles in Amarillo"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "535396c",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eFor Amarillo homeowners replacing a storm-damaged roof, upgrading to \u003cstrong\u003eUL 2218 Class 4 Impact-Resistant Shingles\u003c/strong\u003e is one of the highest-ROI structural improvements available. Standard architectural shingles carry a Class 1 or Class 3 rating, which easily fractures when struck by 1.25-inch to 1.50-inch hailstones.\u003c/p\u003e\n\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eThis protection is especially vital for homes and acreage ranches across open Panhandle corridors, such as \u003ca href=\"https://amarilloroofingcontractor.com/bushland-tx-roofing/\"\u003eBushland TX\u003c/a\u003e and \u003ca href=\"https://amarilloroofingcontractor.com/canyon-tx-roofing/\"\u003eCanyon TX\u003c/a\u003e, where unobstructed wind accelerates hail velocity.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "a3d7949",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "What Is the UL 2218 Class 4 Test?"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "d411aa6",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eThe Underwriters Laboratories (UL) 2218 test is the recognized national benchmark for roof impact defense. In a controlled laboratory setting, technicians drop a 2.0-inch polished steel sphere weighing over one pound from a height of 20 feet twice onto the exact same spot on the shingle surface. To achieve a Class 4 rating, the shingle backing, fiberglass mat, and asphalt coating must exhibit zero cracking, tearing, or splitting under 32 foot-pounds of direct kinetic energy.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "24ba71b",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Financial and Practical Benefits in Potter and Randall Counties:"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "6702147",
+                             "settings":  {
+                                              "editor":  "\u003cul style=\"line-height: 1.75; color: #334155; padding-left: 20px;\"\u003e\n\u003cli\u003e\u003cstrong\u003e15% to 25% Annual Insurance Premium Discounts:\u003c/strong\u003e Major Texas carriers (including State Farm, Texas Farm Bureau, Allstate, Travelers, and USAA) offer substantial annual property insurance premium discounts when a certified TDI Form TDI-542 proof-of-installation is submitted. Over a 5 to 7 year span, these premium savings frequently offset the entire incremental upgrade cost.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eEnhanced Wind Resistance:\u003c/strong\u003e Class 4 shingles feature advanced polymer-modified SBS (styrene-butadiene-styrene) asphalt, allowing the material to flex rather than crack during severe 110 to 130 mph straight-line Panhandle gusts.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eSuperior Resale Appeal:\u003c/strong\u003e Prospective homebuyers in the Texas Panhandle understand local weather realities. A verified Class 4 roofing system provides tangible buyer confidence, boosting property valuation and appraisal appeal.\u003c/li\u003e\n\u003c/ul\u003e",
+                                              "align":  "left"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "3f666fe",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  960
+                                         },
+                         "content_width":  "boxed",
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "20",
+                                         "top":  "20",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     }
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "13b29ef",
+                             "settings":  {
+                                              "header_size":  "h2",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Understanding Amarillo Roof Replacement Costs"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "9cc2aa0",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eRoofing projects are calculated based on \u003cstrong\u003eRoofing Squares\u003c/strong\u003e, where one square equals 100 square feet of finished roof surface. In Amarillo, average roof sizes range from 22 to 35 squares for residential ranch homes, and up to 45 to 60 squares for custom suburban properties in neighboring communities like \u003ca href=\"https://amarilloroofingcontractor.com/hereford-tx/\"\u003eHereford TX\u003c/a\u003e and \u003ca href=\"https://amarilloroofingcontractor.com/borger-tx-roofing/\"\u003eBorger TX\u003c/a\u003e.\u003c/p\u003e\n\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eTotal project costs depend on several transparent engineering factors:\u003c/p\u003e\n\u003cul style=\"line-height: 1.75; color: #334155; padding-left: 20px;\"\u003e\n\u003cli\u003e\u003cstrong\u003eRoof Pitch and Incline:\u003c/strong\u003e Steep-slope roofs (such as 8/12 or 10/12 pitches) require specialized safety harnesses, scaffolding, and staging, which increases labor time.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eExisting Tear-Off Layers:\u003c/strong\u003e Texas residential building codes limit the number of shingle layers a roof can structurally bear. Removing two or more layers of old roofing increases disposal, dumpster, and labor fees.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eSubstrate Decking Integrity:\u003c/strong\u003e Water intrusion from past storms can compromise OSB or plywood decking. Damaged boards must be replaced to provide a secure fastening substrate for new nails.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eUnderlayment and Ventilation Upgrades:\u003c/strong\u003e Upgrading from traditional 15-lb felt to synthetic breathable underlayment, ridge vent exhaust systems, and self-adhering ice and water shield in valleys enhances long-term moisture defense.\u003c/li\u003e\n\u003c/ul\u003e",
+                                              "align":  "left"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "f4acd31",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  960
+                                         },
+                         "content_width":  "boxed",
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "20",
+                                         "top":  "20",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     }
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "isInner":  true,
+                             "elements":  [
+                                              {
+                                                  "widgetType":  "heading",
+                                                  "elements":  [
+
+                                                               ],
+                                                  "elType":  "widget",
+                                                  "id":  "2a61fb7",
+                                                  "settings":  {
+                                                                   "header_size":  "h2",
+                                                                   "typography_font_weight":  "700",
+                                                                   "title_color":  "#FFFFFF",
+                                                                   "align":  "center",
+                                                                   "typography_typography":  "custom",
+                                                                   "typography_font_family":  "Open Sans",
+                                                                   "title":  "Suspect Hail Damage on Your Panhandle Roof?"
+                                                               }
+                                              },
+                                              {
+                                                  "widgetType":  "text-editor",
+                                                  "elements":  [
+
+                                                               ],
+                                                  "elType":  "widget",
+                                                  "id":  "82f7e0f",
+                                                  "settings":  {
+                                                                   "editor":  "\u003cp style=\"text-align: center; color: #f1f5f9; font-size: 1.15rem; max-width: 800px; margin: 10px auto 25px auto; line-height: 1.7;\"\u003eSchedule a 100% free, no-obligation roof assessment with Amarillo\u0027s trusted storm restoration specialists. We provide detailed photo documentation and complete adjuster representation.\u003c/p\u003e",
+                                                                   "align":  "center"
+                                                               }
+                                              },
+                                              {
+                                                  "isInner":  true,
+                                                  "elements":  [
+                                                                   {
+                                                                       "widgetType":  "button",
+                                                                       "elements":  [
+
+                                                                                    ],
+                                                                       "elType":  "widget",
+                                                                       "id":  "2dd3191",
+                                                                       "settings":  {
+                                                                                        "align":  "center",
+                                                                                        "typography_typography":  "custom",
+                                                                                        "text":  "Call (806) 699-8464",
+                                                                                        "typography_font_weight":  "700",
+                                                                                        "link":  {
+                                                                                                     "custom_attributes":  "",
+                                                                                                     "url":  "tel:8066998464",
+                                                                                                     "is_external":  "",
+                                                                                                     "nofollow":  ""
+                                                                                                 },
+                                                                                        "button_text_color":  "#FFFFFF",
+                                                                                        "button_background_color":  "#EC7505"
+                                                                                    }
+                                                                   },
+                                                                   {
+                                                                       "widgetType":  "button",
+                                                                       "elements":  [
+
+                                                                                    ],
+                                                                       "elType":  "widget",
+                                                                       "id":  "714f936",
+                                                                       "settings":  {
+                                                                                        "align":  "center",
+                                                                                        "typography_typography":  "custom",
+                                                                                        "text":  "Book Online Inspection",
+                                                                                        "typography_font_weight":  "700",
+                                                                                        "link":  {
+                                                                                                     "custom_attributes":  "",
+                                                                                                     "url":  "https://amarilloroofingcontractor.com/contact/",
+                                                                                                     "is_external":  "",
+                                                                                                     "nofollow":  ""
+                                                                                                 },
+                                                                                        "button_text_color":  "#FFFFFF",
+                                                                                        "button_background_color":  "#0077B6"
+                                                                                    }
+                                                                   }
+                                                               ],
+                                                  "elType":  "container",
+                                                  "id":  "53b4181",
+                                                  "settings":  {
+                                                                   "margin":  {
+                                                                                  "left":  "0",
+                                                                                  "bottom":  "25",
+                                                                                  "top":  "0",
+                                                                                  "right":  "0",
+                                                                                  "isLinked":  false,
+                                                                                  "unit":  "px"
+                                                                              },
+                                                                   "flex_direction":  "row",
+                                                                   "flex_wrap":  "wrap",
+                                                                   "align_items":  "center",
+                                                                   "justify_content":  "center"
+                                                               }
+                                              },
+                                              {
+                                                  "widgetType":  "text-editor",
+                                                  "elements":  [
+
+                                                               ],
+                                                  "elType":  "widget",
+                                                  "id":  "ee3303a",
+                                                  "settings":  {
+                                                                   "editor":  "\u003cp style=\"text-align: center; font-size: 0.95rem; color: #cbd5e1; margin-bottom: 0;\"\u003eExplore our core \u003ca href=\"https://amarilloroofingcontractor.com/storm-damage-roofing/\" style=\"color: #FFFFFF; text-decoration: underline;\"\u003eStorm Damage Roofing\u003c/a\u003e services, \u003ca href=\"https://amarilloroofingcontractor.com/residential-roofing/\" style=\"color: #FFFFFF; text-decoration: underline;\"\u003eResidential Roofing\u003c/a\u003e solutions, and \u003ca href=\"https://amarilloroofingcontractor.com/gutter-installation/\" style=\"color: #FFFFFF; text-decoration: underline;\"\u003eSeamless Gutter Installations\u003c/a\u003e across \u003ca href=\"https://amarilloroofingcontractor.com/\" style=\"color: #FFFFFF; text-decoration: underline;\"\u003eAmarillo\u003c/a\u003e, \u003ca href=\"https://amarilloroofingcontractor.com/bushland-tx-roofing/\" style=\"color: #FFFFFF; text-decoration: underline;\"\u003eBushland TX\u003c/a\u003e, and \u003ca href=\"https://amarilloroofingcontractor.com/canyon-tx-roofing/\" style=\"color: #FFFFFF; text-decoration: underline;\"\u003eCanyon TX\u003c/a\u003e.\u003c/p\u003e",
+                                                                   "align":  "center"
+                                                               }
+                                              }
+                                          ],
+                             "elType":  "container",
+                             "id":  "389cf63",
+                             "settings":  {
+                                              "border_radius":  {
+                                                                    "left":  "10",
+                                                                    "bottom":  "10",
+                                                                    "top":  "10",
+                                                                    "right":  "10",
+                                                                    "isLinked":  true,
+                                                                    "unit":  "px"
+                                                                },
+                                              "background_background":  "classic",
+                                              "flex_direction":  "column",
+                                              "background_color":  "#023E8A",
+                                              "align_items":  "center",
+                                              "padding":  {
+                                                              "left":  "30",
+                                                              "bottom":  "45",
+                                                              "top":  "45",
+                                                              "right":  "30",
+                                                              "isLinked":  false,
+                                                              "unit":  "px"
+                                                          }
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "47ffff5",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  960
+                                         },
+                         "content_width":  "boxed",
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "20",
+                                         "top":  "20",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     }
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "33c2e45",
+                             "settings":  {
+                                              "header_size":  "h2",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Frequently Asked Questions: Amarillo Hail Damage \u0026 Repairs"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "5fca458",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Who should I call first after a hailstorm in Amarillo: the roofer or the insurance company?"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "7009446",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eCall a licensed, local roofing contractor first for a free photographic inspection. An experienced roofer verifies whether your roof sustained legitimate functional damage before you contact your insurer. If no damage exists, you avoid opening an unnecessary claim on your permanent insurance history.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "d0802f5",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "How long do I have to file a hail damage roof claim in Texas?"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "3e251d0",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eMost standard Texas homeowners insurance policies provide up to one year (365 days) from the certified storm date to file a claim. However, you should initiate your claim within 30 to 60 days to prevent secondary weather leaks that insurance carriers may classify as unmitigated maintenance neglect.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "954487a",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Can an insurance company drop me or raise my rates for filing a hail claim in Texas?"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "842ba59",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eNo. Under Texas Department of Insurance (TDI) regulations, weather-related storm damage is classified as an \"Act of God.\" Insurance companies cannot cancel your policy, refuse renewal, or raise your individual premiums solely because you filed a legitimate weather claim.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "5679596",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "How much hail damage warrants a full roof replacement?"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "63d6216",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eInsurance adjusters typically require 8 to 10 verified hail strikes within a 10-foot by 10-foot (100 square feet) test square across at least two directional roof slopes. If hail strikes are widespread, soft metals are dented, and shingles fail the brittleness test, a full replacement is approved.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         },
+                         {
+                             "widgetType":  "heading",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "086e47f",
+                             "settings":  {
+                                              "header_size":  "h3",
+                                              "typography_font_weight":  "700",
+                                              "title_color":  "#023E8A",
+                                              "align":  "left",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "title":  "Can a roofing contractor pay or waive my insurance deductible in Texas?"
+                                          }
+                         },
+                         {
+                             "widgetType":  "text-editor",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "0908298",
+                             "settings":  {
+                                              "editor":  "\u003cp style=\"line-height: 1.75; color: #334155;\"\u003eNo. Under Texas House Bill 2102 (effective September 1, 2019), it is a state violation and Class B misdemeanor for a contractor to pay, waive, rebate, or absorb an insured\u0027s deductible. Responsible Amarillo roofers operate in strict legal compliance, providing verified invoices to your carrier.\u003c/p\u003e",
+                                              "align":  "left"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "8c0764e",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  960
+                                         },
+                         "content_width":  "boxed",
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "50",
+                                         "top":  "20",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     }
+                     }
+    }
+]

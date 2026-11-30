@@ -1,0 +1,162 @@
+{
+  "site": "https://amarilloroofingcontractor.com",
+  "business_model": "Mode B - Independent Local Referral & Lead Generation Platform (No fake streetAddress, no fake reviews, zero unverified certifications)",
+  "phone_display": "(806) 699-8464",
+  "phone_tel": "tel:8066998464",
+  "pages": [
+    {
+      "slug": "/",
+      "role": "Homepage (Master Hub - 19-Block Class 35 Architecture)",
+      "intent": "Local Transactional",
+      "primary_kw": "roofing contractor Amarillo TX",
+      "secondary_kws": ["Amarillo roofing company", "roof repair Amarillo TX", "roof replacement Amarillo", "24/7 emergency roof repair Amarillo"],
+      "h1": "Roofing Contractor in Amarillo, TX: Trusted Roof Repair & Replacement",
+      "seo_title": "Roofing Contractor in Amarillo, TX | 24/7 Roof Repair & Replacement",
+      "meta_description": "Connect with experienced local roofing contractors in Amarillo, TX for 24/7 emergency leak tarping, Class 4 hail replacement & free 21-point photo inspections. Call (806) 699-8464.",
+      "links_out": ["/emergency-roof-repair/", "/residential-roofing/", "/storm-damage-roofing/", "/commercial-roofing/", "/gutter-installation/", "/siding/", "/bushland-tx-roofing/", "/canyon-tx-roofing/", "/hereford-tx/", "/borger-tx-roofing/", "/2026/09/27/hail-damage-roof-repair-amarillo-guide/", "/about-us/", "/contact/"]
+    },
+    {
+      "slug": "/emergency-roof-repair/",
+      "role": "Pillar 1 Hub: 24/7 Emergency Roofing (20-Block Class 46 Architecture)",
+      "intent": "Emergency / Immediate Transactional",
+      "primary_kw": "24/7 emergency roof repair Amarillo TX",
+      "secondary_kws": ["emergency roof tarping Amarillo", "same day roof leak repair Amarillo", "24 hour roofer Amarillo", "after hours storm roof repair"],
+      "h1": "24/7 Emergency Roof Repair & Tarping in Amarillo, TX",
+      "seo_title": "24/7 Emergency Roof Repair Amarillo TX | Urgent Tarping & Leak Triage",
+      "meta_description": "Active roof leak or storm blow-off in Amarillo? Call (806) 699-8464 for 24/7 emergency dispatch, heavy-duty waterproof tarping & urgent leak containment.",
+      "links_out": ["/", "/storm-damage-roofing/", "/residential-roofing/", "/commercial-roofing/", "/contact/"]
+    },
+    {
+      "slug": "/residential-roofing/",
+      "role": "Pillar 2 Hub: Residential Roofing (20-Block Class 46 Architecture)",
+      "intent": "Commercial / Local Transactional",
+      "primary_kw": "residential roofing Amarillo TX",
+      "secondary_kws": ["roof replacement Amarillo TX", "Class 4 shingles Amarillo", "standing seam metal roof Amarillo", "home roof repair Amarillo"],
+      "h1": "Residential Roofing & Roof Replacement in Amarillo, TX",
+      "seo_title": "Residential Roofing Amarillo TX | Class 4 Shingles & Metal Roofs",
+      "meta_description": "Upgrade your Amarillo home with UL 2218 Class 4 impact-resistant shingles or 24-gauge standing seam metal roofs built for 130 mph winds. Free inspections: (806) 699-8464.",
+      "links_out": ["/", "/emergency-roof-repair/", "/storm-damage-roofing/", "/gutter-installation/", "/bushland-tx-roofing/", "/canyon-tx-roofing/", "/contact/"]
+    },
+    {
+      "slug": "/storm-damage-roofing/",
+      "role": "Pillar 3 Hub: Storm, Hail & Wind Restoration (20-Block Class 46 Architecture)",
+      "intent": "Commercial / Restoration Local Transactional",
+      "primary_kw": "storm damage roof repair Amarillo TX",
+      "secondary_kws": ["hail damage roof repair Amarillo", "wind damage roof repair Amarillo", "roof insurance claim inspection Amarillo", "Texas HB 2102 roofer"],
+      "h1": "Storm, Hail & Wind Damage Roof Repair in Amarillo, TX",
+      "seo_title": "Hail & Storm Damage Roof Repair Amarillo TX | 21-Point Photo Audit",
+      "meta_description": "Hit by Panhandle hail or 70+ mph winds? Get a free 21-point photographic roof inspection & HB 2102 compliant insurance documentation in Amarillo. Call (806) 699-8464.",
+      "links_out": ["/", "/emergency-roof-repair/", "/residential-roofing/", "/2026/09/27/hail-damage-roof-repair-amarillo-guide/", "/contact/"]
+    },
+    {
+      "slug": "/commercial-roofing/",
+      "role": "Pillar 4 Hub: Commercial & Flat Roofing (20-Block Class 46 Architecture)",
+      "intent": "Commercial / B2B Local Transactional",
+      "primary_kw": "commercial roofing Amarillo TX",
+      "secondary_kws": ["flat roof repair Amarillo", "TPO roofing contractor Amarillo", "EPDM roof Amarillo", "silicone elastomeric roof coating"],
+      "h1": "Commercial Roofing & Flat Roof Repair in Amarillo, TX",
+      "seo_title": "Commercial Roofing Amarillo TX | TPO, EPDM & Flat Roof Restoration",
+      "meta_description": "Protect Amarillo warehouses, retail plazas & flat-roof facilities with heat-welded TPO membranes, EPDM & silicone coatings. Request an inspection: (806) 699-8464.",
+      "links_out": ["/", "/emergency-roof-repair/", "/storm-damage-roofing/", "/gutter-installation/", "/contact/"]
+    },
+    {
+      "slug": "/gutter-installation/",
+      "role": "Pillar 5A Hub: Seamless Gutters (20-Block Class 46 Architecture)",
+      "intent": "Commercial / Local Transactional",
+      "primary_kw": "seamless gutter installation Amarillo TX",
+      "secondary_kws": ["rain gutter repair Amarillo", "6 inch seamless gutters Amarillo", "gutter replacement Potter County", "downspout drainage"],
+      "h1": "Seamless Gutter Installation & Repair in Amarillo, TX",
+      "seo_title": "Seamless Gutter Installation Amarillo TX | 5 & 6 Inch Rain Gutters",
+      "meta_description": "Prevent Amarillo expansive clay foundation shifting with custom 5-inch & 6-inch seamless aluminum gutters and oversized downspouts. Free quote: (806) 699-8464.",
+      "links_out": ["/", "/residential-roofing/", "/siding/", "/storm-damage-roofing/", "/contact/"]
+    },
+    {
+      "slug": "/siding/",
+      "role": "Pillar 5B Hub: Exterior Siding (20-Block Class 46 Architecture)",
+      "intent": "Commercial / Local Transactional",
+      "primary_kw": "siding installation Amarillo TX",
+      "secondary_kws": ["James Hardie fiber cement siding Amarillo", "vinyl siding repair Amarillo", "hail damaged siding replacement", "steel siding Amarillo"],
+      "h1": "Exterior Siding Installation & Replacement in Amarillo, TX",
+      "seo_title": "Exterior Siding Installation Amarillo TX | Fiber Cement, Steel & Vinyl",
+      "meta_description": "Defend your High Plains exterior from hail and blowing grit with James Hardie fiber-cement, insulated vinyl, and steel siding in Amarillo. Call (806) 699-8464.",
+      "links_out": ["/", "/residential-roofing/", "/gutter-installation/", "/storm-damage-roofing/", "/contact/"]
+    },
+    {
+      "slug": "/bushland-tx-roofing/",
+      "role": "Pillar 7 Geo Spoke: Bushland, TX (20-Block Class 46 Architecture)",
+      "intent": "Local Transactional",
+      "primary_kw": "roofing contractor Bushland TX",
+      "secondary_kws": ["Bushland roof repair 79012", "ranch metal roofing Bushland", "Class 4 shingles Bushland TX"],
+      "h1": "Roofing Contractor in Bushland, TX: Roof Repair & Replacement",
+      "seo_title": "Roofing Contractor in Bushland TX (79012) | Ranch & Home Roofs",
+      "meta_description": "Reliable roofing in Bushland, TX (79012) for open-plains acreage homes, ranches & workshops. Class 4 shingles & 24-gauge metal roofs. Free inspection: (806) 699-8464.",
+      "links_out": ["/", "/emergency-roof-repair/", "/residential-roofing/", "/storm-damage-roofing/", "/canyon-tx-roofing/", "/contact/"]
+    },
+    {
+      "slug": "/canyon-tx-roofing/",
+      "role": "Pillar 7 Geo Spoke: Canyon, TX (20-Block Class 46 Architecture)",
+      "intent": "Local Transactional",
+      "primary_kw": "roofing contractor Canyon TX",
+      "secondary_kws": ["Canyon TX roof replacement 79015", "hail damage roof repair Canyon", "Randall County roofer"],
+      "h1": "Roofing Contractor in Canyon, TX: Repair & Hail Restoration",
+      "seo_title": "Roofing Contractor in Canyon TX (79015) | Hail & Roof Replacement",
+      "meta_description": "Trusted roofing solutions in Canyon, TX and Randall County (79015). Protect homes near WTAMU & Palo Duro winds with Class 4 roofing. Call (806) 699-8464.",
+      "links_out": ["/", "/emergency-roof-repair/", "/residential-roofing/", "/storm-damage-roofing/", "/bushland-tx-roofing/", "/hereford-tx/", "/contact/"]
+    },
+    {
+      "slug": "/hereford-tx/",
+      "role": "Pillar 7 Geo Spoke: Hereford, TX (20-Block Class 46 Architecture)",
+      "intent": "Local Transactional",
+      "primary_kw": "roofing contractor Hereford TX",
+      "secondary_kws": ["Hereford roof repair 79045", "Deaf Smith County roofing", "agricultural commercial roofing Hereford"],
+      "h1": "Roofing Contractor in Hereford, TX: Homes & Ag Buildings",
+      "seo_title": "Roofing Contractor in Hereford TX (79045) | Residential & Commercial",
+      "meta_description": "Connect with experienced roofers serving Hereford, TX & Deaf Smith County (79045) for hail repair, metal barns, TPO & Class 4 shingles. Call (806) 699-8464.",
+      "links_out": ["/", "/emergency-roof-repair/", "/residential-roofing/", "/commercial-roofing/", "/canyon-tx-roofing/", "/contact/"]
+    },
+    {
+      "slug": "/borger-tx-roofing/",
+      "role": "Pillar 7 Geo Spoke: Borger, TX (20-Block Class 46 Architecture)",
+      "intent": "Local Transactional",
+      "primary_kw": "roofing contractor Borger TX",
+      "secondary_kws": ["Borger TX roof repair 79007", "Hutchinson County roofing", "industrial flat roof repair Borger"],
+      "h1": "Roofing Contractor in Borger, TX: Residential & Commercial",
+      "seo_title": "Roofing Contractor in Borger TX (79007) | Storm Repair & TPO",
+      "meta_description": "Full-service roofing referrals in Borger, TX & Hutchinson County (79007). Urgent leak tarping, Class 4 shingles, and commercial flat roofs. Call (806) 699-8464.",
+      "links_out": ["/", "/emergency-roof-repair/", "/residential-roofing/", "/commercial-roofing/", "/storm-damage-roofing/", "/contact/"]
+    },
+    {
+      "slug": "/hail-damage-roof-repair-amarillo-guide/",
+      "role": "Flagship AEO/GEO Authority Blog Guide (plus redirect from old /2026/09/27/ URL if needed)",
+      "intent": "Informational / Commercial Investigation",
+      "primary_kw": "hail damage roof repair Amarillo guide",
+      "secondary_kws": ["Texas HB 2102 roof insurance", "how to spot hail damage on shingles", "Class 4 TDI 542 discount Amarillo"],
+      "h1": "Hail Damage Roof Repair in Amarillo, TX: Complete Homeowner & Claim Guide",
+      "seo_title": "Hail Damage Roof Repair Amarillo TX: Insurance & Inspection Guide",
+      "meta_description": "Learn how to inspect hail bruising, follow Texas HB 2102 deductible laws, meet the 365-day claim deadline, and save 15-25% with Class 4 shingles in Amarillo.",
+      "links_out": ["/", "/storm-damage-roofing/", "/emergency-roof-repair/", "/residential-roofing/", "/contact/"]
+    },
+    {
+      "slug": "/about-us/",
+      "role": "Network Transparency & Standards Page (Mode B Compliant)",
+      "intent": "Navigational / Trust",
+      "primary_kw": "about Amarillo Roofing Contractor",
+      "secondary_kws": ["Amarillo roofing referral network", "Texas HB 2102 compliance standards"],
+      "h1": "About Amarillo Roofing Contractor: Our Panhandle Network & Standards",
+      "seo_title": "About Us | Amarillo Roofing Contractor Referral Network",
+      "meta_description": "Discover how Amarillo Roofing Contractor connects Texas Panhandle homeowners with insured, HB 2102 compliant roofing professionals across Potter & Randall Counties.",
+      "links_out": ["/", "/emergency-roof-repair/", "/residential-roofing/", "/storm-damage-roofing/", "/contact/"]
+    },
+    {
+      "slug": "/contact/",
+      "role": "High-Converting Quote & Emergency Triage Page",
+      "intent": "Transactional / CRO",
+      "primary_kw": "free roof inspection Amarillo TX",
+      "secondary_kws": ["request roofing estimate Amarillo", "emergency roof repair phone (806) 699-8464"],
+      "h1": "Request Your Free 21-Point Roof Inspection in Amarillo, TX",
+      "seo_title": "Contact & Free Roof Inspection | Amarillo Roofing Contractor",
+      "meta_description": "Schedule a 100% free 21-point photographic roof inspection or request 24/7 emergency leak tarping anywhere in Amarillo & the Texas Panhandle. Call (806) 699-8464.",
+      "links_out": ["/", "/emergency-roof-repair/", "/residential-roofing/", "/storm-damage-roofing/", "/about-us/"]
+    }
+  ]
+}

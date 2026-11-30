@@ -1,0 +1,892 @@
+// 1. Top Urgency Banner above header
+add_action( 'wp_body_open', function () {
+    ?>
+    <div id="top-urgency-banner" style="background: linear-gradient(90deg, #023e8a, #0b2545); color: #ffffff; text-align: center; padding: 9px 15px; font-size: 13.5px; font-weight: 600; font-family: 'Open Sans', sans-serif; letter-spacing: 0.3px; border-bottom: 2px solid #ec7505; position: relative; z-index: 99999;">
+        ⚡ <span style="color: #ffbc7d;">Amarillo Storm Notice:</span> Free 21-Point Hail & Wind Damage Inspections Available Today — <a href="tel:8066998464" style="color: #ffffff; text-decoration: underline; font-weight: 700; margin-left: 6px;">Call (806) 699-8464</a>
+    </div>
+    <?php
+} );
+
+// 2. Header Stability, Refined Spacing, Section Padding & Hero Drone Video Styling
+add_action( 'wp_head', function () {
+    ?>
+    <style>
+    /* ==========================================================================
+       HEADER BASE: ROCK-SOLID PURE CSS STICKY, SLEEK & COMPACT
+       ========================================================================== */
+    #masthead {
+        background-color: #D4FBFB !important;
+        width: 100% !important;
+        border-bottom: 1px solid rgba(2, 62, 138, 0.12) !important;
+        position: sticky !important;
+        top: 0 !important;
+        z-index: 999999 !important;
+        height: auto !important;
+        min-height: unset !important;
+        max-height: unset !important;
+        box-shadow: 0 2px 10px rgba(2, 62, 138, 0.08) !important;
+        transform: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .elementor-182 {
+        background-color: transparent !important;
+        height: auto !important;
+        min-height: unset !important;
+        max-height: unset !important;
+        width: 100% !important;
+        transform: none !important;
+    }
+
+    /* Suppress Elementor sticky spacers & motion effects */
+    .elementor-sticky__spacer,
+    .elementor-sticky-spacer {
+        display: none !important;
+        height: 0 !important;
+        min-height: 0 !important;
+        max-height: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+    }
+
+    #masthead .elementor-element,
+    #masthead .elementor-widget-container,
+    #masthead .elementor-motion-effects-container,
+    #masthead .elementor-motion-effects-layer {
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
+    /* COMPACT CONTAINER: max-width 1060px brings Logo and Menu comfortably close */
+    .elementor-182 .elementor-element.elementor-element-35844d7,
+    #masthead .elementor-element-35844d7 {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        max-width: 1060px !important;
+        margin: 0 auto !important;
+        padding: 6px 20px !important;
+        box-sizing: border-box !important;
+        background-color: transparent !important;
+        position: relative !important;
+        height: auto !important;
+        min-height: unset !important;
+    }
+
+    /* ==========================================================================
+       1. LOGO: PROPORTIONATE, CLICKABLE & VERTICALLY CENTERED
+       ========================================================================== */
+    .elementor-182 .elementor-element.elementor-element-826d2ec,
+    #masthead .elementor-element-826d2ec {
+        flex: 0 0 auto !important;
+        width: auto !important;
+        max-width: 240px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        align-self: center !important;
+    }
+    .elementor-182 .elementor-element.elementor-element-f2c5ec8,
+    #masthead .elementor-element-f2c5ec8,
+    #masthead .elementor-widget-site-logo,
+    #masthead .hfe-site-logo,
+    #masthead .hfe-site-logo-set,
+    #masthead .hfe-site-logo-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        display: flex !important;
+        align-items: center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        cursor: pointer !important;
+    }
+    .hfe-site-logo-img {
+        width: 235px !important;
+        max-width: 235px !important;
+        height: auto !important;
+        object-fit: contain !important;
+        display: block !important;
+        margin: 0 !important;
+        cursor: pointer !important;
+    }
+
+    /* ==========================================================================
+       2. DESKTOP NAVIGATION MENU (>= 1025px) - LARGER FONT & REFINED DROPDOWN
+       ========================================================================== */
+    @media (min-width: 1025px) {
+        .elementor-182 .elementor-element.elementor-element-29f3253,
+        #masthead .elementor-element-29f3253 {
+            flex: 0 0 auto !important;
+            width: auto !important;
+            display: flex !important;
+            justify-content: flex-end !important;
+            align-items: center !important;
+            align-self: center !important;
+            margin: 0 0 0 auto !important;
+            padding: 0 !important;
+        }
+        .elementor-182 .elementor-element.elementor-element-bb3b32e,
+        .elementor-182 .elementor-element.elementor-element-bb3b32e > .elementor-widget-container {
+            padding: 0 !important;
+            margin: 0 !important;
+            display: flex !important;
+            align-items: center !important;
+        }
+        .hfe-nav-menu {
+            display: flex !important;
+            align-items: center !important;
+            gap: 4px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            list-style: none !important;
+        }
+        .hfe-nav-menu > li.menu-item {
+            margin: 0 !important;
+            padding: 0 !important;
+            position: relative !important;
+            display: inline-flex !important;
+            align-items: center !important;
+        }
+        /* Top-level menu items: Bold, larger font (17px) */
+        .hfe-nav-menu > li.menu-item > a.hfe-menu-item,
+        .hfe-nav-menu > li.menu-item > .hfe-has-submenu-container > a.hfe-menu-item,
+        .elementor-182 .elementor-element.elementor-element-bb3b32e a.hfe-menu-item {
+            font-family: 'Open Sans', sans-serif !important;
+            font-size: 17px !important;
+            font-weight: 700 !important;
+            color: #023E8A !important;
+            padding: 9px 14px !important;
+            border-radius: 8px !important;
+            text-decoration: none !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 5px !important;
+            transition: color 0.18s ease, background-color 0.18s ease !important;
+            background: transparent !important;
+            white-space: nowrap !important;
+            letter-spacing: 0.15px !important;
+        }
+        .hfe-nav-menu > li.menu-item:hover > a.hfe-menu-item,
+        .hfe-nav-menu > li.menu-item:hover > .hfe-has-submenu-container > a.hfe-menu-item,
+        .hfe-nav-menu > li.current-menu-item > a.hfe-menu-item {
+            color: #EC7505 !important;
+            background-color: rgba(236, 117, 5, 0.09) !important;
+        }
+        .hfe-nav-menu .sub-arrow {
+            display: inline-block !important;
+            margin-left: 3px !important;
+            font-size: 11px !important;
+            vertical-align: middle !important;
+        }
+        /* Dropdown Sub-menu: Generous width, crisp font (15.5px) */
+        .hfe-nav-menu .sub-menu {
+            position: absolute !important;
+            top: 100% !important;
+            left: 0 !important;
+            background: #ffffff !important;
+            box-shadow: 0 12px 30px rgba(2, 62, 138, 0.18) !important;
+            border-radius: 8px !important;
+            border: 1px solid #e2e8f0 !important;
+            border-top: 3px solid #EC7505 !important;
+            min-width: 260px !important;
+            padding: 8px 0 !important;
+            z-index: 99999 !important;
+            list-style: none !important;
+        }
+        .hfe-nav-menu .sub-menu li {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        .hfe-nav-menu .sub-menu li a.hfe-sub-menu-item {
+            font-family: 'Open Sans', sans-serif !important;
+            font-size: 15.5px !important;
+            font-weight: 600 !important;
+            color: #1e293b !important;
+            padding: 11px 22px !important;
+            display: block !important;
+            text-decoration: none !important;
+            transition: all 0.18s ease !important;
+            white-space: normal !important;
+            line-height: 1.35 !important;
+        }
+        .hfe-nav-menu .sub-menu li a.hfe-sub-menu-item:hover {
+            color: #EC7505 !important;
+            background-color: #f8fafc !important;
+            padding-left: 26px !important;
+        }
+        #custom-mobile-menu-drawer {
+            display: none !important;
+        }
+    }
+
+    /* ==========================================================================
+       3. MOBILE & TABLET HEADER (<= 1024px)
+       ========================================================================== */
+    @media (max-width: 1024px) {
+        #masthead .elementor-element-35844d7 {
+            display: flex !important;
+            flex-direction: row !important;
+            flex-wrap: nowrap !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            padding: 8px 16px !important;
+            position: relative !important;
+            width: 100% !important;
+        }
+
+        .elementor-182 .elementor-element.elementor-element-826d2ec,
+        #masthead .elementor-element-826d2ec {
+            order: 1 !important;
+            max-width: 200px !important;
+            min-width: 170px !important;
+            flex: 0 0 auto !important;
+            display: flex !important;
+            align-items: center !important;
+            align-self: center !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        .hfe-site-logo-img {
+            width: 185px !important;
+            max-width: 185px !important;
+            height: auto !important;
+            display: block !important;
+            margin: 0 !important;
+        }
+
+        .elementor-182 .elementor-element.elementor-element-29f3253,
+        #masthead .elementor-element-29f3253 {
+            order: 2 !important;
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            width: auto !important;
+            flex: 0 0 auto !important;
+            margin: 0 0 0 auto !important;
+            padding: 0 !important;
+            align-items: center !important;
+            align-self: center !important;
+            justify-content: flex-end !important;
+        }
+
+        .elementor-182 .elementor-element.elementor-element-bb3b32e,
+        #masthead .elementor-element-bb3b32e,
+        #masthead .elementor-element-bb3b32e > .elementor-widget-container {
+            display: flex !important;
+            align-items: center !important;
+            align-self: center !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            width: auto !important;
+        }
+
+        .hfe-nav-menu__toggle {
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            align-items: center !important;
+            justify-content: center !important;
+            align-self: center !important;
+            width: 44px !important;
+            height: 44px !important;
+            background: #ffffff !important;
+            border: 2px solid #023E8A !important;
+            border-radius: 8px !important;
+            cursor: pointer !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            box-shadow: 0 2px 6px rgba(2, 62, 138, 0.2) !important;
+        }
+        .hfe-nav-menu__toggle svg {
+            width: 22px !important;
+            height: 22px !important;
+            fill: #023E8A !important;
+            margin: 0 !important;
+            transition: transform 0.2s ease;
+        }
+
+        .elementor-element-bb3b32e nav {
+            display: none !important;
+        }
+
+        #custom-mobile-menu-drawer {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background: #ffffff;
+            border-top: 2px solid #EC7505;
+            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+            z-index: 99999999;
+            padding: 10px 0 15px 0;
+            box-sizing: border-box;
+        }
+        #custom-mobile-menu-drawer.drawer-open {
+            display: block !important;
+            animation: mobileDrawerAnim 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes mobileDrawerAnim {
+            from { opacity: 0; transform: translateY(-8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .mobile-drawer-links {
+            list-style: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        .mobile-drawer-item {
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .mobile-drawer-item a.main-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 13px 20px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            color: #023E8A;
+            text-decoration: none;
+            transition: all 0.15s ease;
+        }
+        .mobile-drawer-item a.main-link:active,
+        .mobile-drawer-item a.main-link:hover {
+            background: #fff8f1;
+            color: #EC7505;
+        }
+        .mobile-sub-toggle-btn {
+            background: none;
+            border: none;
+            padding: 0 8px;
+            font-size: 14px;
+            color: #023E8A;
+            cursor: pointer;
+            line-height: 1;
+        }
+        .mobile-drawer-sub {
+            display: none;
+            background: #f8fafc;
+            list-style: none !important;
+            padding: 4px 0 !important;
+            margin: 0 !important;
+            border-top: 1px solid #e2e8f0;
+        }
+        .mobile-drawer-sub.sub-open {
+            display: block !important;
+        }
+        .mobile-drawer-sub li a {
+            display: block;
+            padding: 10px 20px 10px 34px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 14.5px;
+            font-weight: 600;
+            color: #334155;
+            text-decoration: none;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .mobile-drawer-sub li a:active,
+        .mobile-drawer-sub li a:hover {
+            color: #EC7505;
+            background: #ffffff;
+        }
+        .mobile-drawer-cta {
+            padding: 14px 20px 5px 20px;
+        }
+        .mobile-drawer-cta a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: #EC7505;
+            color: #ffffff !important;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 15px;
+            font-weight: 800;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(236, 117, 5, 0.35);
+        }
+    }
+
+    /* ==========================================================================
+       4. HERO DRONE VIDEO BACKGROUND (DESKTOP & MOBILE OPTIMIZED)
+       ========================================================================== */
+    .elementor-element-eef2e01 {
+        position: relative !important;
+        overflow: hidden !important;
+        background: radial-gradient(circle at 50% 25%, #182e4e 0%, #0b1320 85%) !important;
+    }
+    @media (min-width: 769px) {
+        .elementor-element-094f614 {
+            background-image: url('https://amarilloroofingcontractor.com/wp-content/uploads/2026/01/residential-roofing-amarillo-tx.webp.webp') !important;
+            background-position: center center !important;
+            background-size: cover !important;
+        }
+    }
+    @media (max-width: 768px) {
+        .hero-drone-video-wrap {
+            display: none !important;
+        }
+        .elementor-element-eef2e01,
+        .elementor-element-094f614,
+        .elementor-element-a79c286,
+        .elementor-element-9484f04,
+        .elementor-element-45a16b3,
+        .elementor-element-08da4fe {
+            background: radial-gradient(circle at 50% 25%, #182e4e 0%, #0b1320 85%) !important;
+            background-image: none !important;
+        }
+        /* Mobile Instant LCP Text Paint */
+        .elementor-element-eef2e01 h1.elementor-heading-title,
+        .elementor-element-094f614 h1.elementor-heading-title,
+        .elementor-element-76c69f3 .elementor-heading-title,
+        .elementor-element-d91c6c9 .elementor-heading-title {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+            text-rendering: optimizeSpeed !important;
+            font-display: swap !important;
+        }
+    }
+
+    /* Instant Hero Elements Visibility (Eliminates animation delay for 98+ Speed Index) */
+    .elementor-element-eef2e01 .elementor-invisible,
+    .elementor-element-094f614 .elementor-invisible {
+        visibility: visible !important;
+        opacity: 1 !important;
+        animation: none !important;
+    }
+
+    /* Below the fold content-visibility for maximum mobile/desktop rendering speed */
+    .elementor-220 .elementor-element.elementor-element-dea1979 {
+        content-visibility: auto;
+        contain-intrinsic-size: 600px;
+    }
+
+    .hero-drone-video-wrap {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        overflow: hidden !important;
+        z-index: 0 !important;
+        pointer-events: none !important;
+    }
+
+    .hero-drone-video-player {
+        position: absolute !important;
+        top: 50% !important;
+        left: 50% !important;
+        width: 100% !important;
+        height: 100% !important;
+        transform: translate(-50%, -50%) !important;
+        object-fit: cover !important;
+        object-position: center center !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        opacity: 0.88 !important;
+    }
+
+    /* Dark luxury contrast overlay: ensures all text & CTAs are 100% crystal clear */
+    .hero-drone-video-overlay {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        background: linear-gradient(180deg, rgba(6, 11, 20, 0.62) 0%, rgba(6, 11, 20, 0.82) 100%) !important;
+        z-index: 1 !important;
+    }
+
+    /* Ensure hero content sits securely on top of video and overlay */
+    .elementor-element-eef2e01 > .e-con-inner {
+        position: relative !important;
+        z-index: 2 !important;
+    }
+
+    /* ==========================================================================
+       5. SINGLE POST CONTAINER STYLING (Elementor sections left to native editor)
+       ========================================================================== */
+    @media (min-width: 1025px) {
+        body.single-post main#content,
+        body.single main#content {
+            padding-top: 50px;
+            padding-bottom: 50px;
+            max-width: 920px;
+            margin: 0 auto;
+        }
+    }
+    @media (max-width: 1024px) {
+        body.single-post main#content,
+        body.single main#content {
+            padding: 30px 20px;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+    }
+
+    /* Single Post Clean Typography */
+    body.single-post .entry-title,
+    body.single .entry-title {
+        font-family: 'Open Sans', sans-serif !important;
+        font-size: 2.1rem !important;
+        line-height: 1.25 !important;
+        font-weight: 800 !important;
+        color: #0b2545 !important;
+        margin: 0 0 25px 0 !important;
+    }
+    body.single-post .page-content p,
+    body.single .page-content p {
+        font-family: 'Open Sans', sans-serif !important;
+        font-size: 16px !important;
+        line-height: 1.7 !important;
+        color: #334155 !important;
+    }
+    body.single-post .page-content h2,
+    body.single .page-content h2 {
+        font-family: 'Open Sans', sans-serif !important;
+        font-size: 1.6rem !important;
+        color: #023e8a !important;
+        font-weight: 700 !important;
+        margin: 35px 0 15px 0 !important;
+    }
+
+    /* ==========================================================================
+       6. TRUST BADGES & STICKY CALL BAR
+       ========================================================================== */
+    .trust-badges-bar {
+        background: #f8fafc;
+        border-top: 1px solid #e2e8f0;
+        border-bottom: 2px solid #cbd5e1;
+        padding: 20px 15px;
+        font-family: 'Open Sans', sans-serif;
+    }
+    .trust-badges-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+    .trust-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #1e293b;
+        font-weight: 700;
+        font-size: 13.5px;
+        padding: 8px 14px;
+        background: #ffffff;
+        border-radius: 8px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+    .trust-item svg {
+        width: 20px;
+        height: 20px;
+        fill: #d97706;
+        flex-shrink: 0;
+    }
+    .brands-tagline {
+        width: 100%;
+        text-align: center;
+        font-size: 11.5px;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+        color: #64748b;
+        font-weight: 800;
+        margin-bottom: 8px;
+    }
+
+    /* Mobile Sticky Call Bar */
+    .mobile-sticky-call-bar {
+        display: none;
+    }
+    @media (max-width: 767px) {
+        .mobile-sticky-call-bar {
+            display: flex;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #d97706;
+            color: #ffffff;
+            z-index: 999999;
+            box-shadow: 0 -3px 12px rgba(0,0,0,0.25);
+            padding: 13px 15px;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 15px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-align: center;
+        }
+        .mobile-sticky-call-bar:hover, .mobile-sticky-call-bar:active {
+            background: #b45309;
+            color: #ffffff;
+        }
+        .mobile-sticky-call-bar svg {
+            margin-right: 8px;
+            width: 18px;
+            height: 18px;
+            fill: #ffffff;
+        }
+        body {
+            padding-bottom: 55px !important;
+        }
+    }
+    </style>
+    <?php
+} );
+
+// 3. Footer Script (Drone Video Injection, Logo Click, Mobile Drawer, Clean Elements)
+add_action( 'wp_footer', function () {
+    ?>
+    <script>
+    (function() {
+        function initSnippet8() {
+            // 1. Remove phone number & Contact Us widgets from DOM
+            var phoneContainer = document.querySelector('.elementor-element-75ac0fb');
+            if (phoneContainer) phoneContainer.remove();
+            var contactBtnContainer = document.querySelector('.elementor-element-c06d253');
+            if (contactBtnContainer) contactBtnContainer.remove();
+
+            // 2. Make Logo click navigate to Homepage
+            var logoContainer = document.querySelector('.hfe-site-logo-container') || document.querySelector('.elementor-widget-site-logo');
+            if (logoContainer) {
+                var existingAnchor = logoContainer.querySelector('a');
+                if (!existingAnchor) {
+                    var img = logoContainer.querySelector('img');
+                    if (img) {
+                        var a = document.createElement('a');
+                        a.href = 'https://amarilloroofingcontractor.com/';
+                        a.setAttribute('rel', 'home');
+                        a.setAttribute('aria-label', 'Amarillo Roofing Contractor Home');
+                        a.style.display = 'block';
+                        a.style.cursor = 'pointer';
+                        img.parentNode.insertBefore(a, img);
+                        a.appendChild(img);
+                    }
+                }
+                logoContainer.style.cursor = 'pointer';
+                logoContainer.addEventListener('click', function(e) {
+                    if (e.target.tagName !== 'A' && !e.target.closest('a')) {
+                        window.location.href = 'https://amarilloroofingcontractor.com/';
+                    }
+                });
+            }
+
+            // 3. Mobile menu drawer - lazy build when needed
+            function ensureMobileDrawer() {
+                var masthead = document.getElementById('masthead');
+                if (masthead && !document.getElementById('custom-mobile-menu-drawer')) {
+                    var drawer = document.createElement('div');
+                    drawer.id = 'custom-mobile-menu-drawer';
+                    drawer.innerHTML = `
+                        <ul class="mobile-drawer-links">
+                            <li class="mobile-drawer-item"><a href="https://amarilloroofingcontractor.com/" class="main-link">Home</a></li>
+                            <li class="mobile-drawer-item">
+                                <a href="javascript:void(0);" class="main-link toggle-sub" data-target="sub-services">
+                                    Services <span class="mobile-sub-toggle-btn">▼</span>
+                                </a>
+                                <ul id="sub-services" class="mobile-drawer-sub">
+                                    <li><a href="https://amarilloroofingcontractor.com/residential-roofing/">Residential Roofing</a></li>
+                                    <li><a href="https://amarilloroofingcontractor.com/commercial-roofing/">Commercial Roofing</a></li>
+                                    <li><a href="https://amarilloroofingcontractor.com/storm-damage-roofing/">Storm Damage Roofing</a></li>
+                                    <li><a href="https://amarilloroofingcontractor.com/gutter-installation/">Gutter &amp; Downspout</a></li>
+                                    <li><a href="https://amarilloroofingcontractor.com/siding/">Siding</a></li>
+                                </ul>
+                            </li>
+                            <li class="mobile-drawer-item"><a href="https://amarilloroofingcontractor.com/about-us/" class="main-link">About Us</a></li>
+                            <li class="mobile-drawer-item">
+                                <a href="javascript:void(0);" class="main-link toggle-sub" data-target="sub-locations">
+                                    Service Area <span class="mobile-sub-toggle-btn">▼</span>
+                                </a>
+                                <ul id="sub-locations" class="mobile-drawer-sub">
+                                    <li><a href="https://amarilloroofingcontractor.com/canyon-tx-roofing/">Canyon TX</a></li>
+                                    <li><a href="https://amarilloroofingcontractor.com/hereford-tx/">Hereford TX</a></li>
+                                    <li><a href="https://amarilloroofingcontractor.com/bushland-tx-roofing/">Bushland TX</a></li>
+                                    <li><a href="https://amarilloroofingcontractor.com/borger-tx-roofing/">Borger TX</a></li>
+                                </ul>
+                            </li>
+                            <li class="mobile-drawer-item">
+                                <a href="javascript:void(0);" class="main-link toggle-sub" data-target="sub-blog">
+                                    Blog <span class="mobile-sub-toggle-btn">▼</span>
+                                </a>
+                                <ul id="sub-blog" class="mobile-drawer-sub">
+                                    <li><a href="https://amarilloroofingcontractor.com/blog/">All Blog Posts</a></li>
+                                    <li><a href="https://amarilloroofingcontractor.com/2026/09/27/hail-damage-roof-repair-amarillo-guide/">Hail Damage Roof Repair Guide</a></li>
+                                </ul>
+                            </li>
+                            <li class="mobile-drawer-item"><a href="https://amarilloroofingcontractor.com/contact/" class="main-link">Contact</a></li>
+                        </ul>
+                        <div class="mobile-drawer-cta">
+                            <a href="tel:8066998464">📞 Call (806) 699-8464</a>
+                        </div>
+                    `;
+                    masthead.appendChild(drawer);
+
+                    var subToggles = drawer.querySelectorAll('.toggle-sub');
+                    subToggles.forEach(function(st) {
+                        st.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            var targetId = this.getAttribute('data-target');
+                            var subMenu = document.getElementById(targetId);
+                            var arrow = this.querySelector('.mobile-sub-toggle-btn');
+                            if (subMenu) {
+                                subMenu.classList.toggle('sub-open');
+                                if (subMenu.classList.contains('sub-open')) {
+                                    if (arrow) arrow.textContent = '▲';
+                                } else {
+                                    if (arrow) arrow.textContent = '▼';
+                                }
+                            }
+                        });
+                    });
+                }
+            }
+
+            // Only construct drawer immediately if on mobile
+            if (window.innerWidth <= 768) {
+                ensureMobileDrawer();
+            }
+
+            // 4. Hamburger Button Click Listener
+            var toggleBtn = document.querySelector('.hfe-nav-menu__toggle');
+            if (toggleBtn) {
+                toggleBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    ensureMobileDrawer();
+                    var d = document.getElementById('custom-mobile-menu-drawer');
+                    if (d) {
+                        d.classList.toggle('drawer-open');
+                    }
+                });
+            }
+
+            // Close drawer when clicking outside
+            document.addEventListener('click', function(e) {
+                var d = document.getElementById('custom-mobile-menu-drawer');
+                var btn = document.querySelector('.hfe-nav-menu__toggle');
+                if (d && d.classList.contains('drawer-open')) {
+                    if (!d.contains(e.target) && (!btn || !btn.contains(e.target))) {
+                        d.classList.remove('drawer-open');
+                    }
+                }
+            });
+
+            // 5. Inject Drone Video into Homepage Hero Section (Deferred to interaction for 0ms TBT)
+            var isHomePage = document.body.classList.contains('home') || window.location.pathname === '/' || window.location.pathname === '';
+            var isDesktop = window.innerWidth > 768 && !(/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent));
+            if (isHomePage && isDesktop) {
+                var videoLoaded = false;
+                function loadDroneVideo() {
+                    if (videoLoaded) return;
+                    videoLoaded = true;
+                    var hero = document.querySelector('.elementor-element-eef2e01');
+                    if (hero && !document.querySelector('.hero-drone-video-wrap')) {
+                        var videoWrap = document.createElement('div');
+                        videoWrap.className = 'hero-drone-video-wrap';
+                        videoWrap.innerHTML = `
+                            <video playsinline autoplay muted loop preload="none" poster="https://amarilloroofingcontractor.com/wp-content/uploads/2026/01/professional-roofing-contractor-in-amarillo-tx-built-for-texas-weather.jpg" class="hero-drone-video-player">
+                                <source src="https://amarilloroofingcontractor.com/wp-content/uploads/2026/09/amarillo-residential-roofing-drone-view.mp4" type="video/mp4">
+                            </video>
+                            <div class="hero-drone-video-overlay"></div>
+                        `;
+                        hero.insertBefore(videoWrap, hero.firstChild);
+
+                        var vidEl = videoWrap.querySelector('video');
+                        if (vidEl) {
+                            vidEl.muted = true;
+                            var p = vidEl.play();
+                            if (p !== undefined) {
+                                p.catch(function() {});
+                            }
+                        }
+                    }
+                    window.removeEventListener('scroll', loadDroneVideo);
+                    window.removeEventListener('mousemove', loadDroneVideo);
+                    window.removeEventListener('touchstart', loadDroneVideo);
+                }
+
+                window.addEventListener('scroll', loadDroneVideo, { passive: true });
+                window.addEventListener('mousemove', loadDroneVideo, { passive: true });
+                window.addEventListener('touchstart', loadDroneVideo, { passive: true });
+                setTimeout(loadDroneVideo, 2500);
+            }
+        }
+
+        if ('requestIdleCallback' in window) {
+            requestIdleCallback(initSnippet8);
+        } else {
+            setTimeout(initSnippet8, 80);
+        }
+    })();
+    </script>
+
+    <?php
+    if ( is_front_page() ) {
+        ?>
+        <div id="home-trust-badges-wrapper" style="display:none;">
+            <div class="trust-badges-bar">
+                <div class="brands-tagline">Premium Materials Installed & Quality Standards</div>
+                <div class="trust-badges-inner">
+                    <div class="trust-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                        <span>Class 4 Impact-Resistant</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 13.17l7.59-7.59L21 7l-9 10z"/></svg>
+                        <span>Free 21-Point Inspection</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                        <span>Insurance Claim Specialists</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 2L1 21h22L12 2zm0 3.99L19.53 19H4.47L12 5.99zM11 16h2v2h-2zm0-6h2v4h-2z"/></svg>
+                        <span>24/7 Emergency Storm Dispatch</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <span>GAF & Owens Corning Materials</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            var badges = document.getElementById("home-trust-badges-wrapper");
+            var hero = document.querySelector(".elementor-element-eef2e01");
+            if (badges && hero) {
+                hero.parentNode.insertBefore(badges, hero.nextSibling);
+                badges.style.display = "block";
+            }
+        });
+        </script>
+        <?php
+    }
+    ?>
+    <!-- Mobile Sticky Call Bar -->
+    <a href="tel:8066998464" class="mobile-sticky-call-bar" aria-label="Call for Free Estimate">
+        <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.05 15.05 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1.01A11.36 11.36 0 0 1 8.5 3.99c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1-.11-.01-.38-.11-.99-.11z"/></svg>
+        CALL (806) 699-8464 — FREE INSPECTION
+    </a>
+    <?php
+} );

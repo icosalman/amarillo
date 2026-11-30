@@ -1,0 +1,67 @@
+=== res_page_raw.json ===
+
+--- Section 0 [id: 094f614] ---
+  Column 0 [id: 040eb2c]
+    [96c77bf] None | Title: '' | Link: ''
+    [7faa0c2] None | Title: '' | Link: ''
+
+--- Section 1 [id: dea1979] ---
+  Column 0 [id: 54174a4]
+    [24584a2] heading | Title: 'Trusted Local Specialists for Amarillo Homeowners' | Link: ''
+    [1c03ac7] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="107" data-end="203">The High Plains climate is hard on roofs.<br data-start="148" data-end="151" />You face high winds, hail, and stron...
+  Column 1 [id: 770b93f]
+
+--- Section 2 [id: a68c661] ---
+  Column 0 [id: 8c88b67]
+  Column 1 [id: cae3c3c]
+  Column 2 [id: 52fcc62]
+    [74d9fbd] icon-box | Title: '' | Link: ''
+    [8d77b7a] icon-box | Title: '' | Link: ''
+    [09e9509] icon-box | Title: '' | Link: ''
+    [3e5f7d7] icon-box | Title: '' | Link: ''
+
+--- Section 3 [id: 9e983af] ---
+  Column 0 [id: 9848ccf]
+  Column 1 [id: d717a1f]
+
+--- Section 4 [id: 968ba9c] ---
+  Column 0 [id: 0b175d3]
+  Column 1 [id: 9b24038]
+  Column 2 [id: b1e4f92]
+  Column 3 [id: 4ad86b1]
+  Column 4 [id: 94e91d4]
+
+--- Section 5 [id: 7f62528] ---
+  Column 0 [id: 867e3d3]
+  Column 1 [id: 74dceca]
+
+--- Section 6 [id: 6342b74] ---
+  Column 0 [id: c7bf5c4]
+  Column 1 [id: 1af2fb7]
+    [634d857] None | Title: '' | Link: ''
+    [f292f4b] None | Title: '' | Link: ''
+
+--- Section 7 [id: cb40c7f] ---
+  Column 0 [id: e3ff628]
+  Column 1 [id: 0d9b8e4]
+
+--- Section 8 [id: 0a4497c] ---
+  Column 0 [id: 7d932b7]
+  Column 1 [id: e1cf572]
+    [97f9381] heading | Title: 'Our Simple & Transparent 4-Step Process' | Link: ''
+    [5de6e85] None | Title: '' | Link: ''
+
+--- Section 9 [id: 0b7aea3] ---
+  Column 0 [id: 09cb403]
+  Column 1 [id: 9f464b3]
+
+--- Section 10 [id: c271d53] ---
+  Column 0 [id: ea91d0c]
+    [2b917a0] heading | Title: 'FAQ' | Link: ''
+    [7e40ed7] nested-accordion | Title: '' | Link: ''
+    [955cb63] nested-accordion | Title: '' | Link: ''
+    [5cf6cf9] nested-accordion | Title: '' | Link: ''
+    [9ec4531] nested-accordion | Title: '' | Link: ''
+    [02f4609] nested-accordion | Title: '' | Link: ''
+    [6e35be2] nested-accordion | Title: '' | Link: ''

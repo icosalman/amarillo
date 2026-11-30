@@ -1,0 +1,234 @@
+[
+  {
+    "id": "9388365",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "60",
+        "right": "30",
+        "bottom": "60",
+        "left": "30",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#023E8A"
+    },
+    "elements": [
+      {
+        "id": "c8f3a61",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Roofing Contractor in Borger TX \u2014 Roof Repair & Replacement",
+          "header_size": "h1",
+          "align": "center",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Open Sans",
+          "typography_font_weight": "700"
+        },
+        "elements": []
+      },
+      {
+        "id": "9f77bb0",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"text-align: center; color: #f1f5f9; font-size: 1.15rem; max-width: 900px; margin: 15px auto;\">Need an experienced, trustworthy <strong>roofing contractor in Borger, TX</strong>? Located about 45 minutes northeast of Amarillo in Hutchinson County, Borger is home to hardworking Texas families, oil refineries, and local businesses that endure harsh High Plains weather swings. Between sudden Panhandle hailstorms, 60+ mph high-wind gusts, and intense summer UV heat, your roof faces relentless punishment. At <a href=\"https://amarilloroofingcontractor.com/\" style=\"color: #EC7505; text-decoration: underline;\">Amarillo Roofing Contractor</a>, we deliver dependable roof inspections, emergency <a href=\"https://amarilloroofingcontractor.com/storm-damage-roofing/\" style=\"color: #EC7505; text-decoration: underline;\">storm damage repairs</a>, and full <a href=\"https://amarilloroofingcontractor.com/residential-roofing/\" style=\"color: #EC7505; text-decoration: underline;\">residential roof replacements</a> for property owners across Borger.</p>",
+          "align": "center"
+        },
+        "elements": []
+      },
+      {
+        "id": "1dcbb41",
+        "elType": "widget",
+        "widgetType": "button",
+        "settings": {
+          "text": "Call Now (806) 699-8464",
+          "link": {
+            "url": "tel:8066998464",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+          },
+          "align": "center",
+          "button_background_color": "#EC7505",
+          "button_text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_weight": "700"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "902e8af",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "50",
+        "right": "24",
+        "bottom": "50",
+        "left": "24",
+        "isLinked": false
+      },
+      "content_width": "boxed",
+      "boxed_width": {
+        "unit": "px",
+        "size": 1140
+      }
+    },
+    "elements": [
+      {
+        "id": "0b379c8",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Our Comprehensive Borger Roofing & Exterior Services",
+          "header_size": "h2",
+          "align": "left",
+          "title_color": "#023E8A"
+        },
+        "elements": []
+      },
+      {
+        "id": "0f7878d",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>From minor roof leak repairs to complete storm damage replacements, our certified roofing specialists handle every project with precision and care:</p>\n<ul>\n<li><strong>Hail &amp; Wind Storm Damage Repair:</strong> Prompt on-site inspections, emergency tarping, and complete storm restoration documentation. Read our <a href=\"https://amarilloroofingcontractor.com/2026/09/27/hail-damage-roof-repair-amarillo-guide/\">Amarillo &amp; Panhandle hail damage repair guide</a> for essential insurance claim tips.</li>\n<li><strong>Residential Shingle &amp; Metal Roof Replacement:</strong> Heavy-duty architectural and Class 4 impact-resistant asphalt shingles engineered to withstand high Texas winds. Discover our <a href=\"https://amarilloroofingcontractor.com/residential-roofing/\">residential roofing</a> solutions.</li>\n<li><strong>Commercial Flat Roof Coatings &amp; Replacement:</strong> Energy-efficient TPO, PVC, EPDM, and silicone roof coatings engineered for Borger industrial facilities, retail buildings, and refineries. Learn more about our <a href=\"https://amarilloroofingcontractor.com/commercial-roofing/\">commercial roofing</a> systems.</li>\n<li><strong>Seamless Rain Gutter Installation:</strong> Custom-fabricated 5-inch and 6-inch seamless aluminum gutters designed to divert heavy Panhandle runoff away from your foundation. Explore our <a href=\"https://amarilloroofingcontractor.com/gutter-installation/\">gutter installation</a> services.</li>\n<li><strong>Durable Siding Installation &amp; Repair:</strong> Boost thermal efficiency and protect exterior walls with weather-resistant vinyl, fiber cement, and metal <a href=\"https://amarilloroofingcontractor.com/siding/\">siding</a>.</li>\n</ul>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "cff4f6e",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "50",
+        "right": "24",
+        "bottom": "50",
+        "left": "24",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#F8FAFC"
+    },
+    "elements": [
+      {
+        "id": "fa094c2",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Navigating Borger Roof Insurance Claims",
+          "header_size": "h2",
+          "align": "left",
+          "title_color": "#023E8A"
+        },
+        "elements": []
+      },
+      {
+        "id": "248878f",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Following severe Panhandle hailstorms, filing a roof insurance claim can be stressful. We simplify the entire insurance restoration process:</p>\n<ol>\n<li><strong>Free 21-Point Inspection:</strong> We document every hail bruise, granule loss spot, creased shingle, and flashing gap with high-resolution photos.</li>\n<li><strong>Meeting Your Insurance Adjuster:</strong> We attend the adjuster inspection on your roof in Borger to ensure all collateral and roof damage is properly approved.</li>\n<li><strong>Hassle-Free Restoration:</strong> We replace your roof using premium materials, leaving your property spotless. Most Borger homeowners only pay their policy deductible!</li>\n</ol>"
+        },
+        "elements": []
+      },
+      {
+        "id": "770e78a",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Why Homeowners in Borger, TX Choose Us",
+          "header_size": "h2",
+          "align": "left",
+          "title_color": "#023E8A"
+        },
+        "elements": []
+      },
+      {
+        "id": "7118a22",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<ul>\n<li>\u2705 <strong>Fast Response Times:</strong> Quick scheduling for roof inspections throughout Borger, Fritch, Stinnett, and Hutchinson County.</li>\n<li>\u2705 <strong>Class 4 Shingle Discounts:</strong> Install impact-resistant shingles that qualify you for up to a 20-30% annual discount on your Texas homeowners insurance policy.</li>\n<li>\u2705 <strong>Transparent Estimates:</strong> Honest, upfront pricing with zero hidden fees and no high-pressure sales tactics.</li>\n</ul>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "6b7a02d",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "50",
+        "right": "24",
+        "bottom": "50",
+        "left": "24",
+        "isLinked": false
+      },
+      "align_items": "center"
+    },
+    "elements": [
+      {
+        "id": "2315943",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Schedule Your Free Borger Roof Inspection Today",
+          "header_size": "h2",
+          "align": "center",
+          "title_color": "#023E8A"
+        },
+        "elements": []
+      },
+      {
+        "id": "b1e555c",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"text-align: center;\">Don't wait for hidden hail damage or loosened flashing to turn into costly indoor ceiling leaks. <a href=\"https://amarilloroofingcontractor.com/contact/\">Contact Borger's trusted roofing team</a> today for a comprehensive, no-obligation inspection.</p>\n<p style=\"text-align: center;\">\ud83d\udcde <strong>Call for 24/7 Emergency Service: <a href=\"tel:8066998464\">(806) 699-8464</a></strong><br>\n\ud83c\udf10 <strong>Also Serving: <a href=\"https://amarilloroofingcontractor.com/\">Amarillo</a> | <a href=\"https://amarilloroofingcontractor.com/canyon-tx-roofing/\">Canyon TX</a> | <a href=\"https://amarilloroofingcontractor.com/hereford-tx/\">Hereford TX</a> | <a href=\"https://amarilloroofingcontractor.com/bushland-tx-roofing/\">Bushland TX</a></strong></p>",
+          "align": "center"
+        },
+        "elements": []
+      },
+      {
+        "id": "a9f6155",
+        "elType": "widget",
+        "widgetType": "button",
+        "settings": {
+          "text": "Get Your Free Inspection Today",
+          "link": {
+            "url": "https://amarilloroofingcontractor.com/contact/",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+          },
+          "align": "center",
+          "button_background_color": "#EC7505",
+          "button_text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_weight": "700"
+        },
+        "elements": []
+      }
+    ]
+  }
+]

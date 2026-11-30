@@ -1,0 +1,120 @@
+=== storm_page_raw.json ===
+
+--- Section 0 [id: 9484f04] ---
+  Column 0 [id: da24bce]
+    [df191b2] None | Title: '' | Link: ''
+    [55b5be7] None | Title: '' | Link: ''
+
+--- Section 1 [id: 7cbcc85] ---
+  Column 0 [id: ce02897]
+    [3a86e8c] heading | Title: 'It Hailed at My House! <span style="color:#EC7505">What Do I Do Now?</span>' | Link: ''
+    [b44eb81] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="796" data-end="880">It is normal to feel unsure after a storm. Many problems are not visible right away.</p><p data-start="882" data-en...
+    [8733fe8] heading | Title: 'While the Storm Is Still Active' | Link: ''
+    [8954bdc] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="963" data-end="987">Your safety comes first.</p><p data-start="989" data-end="1065">Stay indoors. Avoid windows and doors. Flying debri...
+    [9851e5e] heading | Title: 'After the Storm Passes' | Link: ''
+    [56529d2] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="1308" data-end="1332">Now you can take action.</p><p data-start="1334" data-end="1376">Start with a simple check from the ground.</p><p...
+
+--- Section 2 [id: a4a8fb8] ---
+  Column 0 [id: bcf110f]
+  Column 1 [id: 4e69fa9]
+
+--- Section 3 [id: 45a09b3] ---
+  Column 0 [id: 792c14f]
+    [75295cd] None | Title: '' | Link: ''
+  Column 1 [id: 383eec5]
+    [9344f03] None | Title: '' | Link: ''
+
+--- Section 4 [id: 8d16231] ---
+  Column 0 [id: 3e79d76]
+    [4adadcc] None | Title: '' | Link: ''
+
+--- Section 5 [id: d4db880] ---
+  Column 0 [id: 20bb8b4]
+    [ac852a2] heading | Title: 'Why Fast Action Matters' | Link: ''
+    [e8dc9db] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="2874" data-end="2906">Waiting too long increases risk.</p><p data-start="2908" data-end="2944">Water can enter your home and cause:</p>...
+    [f7b0d32] heading | Title: 'While the Storm Is Still Active' | Link: ''
+    [ab252b2] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="963" data-end="987">Your safety comes first.</p><p data-start="989" data-end="1065">Stay indoors. Avoid windows and doors. Flying debri...
+    [eb8fec3] heading | Title: 'After the Storm Passes' | Link: ''
+    [ea2a835] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="1308" data-end="1332">Now you can take action.</p><p data-start="1334" data-end="1376">Start with a simple check from the ground.</p><p...
+
+--- Section 6 [id: e34ac92] ---
+  Column 0 [id: bec5aa1]
+  Column 1 [id: 4f9dc4f]
+  Column 2 [id: 3d4e44c]
+    [e18a64c] None | Title: '' | Link: ''
+
+--- Section 7 [id: 3d4327b] ---
+  Column 0 [id: 622ffc3]
+    [ab5ea76] heading | Title: 'Insurance and Storm Damage: What You Should Know' | Link: ''
+    [5b487a2] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="4011" data-end="4054">Many homeowners are unsure about insurance.</p><p data-start="4011" data-end="4054">Let’s keep it simple.</p>...
+    [196ed71] heading | Title: 'What Is Usually Covered' | Link: ''
+    [62d0f94] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="4117" data-end="4166">Most policies cover sudden storm damage, such as:</p><ul data-start="4168" data-end="4256"><li data-section-id="k...
+    [4127980] heading | Title: 'What May Not Be Covered' | Link: ''
+    [a315be6] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="4347" data-end="4371">Insurance may not cover:</p><ul data-start="4372" data-end="4440"><li data-section-id="z4xwdv" data-start="4372" ...
+    [6a2e19c] heading | Title: 'How Inspections Help Your Claim' | Link: ''
+    [0cbc335] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="4523" data-end="4552">A proper inspection provides:</p><ul data-start="4554" data-end="4618"><li data-section-id="15p4ybb" data-start="...
+    [0c9079d] heading | Title: 'Important Tip' | Link: ''
+    [29e956b] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="4683" data-end="4704">Do not wait too long.</p><p data-start="4706" data-end="4755">Many policies have time limits for filing claims.</...
+
+--- Section 8 [id: c3186c0] ---
+  Column 0 [id: 6553e74]
+  Column 1 [id: c3f422c]
+
+--- Section 9 [id: 9bf6951] ---
+  Column 0 [id: 7abebd2]
+    [6693951] heading | Title: 'Storm Damage vs Normal Wear' | Link: ''
+    [011f9bd] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="4851" data-end="4878">This is a common confusion.</p>...
+    [393976b] heading | Title: 'Storm Damage' | Link: ''
+    [2c7b723] text-editor | Title: '' | Link: ''
+      Editor text: <ul><li data-section-id="1uvzan9" data-start="4906" data-end="4916">sudden</li><li data-section-id="13vxzgu" data-start="4917" data-end="4938">caused ...
+    [268fa1e] heading | Title: 'Normal Wear' | Link: ''
+    [fb8d49f] text-editor | Title: '' | Link: ''
+      Editor text: <ul><li data-section-id="1j779s9" data-start="4996" data-end="5010">slow aging</li><li data-section-id="1lipolb" data-start="5011" data-end="5041">nat...
+    [00d4285] heading | Title: 'Materials That Perform Better in Amarillo' | Link: ''
+    [43c7717] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="5183" data-end="5231">Not all roofing materials handle storms equally.</p>...
+    [d5eefd1] heading | Title: 'Better Options for Storm Resistance' | Link: ''
+    [e5eee0a] text-editor | Title: '' | Link: ''
+      Editor text: <ul data-start="5283" data-end="5366"><li data-section-id="5yj307" data-start="5283" data-end="5312">impact-resistant shingles</li><li data-section-id...
+    [0375d53] heading | Title: 'Signs You Should Not Ignore' | Link: ''
+    [da2580f] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="5506" data-end="5519">Ask yourself:</p><p data-start="5521" data-end="5632">Do you see water stains inside?<br data-start="5552" data-e...
+    [a5a1764] heading | Title: 'Simple Checklist After Every Storm' | Link: ''
+    [50984b9] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="5714" data-end="5735">Use this quick guide:</p><ul data-start="5737" data-end="5863"><li data-section-id="1soccuv" data-start="5737" da...
+    [2560b19] heading | Title: 'Why Local Experience Matters' | Link: ''
+    [cbcf6ff] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="5961" data-end="6011">Amarillo weather is not the same as other regions.</p><p data-start="6013" data-end="6040">Local knowledge helps ...
+
+--- Section 10 [id: 0f5d098] ---
+  Column 0 [id: d74c81e]
+  Column 1 [id: 6f46be5]
+    [a8dc591] None | Title: '' | Link: ''
+    [96c8817] None | Title: '' | Link: ''
+
+--- Section 11 [id: 41c7874] ---
+  Column 0 [id: f1e5393]
+    [36f0810] heading | Title: 'FAQ' | Link: ''
+    [6874b15] nested-accordion | Title: '' | Link: ''
+    [ddd2914] nested-accordion | Title: '' | Link: ''
+    [69328e0] nested-accordion | Title: '' | Link: ''
+    [7aface5] nested-accordion | Title: '' | Link: ''
+    [4154539] nested-accordion | Title: '' | Link: ''
+
+--- Section 12 [id: 51f7559] ---
+  Column 0 [id: f7bd186]
+    [d385e45] heading | Title: 'Key Takeaways' | Link: ''
+    [7eb136a] text-editor | Title: '' | Link: ''
+      Editor text: <p data-start="7159" data-end="7195">Your roof protects your entire home.</p><p data-start="7197" data-end="7269">Storm damage may not always be obvio...

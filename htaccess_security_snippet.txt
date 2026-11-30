@@ -1,0 +1,15 @@
+# BEGIN Security Headers & 301 Redirects by Antigravity
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+</IfModule>
+
+# Fix Footer 404 URL Redirect
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^gutter-downspout/?$ /gutter-installation/ [R=301,L]
+</IfModule>
+# END Security Headers & 301 Redirects

@@ -1,0 +1,868 @@
+﻿{
+    "id":  "eef2e01",
+    "elType":  "container",
+    "settings":  {
+                     "flex_direction":  "row",
+                     "flex_gap":  {
+                                      "unit":  "px",
+                                      "size":  0,
+                                      "column":  "0",
+                                      "row":  "0"
+                                  },
+                     "background_background":  "classic",
+                     "margin":  {
+                                    "unit":  "px",
+                                    "top":  "0",
+                                    "right":  "0",
+                                    "bottom":  "0",
+                                    "left":  "0",
+                                    "isLinked":  false
+                                },
+                     "background_image":  {
+                                              "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2026/01/professional-roofing-contractor-in-amarillo-tx-built-for-texas-weather.jpg",
+                                              "id":  3981,
+                                              "size":  "",
+                                              "alt":  "Professional Roofing Contractor in Amarillo, TX Built for Texas Weather",
+                                              "source":  "library"
+                                          },
+                     "background_size":  "cover",
+                     "__globals__":  {
+                                         "background_color":  "",
+                                         "background_overlay_color":  "",
+                                         "shape_divider_bottom_color":  "",
+                                         "shape_divider_top_color":  "globals/colors?id=e3fe255"
+                                     },
+                     "min_height":  {
+                                        "unit":  "px",
+                                        "size":  798,
+                                        "sizes":  [
+
+                                                  ]
+                                    },
+                     "background_position":  "center center",
+                     "background_overlay_background":  "classic",
+                     "background_overlay_color":  "#060708",
+                     "padding":  {
+                                     "unit":  "px",
+                                     "top":  "70",
+                                     "right":  "0",
+                                     "bottom":  "70",
+                                     "left":  "0",
+                                     "isLinked":  false
+                                 },
+                     "background_color":  "#06060CB8",
+                     "background_overlay_opacity":  {
+                                                        "unit":  "px",
+                                                        "size":  0.4,
+                                                        "sizes":  [
+
+                                                                  ]
+                                                    },
+                     "_title":  "Hero section",
+                     "background_motion_fx_translateY_effect":  "yes",
+                     "background_motion_fx_mouseTrack_effect":  "yes",
+                     "min_height_tablet":  {
+                                               "unit":  "px",
+                                               "size":  538,
+                                               "sizes":  [
+
+                                                         ]
+                                           },
+                     "background_motion_fx_translateX_effect":  "yes",
+                     "background_motion_fx_opacity_effect":  "yes",
+                     "background_motion_fx_opacity_direction":  "in-out",
+                     "background_motion_fx_scale_effect":  "yes",
+                     "background_repeat":  "no-repeat",
+                     "background_bg_width":  {
+                                                 "unit":  "%",
+                                                 "size":  49,
+                                                 "sizes":  [
+
+                                                           ]
+                                             },
+                     "motion_fx_scale_range":  {
+                                                   "unit":  "%",
+                                                   "size":  "",
+                                                   "sizes":  {
+                                                                 "start":  0,
+                                                                 "end":  6
+                                                             }
+                                               },
+                     "shape_divider_top_width":  {
+                                                     "unit":  "%",
+                                                     "size":  100,
+                                                     "sizes":  [
+
+                                                               ]
+                                                 },
+                     "shape_divider_top_height":  {
+                                                      "unit":  "px",
+                                                      "size":  123,
+                                                      "sizes":  [
+
+                                                                ]
+                                                  },
+                     "shape_divider_top_color":  "#D4FBFB",
+                     "shape_divider_top_negative":  "yes",
+                     "shape_divider_bottom_height":  {
+                                                         "unit":  "px",
+                                                         "size":  130,
+                                                         "sizes":  [
+
+                                                                   ]
+                                                     },
+                     "shape_divider_bottom_negative":  "yes",
+                     "element_pack_agbg_color_list":  [
+                                                          {
+                                                              "_id":  "e6274e4"
+                                                          },
+                                                          {
+                                                              "start_color":  "#567445",
+                                                              "end_color":  "#1D1BE0",
+                                                              "_id":  "08ed8cb"
+                                                          }
+                                                      ]
+                 },
+    "elements":  [
+                     {
+                         "id":  "3582c6a",
+                         "elType":  "container",
+                         "settings":  {
+                                          "content_width":  "full",
+                                          "width":  {
+                                                        "unit":  "%",
+                                                        "size":  70,
+                                                        "sizes":  [
+
+                                                                  ]
+                                                    },
+                                          "flex_direction":  "column",
+                                          "flex_justify_content":  "center",
+                                          "flex_align_items":  "flex-start",
+                                          "_flex_align_self":  "center",
+                                          "_flex_size":  "none",
+                                          "background_overlay_background":  "classic",
+                                          "background_overlay_opacity":  {
+                                                                             "unit":  "px",
+                                                                             "size":  "",
+                                                                             "sizes":  [
+
+                                                                                       ]
+                                                                         },
+                                          "_transform_translateX_effect":  {
+                                                                               "unit":  "px",
+                                                                               "size":  751,
+                                                                               "sizes":  [
+
+                                                                                         ]
+                                                                           },
+                                          "_transform_scale_popover":  "transform",
+                                          "width_tablet":  {
+                                                               "unit":  "%",
+                                                               "size":  60,
+                                                               "sizes":  [
+
+                                                                         ]
+                                                           },
+                                          "width_mobile":  {
+                                                               "unit":  "%",
+                                                               "size":  "",
+                                                               "sizes":  [
+
+                                                                         ]
+                                                           },
+                                          "flex_direction_tablet":  "column",
+                                          "element_pack_agbg_color_list":  [
+                                                                               {
+                                                                                   "_id":  "34fb082"
+                                                                               },
+                                                                               {
+                                                                                   "start_color":  "#567445",
+                                                                                   "end_color":  "#1D1BE0",
+                                                                                   "_id":  "d1c265c"
+                                                                               }
+                                                                           ]
+                                      },
+                         "elements":  [
+                                          {
+                                              "id":  "76c69f3",
+                                              "elType":  "widget",
+                                              "settings":  {
+                                                               "title":  "Roofing Contractor in Amarillo TX — Free Estimates \u0026amp; 24/7 Emergency Response",
+                                                               "_element_width":  "initial",
+                                                               "_element_custom_width":  {
+                                                                                             "unit":  "%",
+                                                                                             "size":  101.414
+                                                                                         },
+                                                               "_flex_size":  "none",
+                                                               "__globals__":  {
+                                                                                   "typography_typography":  "",
+                                                                                   "title_color":  "globals/colors?id=744a56f"
+                                                                               },
+                                                               "header_size":  "h1",
+                                                               "title_color":  "#FFFFFF",
+                                                               "_element_width_tablet":  "initial",
+                                                               "_element_custom_width_tablet":  {
+                                                                                                    "unit":  "px",
+                                                                                                    "size":  770.134
+                                                                                                },
+                                                               "_flex_align_self":  "flex-start",
+                                                               "_background_background":  "classic",
+                                                               "_margin_mobile":  {
+                                                                                      "unit":  "px",
+                                                                                      "top":  "30",
+                                                                                      "right":  "0",
+                                                                                      "bottom":  "0",
+                                                                                      "left":  "0",
+                                                                                      "isLinked":  false
+                                                                                  },
+                                                               "_padding":  {
+                                                                                "unit":  "px",
+                                                                                "top":  "0",
+                                                                                "right":  "0",
+                                                                                "bottom":  "0",
+                                                                                "left":  "12",
+                                                                                "isLinked":  false
+                                                                            },
+                                                               "align":  "start",
+                                                               "_margin":  {
+                                                                               "unit":  "px",
+                                                                               "top":  "0",
+                                                                               "right":  "0",
+                                                                               "bottom":  "0",
+                                                                               "left":  "0",
+                                                                               "isLinked":  false
+                                                                           },
+                                                               "typography_typography":  "custom",
+                                                               "typography_font_family":  "Poppins",
+                                                               "typography_font_size":  {
+                                                                                            "unit":  "rem",
+                                                                                            "size":  3.052,
+                                                                                            "sizes":  ""
+                                                                                        },
+                                                               "typography_font_size_tablet":  {
+                                                                                                   "unit":  "rem",
+                                                                                                   "size":  2.1,
+                                                                                                   "sizes":  ""
+                                                                                               },
+                                                               "typography_font_size_mobile":  {
+                                                                                                   "unit":  "rem",
+                                                                                                   "size":  1.7,
+                                                                                                   "sizes":  ""
+                                                                                               },
+                                                               "typography_font_weight":  "600",
+                                                               "typography_line_height_tablet":  {
+                                                                                                     "unit":  "em",
+                                                                                                     "size":  1.2,
+                                                                                                     "sizes":  ""
+                                                                                                 },
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+
+                                                           ],
+                                              "widgetType":  "heading"
+                                          },
+                                          {
+                                              "id":  "47e1aa5",
+                                              "elType":  "widget",
+                                              "settings":  {
+                                                               "editor":  "\u003cp\u003e✅ Licensed \u0026amp; insured contractors serving Amarillo since day one\u003c/p\u003e\u003cp\u003e✅ Hail, wind \u0026amp; storm damage specialists\u003c/p\u003e\u003cp\u003e✅ Most homeowners pay only their deductible\u003c/p\u003e",
+                                                               "_padding":  {
+                                                                                "unit":  "px",
+                                                                                "top":  "0",
+                                                                                "right":  "0",
+                                                                                "bottom":  "0",
+                                                                                "left":  "12",
+                                                                                "isLinked":  false
+                                                                            },
+                                                               "_element_width":  "initial",
+                                                               "_element_custom_width":  {
+                                                                                             "unit":  "%",
+                                                                                             "size":  87.788
+                                                                                         },
+                                                               "_flex_size":  "none",
+                                                               "__globals__":  {
+                                                                                   "text_color":  "globals/colors?id=744a56f",
+                                                                                   "typography_typography":  ""
+                                                                               },
+                                                               "typography_typography":  "custom",
+                                                               "typography_font_family":  "Open Sans",
+                                                               "typography_font_size":  {
+                                                                                            "unit":  "rem",
+                                                                                            "size":  1.5,
+                                                                                            "sizes":  ""
+                                                                                        },
+                                                               "typography_font_size_tablet":  {
+                                                                                                   "unit":  "rem",
+                                                                                                   "size":  1.4,
+                                                                                                   "sizes":  ""
+                                                                                               },
+                                                               "typography_font_size_mobile":  {
+                                                                                                   "unit":  "rem",
+                                                                                                   "size":  1.3,
+                                                                                                   "sizes":  ""
+                                                                                               },
+                                                               "typography_font_weight":  "400",
+                                                               "typography_line_height":  {
+                                                                                              "unit":  "em",
+                                                                                              "size":  1.3,
+                                                                                              "sizes":  ""
+                                                                                          },
+                                                               "typography_line_height_tablet":  {
+                                                                                                     "unit":  "em",
+                                                                                                     "size":  1.2,
+                                                                                                     "sizes":  ""
+                                                                                                 },
+                                                               "typography_line_height_mobile":  {
+                                                                                                     "unit":  "em",
+                                                                                                     "size":  1.2,
+                                                                                                     "sizes":  ""
+                                                                                                 },
+                                                               "text_color":  "#FFFFFF",
+                                                               "_element_width_tablet":  "initial",
+                                                               "_element_custom_width_tablet":  {
+                                                                                                    "unit":  "px",
+                                                                                                    "size":  436.062
+                                                                                                },
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+
+                                                           ],
+                                              "widgetType":  "text-editor"
+                                          },
+                                          {
+                                              "id":  "0eb0f7b",
+                                              "elType":  "widget",
+                                              "settings":  {
+                                                               "text":  "Call Now (806) 699-8464",
+                                                               "border_radius":  {
+                                                                                     "unit":  "px",
+                                                                                     "top":  "50",
+                                                                                     "right":  "50",
+                                                                                     "bottom":  "50",
+                                                                                     "left":  "50",
+                                                                                     "isLinked":  true
+                                                                                 },
+                                                               "_element_width":  "initial",
+                                                               "_element_custom_width":  {
+                                                                                             "unit":  "%",
+                                                                                             "size":  67.1
+                                                                                         },
+                                                               "_flex_size":  "none",
+                                                               "__globals__":  {
+                                                                                   "button_text_color":  "globals/colors?id=744a56f",
+                                                                                   "hover_color":  "globals/colors?id=744a56f",
+                                                                                   "button_background_hover_color":  "globals/colors?id=20e644c"
+                                                                               },
+                                                               "link":  {
+                                                                            "url":  "tel:8066998464",
+                                                                            "is_external":  "",
+                                                                            "nofollow":  "",
+                                                                            "custom_attributes":  ""
+                                                                        },
+                                                               "align":  "left",
+                                                               "align_mobile":  "left",
+                                                               "text_padding":  {
+                                                                                    "unit":  "px",
+                                                                                    "top":  "7",
+                                                                                    "right":  "20",
+                                                                                    "bottom":  "7",
+                                                                                    "left":  "20",
+                                                                                    "isLinked":  false
+                                                                                },
+                                                               "_margin":  {
+                                                                               "unit":  "px",
+                                                                               "top":  "0",
+                                                                               "right":  "0",
+                                                                               "bottom":  "0",
+                                                                               "left":  "0",
+                                                                               "isLinked":  true
+                                                                           },
+                                                               "_margin_mobile":  {
+                                                                                      "unit":  "px",
+                                                                                      "top":  "-8",
+                                                                                      "right":  "0",
+                                                                                      "bottom":  "30",
+                                                                                      "left":  "0",
+                                                                                      "isLinked":  false
+                                                                                  },
+                                                               "_padding":  {
+                                                                                "unit":  "px",
+                                                                                "top":  "0",
+                                                                                "right":  "0",
+                                                                                "bottom":  "0",
+                                                                                "left":  "12",
+                                                                                "isLinked":  false
+                                                                            },
+                                                               "_element_width_mobile":  "initial",
+                                                               "_element_custom_width_mobile":  {
+                                                                                                    "unit":  "px",
+                                                                                                    "size":  284.988
+                                                                                                },
+                                                               "_flex_align_self":  "flex-start",
+                                                               "_flex_align_self_mobile":  "flex-start",
+                                                               "_offset_x":  {
+                                                                                 "size":  1083,
+                                                                                 "unit":  "px"
+                                                                             },
+                                                               "_offset_y":  {
+                                                                                 "size":  53,
+                                                                                 "unit":  "px"
+                                                                             },
+                                                               "_element_width_tablet":  "initial",
+                                                               "_element_custom_width_tablet":  {
+                                                                                                    "unit":  "px",
+                                                                                                    "size":  320.326
+                                                                                                },
+                                                               "icon_align":  "row-reverse",
+                                                               "typography_typography":  "custom",
+                                                               "typography_font_family":  "Open Sans",
+                                                               "typography_font_size":  {
+                                                                                            "unit":  "rem",
+                                                                                            "size":  1.5,
+                                                                                            "sizes":  ""
+                                                                                        },
+                                                               "typography_font_size_tablet":  {
+                                                                                                   "unit":  "rem",
+                                                                                                   "size":  1.1,
+                                                                                                   "sizes":  ""
+                                                                                               },
+                                                               "typography_font_size_mobile":  {
+                                                                                                   "unit":  "em",
+                                                                                                   "size":  1,
+                                                                                                   "sizes":  ""
+                                                                                               },
+                                                               "typography_font_weight":  "500",
+                                                               "typography_line_height":  {
+                                                                                              "unit":  "em",
+                                                                                              "size":  1.3,
+                                                                                              "sizes":  ""
+                                                                                          },
+                                                               "typography_line_height_tablet":  {
+                                                                                                     "unit":  "em",
+                                                                                                     "size":  1.2,
+                                                                                                     "sizes":  ""
+                                                                                                 },
+                                                               "typography_line_height_mobile":  {
+                                                                                                     "unit":  "em",
+                                                                                                     "size":  1.2,
+                                                                                                     "sizes":  ""
+                                                                                                 },
+                                                               "_animation":  "slideInLeft",
+                                                               "text_padding_mobile":  {
+                                                                                           "unit":  "px",
+                                                                                           "top":  "13",
+                                                                                           "right":  "13",
+                                                                                           "bottom":  "13",
+                                                                                           "left":  "13",
+                                                                                           "isLinked":  false
+                                                                                       },
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+
+                                                           ],
+                                              "widgetType":  "button"
+                                          }
+                                      ],
+                         "isInner":  true
+                     },
+                     {
+                         "id":  "1998d49",
+                         "elType":  "container",
+                         "settings":  {
+                                          "content_width":  "full",
+                                          "width":  {
+                                                        "unit":  "%",
+                                                        "size":  30,
+                                                        "sizes":  [
+
+                                                                  ]
+                                                    },
+                                          "flex_direction":  "column",
+                                          "flex_justify_content":  "center",
+                                          "flex_align_items":  "flex-start",
+                                          "_flex_align_self":  "center",
+                                          "_flex_size":  "none",
+                                          "animation":  "zoomIn",
+                                          "background_overlay_background":  "classic",
+                                          "background_overlay_opacity":  {
+                                                                             "unit":  "px",
+                                                                             "size":  "",
+                                                                             "sizes":  [
+
+                                                                                       ]
+                                                                         },
+                                          "_transform_translateX_effect":  {
+                                                                               "unit":  "px",
+                                                                               "size":  751,
+                                                                               "sizes":  [
+
+                                                                                         ]
+                                                                           },
+                                          "_transform_scale_popover":  "transform",
+                                          "width_tablet":  {
+                                                               "unit":  "%",
+                                                               "size":  40,
+                                                               "sizes":  [
+
+                                                                         ]
+                                                           },
+                                          "width_mobile":  {
+                                                               "unit":  "%",
+                                                               "size":  100,
+                                                               "sizes":  [
+
+                                                                         ]
+                                                           },
+                                          "background_background":  "classic",
+                                          "border_border":  "solid",
+                                          "border_width":  {
+                                                               "unit":  "px",
+                                                               "top":  "4",
+                                                               "right":  "4",
+                                                               "bottom":  "4",
+                                                               "left":  "4",
+                                                               "isLinked":  true
+                                                           },
+                                          "box_shadow_box_shadow_type":  "yes",
+                                          "margin":  {
+                                                         "unit":  "px",
+                                                         "top":  "0",
+                                                         "right":  "0",
+                                                         "bottom":  "0",
+                                                         "left":  "0",
+                                                         "isLinked":  false
+                                                     },
+                                          "margin_tablet":  {
+                                                                "unit":  "px",
+                                                                "top":  "0",
+                                                                "right":  "0",
+                                                                "bottom":  "0",
+                                                                "left":  "0",
+                                                                "isLinked":  false
+                                                            },
+                                          "padding":  {
+                                                          "unit":  "px",
+                                                          "top":  "0",
+                                                          "right":  "0",
+                                                          "bottom":  "0",
+                                                          "left":  "0",
+                                                          "isLinked":  false
+                                                      },
+                                          "__globals__":  {
+                                                              "background_color":  "",
+                                                              "border_color":  "globals/colors?id=9a8646b"
+                                                          },
+                                          "background_color":  "#1B1EA36B",
+                                          "border_color":  "#EC7505",
+                                          "margin_mobile":  {
+                                                                "unit":  "px",
+                                                                "top":  "0",
+                                                                "right":  "0",
+                                                                "bottom":  "0",
+                                                                "left":  "0",
+                                                                "isLinked":  false
+                                                            },
+                                          "element_pack_agbg_color_list":  [
+                                                                               {
+                                                                                   "_id":  "6dd357a"
+                                                                               },
+                                                                               {
+                                                                                   "start_color":  "#567445",
+                                                                                   "end_color":  "#1D1BE0",
+                                                                                   "_id":  "77c536d"
+                                                                               }
+                                                                           ]
+                                      },
+                         "elements":  [
+                                          {
+                                              "id":  "3953571",
+                                              "elType":  "widget",
+                                              "settings":  {
+                                                               "title":  "Get Your Free Estimate Today",
+                                                               "align":  "start",
+                                                               "align_tablet":  "start",
+                                                               "align_mobile":  "start",
+                                                               "typography_typography":  "custom",
+                                                               "typography_font_family":  "Poppins",
+                                                               "typography_font_size":  {
+                                                                                            "unit":  "px",
+                                                                                            "size":  30,
+                                                                                            "sizes":  ""
+                                                                                        },
+                                                               "typography_font_size_tablet":  {
+                                                                                                   "unit":  "rem",
+                                                                                                   "size":  1.4,
+                                                                                                   "sizes":  ""
+                                                                                               },
+                                                               "typography_font_size_mobile":  {
+                                                                                                   "unit":  "rem",
+                                                                                                   "size":  1.7,
+                                                                                                   "sizes":  ""
+                                                                                               },
+                                                               "typography_font_weight":  "600",
+                                                               "title_color":  "#FFFFFF",
+                                                               "_margin":  {
+                                                                               "unit":  "px",
+                                                                               "top":  "0",
+                                                                               "right":  "0",
+                                                                               "bottom":  "0",
+                                                                               "left":  "0",
+                                                                               "isLinked":  true
+                                                                           },
+                                                               "_margin_tablet":  {
+                                                                                      "unit":  "px",
+                                                                                      "top":  "0",
+                                                                                      "right":  "0",
+                                                                                      "bottom":  "0",
+                                                                                      "left":  "5",
+                                                                                      "isLinked":  false
+                                                                                  },
+                                                               "_padding_mobile":  {
+                                                                                       "unit":  "px",
+                                                                                       "top":  "15",
+                                                                                       "right":  "15",
+                                                                                       "bottom":  "15",
+                                                                                       "left":  "15",
+                                                                                       "isLinked":  true
+                                                                                   },
+                                                               "_element_width_tablet":  "initial",
+                                                               "_element_width_mobile":  "initial",
+                                                               "_element_custom_width_tablet":  {
+                                                                                                    "unit":  "px",
+                                                                                                    "size":  517.579
+                                                                                                },
+                                                               "_element_custom_width_mobile":  {
+                                                                                                    "unit":  "px",
+                                                                                                    "size":  306
+                                                                                                },
+                                                               "_flex_align_self_tablet":  "flex-start",
+                                                               "_flex_align_self_mobile":  "flex-start",
+                                                               "_flex_size":  "none",
+                                                               "__globals__":  {
+                                                                                   "title_color":  "globals/colors?id=744a56f",
+                                                                                   "text_stroke_stroke_color":  "globals/colors?id=4d061c3",
+                                                                                   "typography_typography":  ""
+                                                                               },
+                                                               "_margin_mobile":  {
+                                                                                      "unit":  "px",
+                                                                                      "top":  "0",
+                                                                                      "right":  "0",
+                                                                                      "bottom":  "0",
+                                                                                      "left":  "0",
+                                                                                      "isLinked":  false
+                                                                                  },
+                                                               "_padding":  {
+                                                                                "unit":  "px",
+                                                                                "top":  "15",
+                                                                                "right":  "15",
+                                                                                "bottom":  "15",
+                                                                                "left":  "15",
+                                                                                "isLinked":  true
+                                                                            },
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+
+                                                           ],
+                                              "widgetType":  "heading"
+                                          },
+                                          {
+                                              "id":  "4b1a6b0",
+                                              "elType":  "widget",
+                                              "settings":  {
+                                                               "form_name":  "Contact Form",
+                                                               "form_fields":  [
+                                                                                   "@{custom_id=name; field_label=Name; placeholder=Name; dynamic=; _id=b8964e0; required=true; __dynamic__=System.Object[]}",
+                                                                                   "@{custom_id=field_b8d9f47; field_type=number; field_label=Phone; placeholder=Phone; dynamic=; required=true; _id=b8d9f47}",
+                                                                                   "@{custom_id=field_d31618c; field_type=email; field_label=Email; placeholder=Email; dynamic=; required=true; _id=d31618c}",
+                                                                                   "@{custom_id=select; field_type=select; field_label=select; placeholder=Email; _id=5ba448a; field_options=Service Needed\nResidential Roofing\nCommercial Roofing\nStorm Damage Roofing\nGutter \u0026 Downspout\nSiding}"
+                                                                               ],
+                                                               "show_labels":  "",
+                                                               "button_size":  "md",
+                                                               "button_width":  "20",
+                                                               "step_next_label":  "Next",
+                                                               "step_previous_label":  "Previous",
+                                                               "button_text":  "Submit",
+                                                               "email_to":  "sayeedsalman4s@gmail.com",
+                                                               "email_subject":  "New message from \"Amarillo Roofing Contractor\"",
+                                                               "email_content":  "[all-fields]",
+                                                               "email_from":  "info@amarilloroofingcontractor.com",
+                                                               "email_from_name":  "Amarillo Roofing Contractor",
+                                                               "email_to_2":  "kawsarbd@gmail.com",
+                                                               "email_subject_2":  "New message from \"Amarillo Roofing Contractor\"",
+                                                               "email_content_2":  "[all-fields]",
+                                                               "email_from_2":  "email@amarilloroofingcontractor.com",
+                                                               "email_from_name_2":  "Amarillo Roofing Contractor",
+                                                               "email_reply_to_2":  "kawsarbd@gmail.com",
+                                                               "mailchimp_fields_map":  [
+
+                                                                                        ],
+                                                               "drip_fields_map":  [
+
+                                                                                   ],
+                                                               "activecampaign_fields_map":  [
+
+                                                                                             ],
+                                                               "getresponse_fields_map":  [
+
+                                                                                          ],
+                                                               "convertkit_fields_map":  [
+
+                                                                                         ],
+                                                               "mailerlite_fields_map":  [
+
+                                                                                         ],
+                                                               "success_message":  "Your submission was successful.",
+                                                               "error_message":  "Your submission failed because of an error.",
+                                                               "server_message":  "Your submission failed because of a server error.",
+                                                               "invalid_message":  "Your submission failed because the form is invalid.",
+                                                               "required_field_message":  "This field is required.",
+                                                               "column_gap":  {
+                                                                                  "unit":  "px",
+                                                                                  "size":  "",
+                                                                                  "sizes":  ""
+                                                                              },
+                                                               "row_gap":  {
+                                                                               "unit":  "px",
+                                                                               "size":  21,
+                                                                               "sizes":  ""
+                                                                           },
+                                                               "field_border_width":  {
+                                                                                          "unit":  "px",
+                                                                                          "top":  "2",
+                                                                                          "right":  "2",
+                                                                                          "bottom":  "2",
+                                                                                          "left":  "2",
+                                                                                          "isLinked":  true
+                                                                                      },
+                                                               "field_border_radius":  {
+                                                                                           "unit":  "px",
+                                                                                           "top":  "0",
+                                                                                           "right":  "0",
+                                                                                           "bottom":  "0",
+                                                                                           "left":  "0",
+                                                                                           "isLinked":  false
+                                                                                       },
+                                                               "button_align_mobile":  "start",
+                                                               "button_content_align":  "center",
+                                                               "button_border_radius":  {
+                                                                                            "unit":  "px",
+                                                                                            "top":  "50",
+                                                                                            "right":  "50",
+                                                                                            "bottom":  "50",
+                                                                                            "left":  "50",
+                                                                                            "isLinked":  true
+                                                                                        },
+                                                               "button_text_padding":  {
+                                                                                           "unit":  "px",
+                                                                                           "top":  "10",
+                                                                                           "right":  "25",
+                                                                                           "bottom":  "10",
+                                                                                           "left":  "25",
+                                                                                           "isLinked":  false
+                                                                                       },
+                                                               "steps_gap":  {
+                                                                                 "unit":  "px",
+                                                                                 "size":  "",
+                                                                                 "sizes":  ""
+                                                                             },
+                                                               "_margin_tablet":  {
+                                                                                      "unit":  "px",
+                                                                                      "top":  "0",
+                                                                                      "right":  "0",
+                                                                                      "bottom":  "30",
+                                                                                      "left":  "5",
+                                                                                      "isLinked":  false
+                                                                                  },
+                                                               "_margin_mobile":  {
+                                                                                      "unit":  "px",
+                                                                                      "top":  "0",
+                                                                                      "right":  "0",
+                                                                                      "bottom":  "0",
+                                                                                      "left":  "0",
+                                                                                      "isLinked":  false
+                                                                                  },
+                                                               "_flex_align_self":  "center",
+                                                               "__globals__":  {
+                                                                                   "field_border_color":  "globals/colors?id=9a8646b",
+                                                                                   "button_background_hover_color":  "globals/colors?id=20e644c",
+                                                                                   "label_color":  "globals/colors?id=4d061c3",
+                                                                                   "field_background_color":  "globals/colors?id=e3fe255"
+                                                                               },
+                                                               "_padding_mobile":  {
+                                                                                       "unit":  "px",
+                                                                                       "top":  "15",
+                                                                                       "right":  "15",
+                                                                                       "bottom":  "15",
+                                                                                       "left":  "15",
+                                                                                       "isLinked":  true
+                                                                                   },
+                                                               "message_typography_typography":  "custom",
+                                                               "message_typography_font_family":  "Open Sans",
+                                                               "message_typography_font_size":  {
+                                                                                                    "unit":  "rem",
+                                                                                                    "size":  1.1,
+                                                                                                    "sizes":  ""
+                                                                                                },
+                                                               "message_typography_font_size_tablet":  {
+                                                                                                           "unit":  "rem",
+                                                                                                           "size":  1.1,
+                                                                                                           "sizes":  ""
+                                                                                                       },
+                                                               "message_typography_font_size_mobile":  {
+                                                                                                           "unit":  "rem",
+                                                                                                           "size":  1.1,
+                                                                                                           "sizes":  ""
+                                                                                                       },
+                                                               "message_typography_font_weight":  "400",
+                                                               "message_typography_line_height":  {
+                                                                                                      "unit":  "em",
+                                                                                                      "size":  1.6,
+                                                                                                      "sizes":  ""
+                                                                                                  },
+                                                               "message_typography_line_height_tablet":  {
+                                                                                                             "unit":  "em",
+                                                                                                             "size":  1.4,
+                                                                                                             "sizes":  ""
+                                                                                                         },
+                                                               "message_typography_line_height_mobile":  {
+                                                                                                             "unit":  "em",
+                                                                                                             "size":  1.2,
+                                                                                                             "sizes":  ""
+                                                                                                         },
+                                                               "_element_id":  "contact-form-hero",
+                                                               "_padding":  {
+                                                                                "unit":  "px",
+                                                                                "top":  "15",
+                                                                                "right":  "15",
+                                                                                "bottom":  "15",
+                                                                                "left":  "15",
+                                                                                "isLinked":  true
+                                                                            },
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+
+                                                           ],
+                                              "widgetType":  "form"
+                                          }
+                                      ],
+                         "isInner":  true
+                     }
+                 ],
+    "isInner":  false
+}

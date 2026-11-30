@@ -1,0 +1,234 @@
+[
+  {
+    "id": "3e50b19",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "60",
+        "right": "30",
+        "bottom": "60",
+        "left": "30",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#023E8A"
+    },
+    "elements": [
+      {
+        "id": "ad3eaf6",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Roofing Contractor in Bushland TX \u2014 Roof Repair & Replacement",
+          "header_size": "h1",
+          "align": "center",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Open Sans",
+          "typography_font_weight": "700"
+        },
+        "elements": []
+      },
+      {
+        "id": "bb27c6b",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"text-align: center; color: #f1f5f9; font-size: 1.15rem; max-width: 900px; margin: 15px auto;\">Looking for a dependable, trusted <strong>roofing contractor in Bushland, TX</strong>? Located just west of Amarillo in Potter County, Bushland homes and ranches face severe Texas Panhandle windstorms, frequent hail, and intense High Plains weather swings. At <a href=\"https://amarilloroofingcontractor.com/\" style=\"color: #EC7505; text-decoration: underline;\">Amarillo Roofing Contractor</a>, we provide local homeowners and businesses with fast, comprehensive roof inspections, emergency <a href=\"https://amarilloroofingcontractor.com/storm-damage-roofing/\" style=\"color: #EC7505; text-decoration: underline;\">storm damage repairs</a>, and full <a href=\"https://amarilloroofingcontractor.com/residential-roofing/\" style=\"color: #EC7505; text-decoration: underline;\">residential roof replacements</a>.</p>",
+          "align": "center"
+        },
+        "elements": []
+      },
+      {
+        "id": "6b4860f",
+        "elType": "widget",
+        "widgetType": "button",
+        "settings": {
+          "text": "Call Now (806) 699-8464",
+          "link": {
+            "url": "tel:8066998464",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+          },
+          "align": "center",
+          "button_background_color": "#EC7505",
+          "button_text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_weight": "700"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "2ae8045",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "50",
+        "right": "24",
+        "bottom": "50",
+        "left": "24",
+        "isLinked": false
+      },
+      "content_width": "boxed",
+      "boxed_width": {
+        "unit": "px",
+        "size": 1140
+      }
+    },
+    "elements": [
+      {
+        "id": "9e0ae97",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Our Bushland, TX Roofing & Exterior Services",
+          "header_size": "h2",
+          "align": "left",
+          "title_color": "#023E8A"
+        },
+        "elements": []
+      },
+      {
+        "id": "fe1a1e9",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Whether you need a quick leak repair after a high-wind storm or a durable new roofing system for your home or acreage, our team delivers superior craftsmanship:</p>\n<ul>\n<li><strong>Hail &amp; Wind Storm Damage Repair:</strong> Prompt 21-point roof inspections, emergency tarping, and complete insurance claim support. Read our <a href=\"https://amarilloroofingcontractor.com/2026/09/27/hail-damage-roof-repair-amarillo-guide/\">Amarillo &amp; Bushland hail damage repair guide</a> for step-by-step claims advice.</li>\n<li><strong>Residential Shingle &amp; Metal Roofing:</strong> Heavy-duty architectural shingles and long-lasting standing seam metal roofs engineered for Panhandle wind resistance. Explore our <a href=\"https://amarilloroofingcontractor.com/residential-roofing/\">residential roofing</a> options.</li>\n<li><strong>Commercial Roofing Solutions:</strong> Durable flat roof membranes (TPO, PVC, EPDM) and protective coatings for Bushland commercial properties and agricultural facilities. Learn more about our <a href=\"https://amarilloroofingcontractor.com/commercial-roofing/\">commercial roofing</a> services.</li>\n<li><strong>Seamless Gutter Installation:</strong> Protect your home's foundation and siding from heavy rainwater runoff with custom 5-inch and 6-inch <a href=\"https://amarilloroofingcontractor.com/gutter-installation/\">seamless gutters</a>.</li>\n<li><strong>Exterior Siding Installation &amp; Repair:</strong> Enhance energy efficiency and weather protection with durable vinyl, steel, and fiber cement <a href=\"https://amarilloroofingcontractor.com/siding/\">siding</a>.</li>\n</ul>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "4fd5cd6",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "50",
+        "right": "24",
+        "bottom": "50",
+        "left": "24",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#F8FAFC"
+    },
+    "elements": [
+      {
+        "id": "9fcc1f0",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Built for Bushland Weather: Class 4 Impact-Resistant Roofs",
+          "header_size": "h2",
+          "align": "left",
+          "title_color": "#023E8A"
+        },
+        "elements": []
+      },
+      {
+        "id": "d902963",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Due to the wide-open terrain in Bushland, winds regularly exceed 50+ mph during Panhandle thunderstorm season. We specialize in installing <strong>Class 4 impact-resistant shingles</strong> and standing seam metal roofing that withstand large hailstones and qualify Bushland homeowners for substantial annual discounts on their home insurance premiums.</p>"
+        },
+        "elements": []
+      },
+      {
+        "id": "a5f122b",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Why Bushland Homeowners Choose Us",
+          "header_size": "h2",
+          "align": "left",
+          "title_color": "#023E8A"
+        },
+        "elements": []
+      },
+      {
+        "id": "2734a1f",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<ul>\n<li>\u2705 <strong>Fast Local Response:</strong> Located right next door in the Amarillo metro area for same-day inspection appointments.</li>\n<li>\u2705 <strong>Zero-Stress Insurance Claims:</strong> We meet your insurance adjuster on your roof to ensure full compensation for storm damage.</li>\n<li>\u2705 <strong>Honest, Line-Item Quotes:</strong> Free written estimates with no hidden fees or high-pressure sales tactics.</li>\n</ul>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "fad41eb",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "50",
+        "right": "24",
+        "bottom": "50",
+        "left": "24",
+        "isLinked": false
+      },
+      "align_items": "center"
+    },
+    "elements": [
+      {
+        "id": "c2eb828",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Schedule Your Free Bushland Roof Inspection Today",
+          "header_size": "h2",
+          "align": "center",
+          "title_color": "#023E8A"
+        },
+        "elements": []
+      },
+      {
+        "id": "4d89cbe",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"text-align: center;\">Don't let minor roof damage become a major problem inside your home. Call Bushland's reliable local roofers today or <a href=\"https://amarilloroofingcontractor.com/contact/\">contact us online</a> for a free inspection and detailed written quote.</p>\n<p style=\"text-align: center;\">\ud83d\udcde <strong>Call Today: <a href=\"tel:8066998464\">(806) 699-8464</a></strong><br>\n\ud83c\udf10 <strong>Also serving: <a href=\"https://amarilloroofingcontractor.com/\">Amarillo</a> | <a href=\"https://amarilloroofingcontractor.com/canyon-tx-roofing/\">Canyon TX</a> | <a href=\"https://amarilloroofingcontractor.com/hereford-tx/\">Hereford TX</a> | <a href=\"https://amarilloroofingcontractor.com/borger-tx-roofing/\">Borger TX</a></strong></p>",
+          "align": "center"
+        },
+        "elements": []
+      },
+      {
+        "id": "5cc148a",
+        "elType": "widget",
+        "widgetType": "button",
+        "settings": {
+          "text": "Get Your Free Inspection Today",
+          "link": {
+            "url": "https://amarilloroofingcontractor.com/contact/",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+          },
+          "align": "center",
+          "button_background_color": "#EC7505",
+          "button_text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_weight": "700"
+        },
+        "elements": []
+      }
+    ]
+  }
+]

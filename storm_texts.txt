@@ -1,0 +1,258 @@
+=== storm_page_raw.json ===
+
+[47c1c68] (heading)
+Title: Storm Damage Roofing in Amarillo TX
+
+[fed34cc] (text-editor)
+Editor:
+<p data-start="314" data-end="440">Storms in Amarillo can change fast. One moment it is calm. Next, you have hail, strong wind, and heavy rain hitting your roof.</p><p data-start="442" data-end="475">Your roof takes the first impact.</p><p data-start="477" data-end="614"><strong data-start="477" data-end="507">Storm damage (definition):</strong> Damage caused by sudden weather events like hail, wind, or falling debris that weaken your roofing system.</p><p data-start="616" data-end="731">If damage is not handled early, small issues can turn into costly repairs. So what should you do when a storm hits?</p>
+
+[1dff01b] (heading)
+Title: Request Your Free Inspection
+
+[3a86e8c] (heading)
+Title: It Hailed at My House! <span style="color:#EC7505">What Do I Do Now?</span>
+
+[b44eb81] (text-editor)
+Editor:
+<p data-start="796" data-end="880">It is normal to feel unsure after a storm. Many problems are not visible right away.</p><p data-start="882" data-end="915">Let’s break it down step by step.</p>
+
+[8733fe8] (heading)
+Title: While the Storm Is Still Active
+
+[8954bdc] (text-editor)
+Editor:
+<p data-start="963" data-end="987">Your safety comes first.</p><p data-start="989" data-end="1065">Stay indoors. Avoid windows and doors. Flying debris can cause serious harm.</p><p data-start="1067" data-end="1106">If you notice water entering your home:</p><ul data-start="1107" data-end="1224"><li data-section-id="bakw5w" data-start="1107" data-end="1153">Place a bucket or container under the leak</li><li data-section-id="4q2usf" data-start="1154" data-end="1191">Move furniture away from the area</li><li data-section-id="1nnabmr" data-start="1192" data-end="1224">Avoid climbing onto the roof</li></ul><p data-start="1226" data-end="1269"><strong data-start="1226" data-end="1269">Never inspect your roof during a storm.</strong></p>
+
+[9851e5e] (heading)
+Title: After the Storm Passes
+
+[56529d2] (text-editor)
+Editor:
+<p data-start="1308" data-end="1332">Now you can take action.</p><p data-start="1334" data-end="1376">Start with a simple check from the ground.</p><p data-start="1378" data-end="1387">Look for:</p><ul data-start="1388" data-end="1486"><li data-section-id="1u8mqa5" data-start="1388" data-end="1408">Missing shingles</li><li data-section-id="q94n1r" data-start="1409" data-end="1431">Debris on the roof</li><li data-section-id="2ghkc1" data-start="1432" data-end="1452">Dents in gutters</li><li data-section-id="1oi9x7x" data-start="1453" data-end="1486">Water stains inside your home</li></ul><p data-start="1488" data-end="1547">But here is the key point:<br data-start="1514" data-end="1517" /><strong data-start="1517" data-end="1547">Not all damage is visible.</strong></p><p data-start="1549" data-end="1605">A professional inspection helps find hidden issues like:</p><ul data-start="1606" data-end="1661"><li data-section-id="78vatb" data-start="1606" data-end="1625">lifted shingles</li><li data-section-id="10n8hsn" data-start="1626" data-end="1646">damaged flashing</li><li data-section-id="1w7op6n" data-start="1647" data-end="1661">slow leaks</li></ul>
+
+[bcf110f] (heading)
+Title: Our Expert Storm Damage Roof Repair & Restoration Services
+
+[4e69fa9] (text-editor)
+Editor:
+<p>As a local contractor, we understand how quickly weather conditions can compromise your roof system. We offer a comprehensive suite of services to address every type of storm-related issue.</p>
+
+[70af296] (heading)
+Title: Hail Damage: Small Impact, Big Problems
+
+[e02a5cb] (text-editor)
+Editor:
+<p data-start="1831" data-end="1879">Hail does not always break your roof right away.</p><p data-start="1881" data-end="1904">Instead, it weakens it.</p><p data-start="1906" data-end="2011"><strong data-start="1906" data-end="1932">Granules (definition):</strong> Small protective particles on shingles that block UV rays and protect asphalt.</p><p data-start="2013" data-end="2028">When hail hits:</p><ul data-start="2029" data-end="2116"><li data-section-id="y3zdo" data-start="2029" data-end="2060">Granules loosen or fall off</li><li data-section-id="eqnw5b" data-start="2061" data-end="2089">Shingles lose protection</li><li data-section-id="1up18tg" data-start="2090" data-end="2116">Sun exposure increases</li></ul><p data-start="2118" data-end="2162">Over time, this leads to cracking and leaks.</p><p data-start="2164" data-end="2255">According to roofing industry studies, granule loss reduces shingle lifespan significantly.</p>
+
+[ba9aa9b] (heading)
+Title: Wind Damage: The Hidden Risk
+
+[1123c86] (text-editor)
+Editor:
+<p data-start="2300" data-end="2351">Wind can lift shingles even if they do not fly off.</p><p data-start="2353" data-end="2371">This creates gaps.</p><p data-start="2373" data-end="2434">Water enters through those gaps and causes damage underneath.</p><p data-start="2436" data-end="2450">Signs include:</p><ul data-start="2451" data-end="2507"><li data-section-id="fy72xs" data-start="2451" data-end="2470">curled shingles</li><li data-section-id="112t38i" data-start="2471" data-end="2486">loose edges</li><li data-section-id="1c44t3q" data-start="2487" data-end="2507">missing sections</li></ul><p data-start="2509" data-end="2624">Strong wind in the Texas Panhandle can exceed 60 mph. That level of force can weaken most standard roofing systems.</p>
+
+[051b179] (heading)
+Title: Damage from Debris and Trees
+
+[2cf5295] (text-editor)
+Editor:
+<p data-start="2669" data-end="2716">Storms often bring falling branches or objects.</p><p data-start="2718" data-end="2733">This can cause:</p><ul data-start="2734" data-end="2792"><li data-section-id="xv70jp" data-start="2734" data-end="2747">punctures</li><li data-section-id="nlteda" data-start="2748" data-end="2769">structural damage</li><li data-section-id="aez4rs" data-start="2770" data-end="2792">exposed roof areas</li></ul><p data-start="2794" data-end="2835">In these cases, quick action is critical.</p>
+
+[ac852a2] (heading)
+Title: Why Fast Action Matters
+
+[e8dc9db] (text-editor)
+Editor:
+<p data-start="2874" data-end="2906">Waiting too long increases risk.</p><p data-start="2908" data-end="2944">Water can enter your home and cause:</p><ul data-start="2945" data-end="3014"><li data-section-id="nl0ann" data-start="2945" data-end="2960">mold growth</li><li data-section-id="181t6b" data-start="2961" data-end="2982">insulation damage</li><li data-section-id="hiou9l" data-start="2983" data-end="3001">ceiling stains</li><li data-section-id="n8tr4i" data-start="3002" data-end="3014">wood rot</li></ul><p data-start="3016" data-end="3055">Even a small leak can spread over time.</p>
+
+[f7b0d32] (heading)
+Title: While the Storm Is Still Active
+
+[ab252b2] (text-editor)
+Editor:
+<p data-start="963" data-end="987">Your safety comes first.</p><p data-start="989" data-end="1065">Stay indoors. Avoid windows and doors. Flying debris can cause serious harm.</p><p data-start="1067" data-end="1106">If you notice water entering your home:</p><ul data-start="1107" data-end="1224"><li data-section-id="bakw5w" data-start="1107" data-end="1153">Place a bucket or container under the leak</li><li data-section-id="4q2usf" data-start="1154" data-end="1191">Move furniture away from the area</li><li data-section-id="1nnabmr" data-start="1192" data-end="1224">Avoid climbing onto the roof</li></ul><p data-start="1226" data-end="1269"><strong data-start="1226" data-end="1269">Never inspect your roof during a storm.</strong></p>
+
+[eb8fec3] (heading)
+Title: After the Storm Passes
+
+[ea2a835] (text-editor)
+Editor:
+<p data-start="1308" data-end="1332">Now you can take action.</p><p data-start="1334" data-end="1376">Start with a simple check from the ground.</p><p data-start="1378" data-end="1387">Look for:</p><ul data-start="1388" data-end="1486"><li data-section-id="1u8mqa5" data-start="1388" data-end="1408">Missing shingles</li><li data-section-id="q94n1r" data-start="1409" data-end="1431">Debris on the roof</li><li data-section-id="2ghkc1" data-start="1432" data-end="1452">Dents in gutters</li><li data-section-id="1oi9x7x" data-start="1453" data-end="1486">Water stains inside your home</li></ul><p data-start="1488" data-end="1547">But here is the key point:<br data-start="1514" data-end="1517" /><strong data-start="1517" data-end="1547">Not all damage is visible.</strong></p><p data-start="1549" data-end="1605">A professional inspection helps find hidden issues like:</p><ul data-start="1606" data-end="1661"><li data-section-id="78vatb" data-start="1606" data-end="1625">lifted shingles</li><li data-section-id="10n8hsn" data-start="1626" data-end="1646">damaged flashing</li><li data-section-id="1w7op6n" data-start="1647" data-end="1661">slow leaks</li></ul>
+
+[bec5aa1] (heading)
+Title: Our Storm Damage Repair Approach
+
+[4f9dc4f] (text-editor)
+Editor:
+<p data-start="3103" data-end="3141">We focus on clear steps. No confusion.</p>
+
+[252397f] (icon-box)
+Title: Step 1: Initial Roof Assessment
+Description:
+We check the entire system.<br><br>
+This includes:<br><br>
+•	shingles <br>
+•	flashing <br>
+•	vents <br>
+•	gutters <br><br>
+We look for both visible and hidden damage.
+
+
+[7d3beb7] (icon-box)
+Title: Step 2: Clear Repair Plan
+Description:
+You get a simple explanation.<br><br>
+No technical overload.<br><br>
+We explain:<br><br>
+•	what is damaged <br>
+•	what needs repair <br>
+•	what can wait <br><br>
+This helps you make informed decisions.
+
+
+[0de3eaa] (icon-box)
+Title: Step 3: Immediate Protection
+Description:
+If your roof is exposed, we act fast.<br><br>
+Roof tarping (definition): A temporary cover placed over damaged areas to stop water entry.<br><br>
+This step prevents further damage while repairs are planned.
+
+
+[80a52fd] (icon-box)
+Title: Step 4: Final Repair or Replacement
+Description:
+We complete the work using materials suited for local weather.
+<br><br>
+The goal is long-term performance, not short-term fixes.
+
+[ab5ea76] (heading)
+Title: Insurance and Storm Damage: What You Should Know
+
+[5b487a2] (text-editor)
+Editor:
+<p data-start="4011" data-end="4054">Many homeowners are unsure about insurance.</p><p data-start="4011" data-end="4054">Let’s keep it simple.</p>
+
+[196ed71] (heading)
+Title: What Is Usually Covered
+
+[62d0f94] (text-editor)
+Editor:
+<p data-start="4117" data-end="4166">Most policies cover sudden storm damage, such as:</p><ul data-start="4168" data-end="4256"><li data-section-id="kb033a" data-start="4168" data-end="4183">hail impact</li><li data-section-id="m0bgdz" data-start="4184" data-end="4199">wind damage</li><li data-section-id="1tvvlvo" data-start="4200" data-end="4218">falling debris</li><li data-section-id="13wheug" data-start="4219" data-end="4256">water entry caused by roof damage</li></ul><p data-start="4258" data-end="4307">(Source: standard homeowner insurance guidelines)</p>
+
+[4127980] (heading)
+Title: What May Not Be Covered
+
+[a315be6] (text-editor)
+Editor:
+<p data-start="4347" data-end="4371">Insurance may not cover:</p><ul data-start="4372" data-end="4440"><li data-section-id="z4xwdv" data-start="4372" data-end="4396">normal wear and tear</li><li data-section-id="1ory1g6" data-start="4397" data-end="4416">aging materials</li><li data-section-id="1y9zkvt" data-start="4417" data-end="4440">lack of maintenance</li></ul><p data-start="4442" data-end="4476">That is why documentation matters.</p>
+
+[6a2e19c] (heading)
+Title: How Inspections Help Your Claim
+
+[0cbc335] (text-editor)
+Editor:
+<p data-start="4523" data-end="4552">A proper inspection provides:</p><ul data-start="4554" data-end="4618"><li data-section-id="15p4ybb" data-start="4554" data-end="4572">photo evidence</li><li data-section-id="4cbuim" data-start="4573" data-end="4591">damage reports</li><li data-section-id="x7bc5l" data-start="4592" data-end="4618">clear repair estimates</li></ul><p data-start="4620" data-end="4653">This supports your claim process.</p>
+
+[0c9079d] (heading)
+Title: Important Tip
+
+[29e956b] (text-editor)
+Editor:
+<p data-start="4683" data-end="4704">Do not wait too long.</p><p data-start="4706" data-end="4755">Many policies have time limits for filing claims.</p><p data-start="4757" data-end="4808">Early inspection improves your chances of approval.</p>
+
+[6553e74] (heading)
+Title: Don't Wail Until Damage Gets Worse
+
+[6693951] (heading)
+Title: Storm Damage vs Normal Wear
+
+[011f9bd] (text-editor)
+Editor:
+<p data-start="4851" data-end="4878">This is a common confusion.</p>
+
+[393976b] (heading)
+Title: Storm Damage
+
+[2c7b723] (text-editor)
+Editor:
+<ul><li data-section-id="1uvzan9" data-start="4906" data-end="4916">sudden</li><li data-section-id="13vxzgu" data-start="4917" data-end="4938">caused by weather</li><li data-section-id="w18p5f" data-start="4939" data-end="4969">often covered by insurance</li></ul>
+
+[268fa1e] (heading)
+Title: Normal Wear
+
+[fb8d49f] (text-editor)
+Editor:
+<ul><li data-section-id="1j779s9" data-start="4996" data-end="5010">slow aging</li><li data-section-id="1lipolb" data-start="5011" data-end="5041">natural material breakdown</li><li data-section-id="19p2uje" data-start="5042" data-end="5065">usually not covered</li></ul><div> </div><p data-start="5072" data-end="5126">Knowing the difference helps you take the right steps.</p>
+
+[00d4285] (heading)
+Title: Materials That Perform Better in Amarillo
+
+[43c7717] (text-editor)
+Editor:
+<p data-start="5183" data-end="5231">Not all roofing materials handle storms equally.</p>
+
+[d5eefd1] (heading)
+Title: Better Options for Storm Resistance
+
+[e5eee0a] (text-editor)
+Editor:
+<ul data-start="5283" data-end="5366"><li data-section-id="5yj307" data-start="5283" data-end="5312">impact-resistant shingles</li><li data-section-id="5xfy9n" data-start="5313" data-end="5338">metal roofing systems</li><li data-section-id="3ebymn" data-start="5339" data-end="5366">reinforced underlayment</li></ul><p data-start="5368" data-end="5407">These materials are designed to handle:</p><ul data-start="5408" data-end="5463"><li data-section-id="kb033a" data-start="5408" data-end="5423">hail impact</li><li data-section-id="ksz2z2" data-start="5424" data-end="5439">wind uplift</li><li data-section-id="v35qoh" data-start="5440" data-end="5463">temperature changes</li></ul>
+
+[0375d53] (heading)
+Title: Signs You Should Not Ignore
+
+[da2580f] (text-editor)
+Editor:
+<p data-start="5506" data-end="5519">Ask yourself:</p><p data-start="5521" data-end="5632">Do you see water stains inside?<br data-start="5552" data-end="5555" />Did your neighbors report roof damage?<br data-start="5593" data-end="5596" />Was the storm strong in your area?</p><p data-start="5634" data-end="5664">If yes, it is time to inspect.</p>
+
+[a5a1764] (heading)
+Title: Simple Checklist After Every Storm
+
+[50984b9] (text-editor)
+Editor:
+<p data-start="5714" data-end="5735">Use this quick guide:</p><ul data-start="5737" data-end="5863"><li data-section-id="1soccuv" data-start="5737" data-end="5766">Check ceilings for stains</li><li data-section-id="1jnjxvm" data-start="5767" data-end="5803">Look for debris around your home</li><li data-section-id="1wftqwr" data-start="5804" data-end="5833">Inspect gutters for dents</li><li data-section-id="1y9596g" data-start="5834" data-end="5863">Watch for loose materials</li></ul><p data-start="5865" data-end="5917">If anything looks unusual, get a professional check.</p>
+
+[2560b19] (heading)
+Title: Why Local Experience Matters
+
+[cbcf6ff] (text-editor)
+Editor:
+<p data-start="5961" data-end="6011">Amarillo weather is not the same as other regions.</p><p data-start="6013" data-end="6040">Local knowledge helps with:</p><ul data-start="6041" data-end="6126"><li data-section-id="1o17gci" data-start="6041" data-end="6069">wind resistance planning</li><li data-section-id="1o5kd3d" data-start="6070" data-end="6094">hail impact handling</li><li data-section-id="1rbksfm" data-start="6095" data-end="6126">proper installation methods</li></ul><p data-start="6128" data-end="6153">This improves durability.</p>
+
+[d74c81e] (heading)
+Title: Serving Amarillo and Nearby Areas
+
+[9a5af2b] (text-editor)
+Editor:
+<p data-start="6182" data-end="6235">Storm damage repair is available across nearby areas:</p><ul data-start="6237" data-end="6319"><li data-section-id="19sfipd" data-start="6237" data-end="6249">Amarillo</li><li data-section-id="n983fg" data-start="6250" data-end="6260">Canyon</li><li data-section-id="1t8dz6r" data-start="6261" data-end="6273">Bushland</li><li data-section-id="5k9gel" data-start="6274" data-end="6286">Hereford</li><li data-section-id="joc47n" data-start="6287" data-end="6319">surrounding Panhandle region</li></ul>
+
+[36f0810] (heading)
+Title: FAQ
+
+[0528a62] (text-editor)
+Editor:
+<p data-start="6413" data-end="6557">Some damage is visible. Some is not. Missing shingles, dents, and leaks are common signs. A professional inspection confirms the full condition.</p>
+
+[f3991a7] (text-editor)
+Editor:
+<p data-start="6608" data-end="6687">Yes. Delays allow water damage to spread. Early repairs reduce long-term costs.</p>
+
+[80815a7] (text-editor)
+Editor:
+<p data-start="6746" data-end="6847">In some cases, yes. If damage is widespread, replacement may be more effective than repeated repairs.</p>
+
+[c4388de] (text-editor)
+Editor:
+<p data-start="6894" data-end="7000">No. Some damage weakens the roof without visible cracks. Inspection is the only reliable way to detect it.</p>
+
+[5db1c14] (text-editor)
+Editor:
+<p data-start="7043" data-end="7130">It depends on damage severity. Minor repairs are quick. Larger projects take more time.</p>
+
+[d385e45] (heading)
+Title: Key Takeaways
+
+[7eb136a] (text-editor)
+Editor:
+<p data-start="7159" data-end="7195">Your roof protects your entire home.</p><p data-start="7197" data-end="7269">Storm damage may not always be obvious. But it can grow worse over time.</p><p data-start="7271" data-end="7296"><strong data-start="7271" data-end="7296">Quick action matters.</strong></p><h3 data-section-id="1d1txon" data-start="7303" data-end="7324"><span role="text"><strong data-start="7307" data-end="7324">Remember This</strong></span></h3><ul data-start="7326" data-end="7408"><li data-section-id="15xs2kd" data-start="7326" data-end="7343">Inspect early</li><li data-section-id="1ivr3po" data-start="7344" data-end="7363">Document damage</li><li data-section-id="1xjo7zh" data-start="7364" data-end="7391">Understand your options</li><li data-section-id="qexmt7" data-start="7392" data-end="7408">Avoid delays</li></ul><h2 data-section-id="1gx4kes" data-start="7415" data-end="7435"><span role="text"><strong data-start="7418" data-end="7435">Final Thought</strong></span></h2><p data-start="7437" data-end="7465">After a storm, ask yourself:</p><p data-start="7467" data-end="7500">Is your roof still doing its job?</p><p data-start="7502" data-end="7565">If you are unsure, it is better to check now than repair later.</p>

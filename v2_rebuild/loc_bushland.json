@@ -1,0 +1,302 @@
+[
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "20f0cbb",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:32px;align-items:center;max-width:1180px;margin:0 auto;\"\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"display:inline-block;background:rgba(234,88,12,0.18);border:1px solid rgba(234,88,12,0.45);color:#FED7AA;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px;margin-bottom:12px;\"\u003eBUSHLAND TX (79012) ACREAGE \u0026amp; RANCH ROOFING\u003c/div\u003e\n    \u003ch1 style=\"color:#FFFFFF;font-size:clamp(26px,3.5vw,40px);font-weight:800;line-height:1.18;margin:0 0 14px 0;\"\u003eRoofing Contractor in Bushland, TX: Roof Repair \u0026amp; Replacement\u003c/h1\u003e\n    \u003cp style=\"color:#F1F5F9;font-size:16.5px;line-height:1.6;margin:0 0 14px 0;font-weight:600;\"\u003e24/7 emergency leak tarping, Class 4 impact shingles, and 24-gauge metal roofs engineered for Bushland\u0026#39;s open-plains wind shear.\u003c/p\u003e\n    \u003cp style=\"color:#CBD5E1;font-size:15px;line-height:1.65;margin:0 0 22px 0;\"\u003eAmarillo Roofing Contractor connects property owners across Bushland (ZIP 79012) with experienced local residential, ranch, and workshop roofing crews equipped for straight-line prairie gusts and severe dry-line hail.\u003c/p\u003e\n    \u003cdiv style=\"display:flex;flex-wrap:wrap;gap:12px;\"\u003e\n      \u003ca href=\"tel:8066998464\" style=\"background:#EA580C;color:#FFFFFF;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15.5px;\"\u003e\u0026#9742; Call (806) 699-8464\u003c/a\u003e\n      \u003ca href=\"#loc-quote\" style=\"background:#FFFFFF;color:#0B2545;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15.5px;\"\u003eFree Bushland Inspection \u0026rarr;\u003c/a\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003cdiv\u003e\n    \u003cimg src=\"{{IMG_METAL}}\" alt=\"Standing seam charcoal metal roof on a Bushland Texas ranch home on open plains\" width=\"640\" height=\"357\" fetchpriority=\"high\" loading=\"eager\" decoding=\"sync\" style=\"width:100%;height:auto;border-radius:14px;box-shadow:0 16px 36px rgba(0,0,0,0.35);display:block;\"\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "c0d788c",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "44",
+                                         "top":  "48",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#0B2545",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "8832551",
+                             "settings":  {
+                                              "html":  "\u003cdiv class=\"arc-trust-grid\" style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;width:100%;max-width:1180px;margin:0 auto;\"\u003e\n\u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:16px 14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,0.04);\"\u003e\n  \u003cspan style=\"display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:13px;margin-top:2px;\"\u003e\u0026#10003;\u003c/span\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"font-weight:700;color:#0B2545;font-size:14px;line-height:1.3;margin-bottom:3px;\"\u003eLocal Panhandle Network\u003c/div\u003e\n    \u003cdiv style=\"color:#475569;font-size:13px;line-height:1.4;\"\u003eServing Potter County\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e\u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:16px 14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,0.04);\"\u003e\n  \u003cspan style=\"display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:13px;margin-top:2px;\"\u003e\u0026#10003;\u003c/span\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"font-weight:700;color:#0B2545;font-size:14px;line-height:1.3;margin-bottom:3px;\"\u003eHigh-Performance Systems\u003c/div\u003e\n    \u003cdiv style=\"color:#475569;font-size:13px;line-height:1.4;\"\u003eOwens Corning, GAF \u0026amp; Metal\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e\u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:16px 14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,0.04);\"\u003e\n  \u003cspan style=\"display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:13px;margin-top:2px;\"\u003e\u0026#10003;\u003c/span\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"font-weight:700;color:#0B2545;font-size:14px;line-height:1.3;margin-bottom:3px;\"\u003eTexas HB 2102 Compliant\u003c/div\u003e\n    \u003cdiv style=\"color:#475569;font-size:13px;line-height:1.4;\"\u003eLegal deductible integrity\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e\u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:16px 14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,0.04);\"\u003e\n  \u003cspan style=\"display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:13px;margin-top:2px;\"\u003e\u0026#10003;\u003c/span\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"font-weight:700;color:#0B2545;font-size:14px;line-height:1.3;margin-bottom:3px;\"\u003e100% Free Inspections\u003c/div\u003e\n    \u003cdiv style=\"color:#475569;font-size:13px;line-height:1.4;\"\u003e21-point photo audits\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "dcecb6d",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "24",
+                                         "top":  "24",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#F1F5F9",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "b8e51f3",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;\"\u003e\n  \u003ch2 style=\"color:#0B2545;font-size:clamp(22px,2.8vw,30px);font-weight:800;margin:0 0 14px 0;\"\u003eReliable Roofing Systems for Bushland Acreage Homes, Barns \u0026amp; Ranches\u003c/h2\u003e\n  \u003cdiv style=\"color:#334155;font-size:15.5px;line-height:1.75;margin-bottom:24px;\"\u003e\u003cp\u003eSituated roughly 10 miles west of Amarillo along Interstate 40 and Farm to Market Road 2381, Bushland properties sit across open High Plains prairie without hills or dense timberlines to buffer straight-line outflow winds. From custom stone residences in Bushland Springs and Quail Springs to detached metal shops and equestrian barns near Bushland High School, roofs in 79012 experience intense wind uplift and early dry-line supercell hail before storms enter Amarillo city limits.\u003c/p\u003e\u003c/div\u003e\n  \u003cdiv id=\"loc-quote\" style=\"background:#0F2D52;border-radius:14px;padding:20px 24px;\"\u003e\n    \u003cdiv style=\"display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;\"\u003e\n      \u003cstrong style=\"color:#FFFFFF;font-size:17px;\"\u003eSchedule a Free Roof Inspection in Bushland, TX (79012)\u003c/strong\u003e\n      \u003cspan style=\"color:#CBD5E1;font-size:13px;\"\u003e24/7 Emergency Dispatch \u0026bull; Written Estimates\u003c/span\u003e\n    \u003c/div\u003e\n    \u003cform class=\"arc-lead-form\" style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;\"\u003e\n      \u003cinput type=\"text\" name=\"lead_name\" placeholder=\"Your Name*\" required style=\"padding:12px 14px;border-radius:8px;border:none;font-size:14px;\"\u003e\n      \u003cinput type=\"tel\" name=\"lead_phone\" placeholder=\"Phone Number*\" required style=\"padding:12px 14px;border-radius:8px;border:none;font-size:14px;\"\u003e\n      \u003cinput type=\"text\" name=\"lead_area\" placeholder=\"Bushland Address or ZIP (79012)*\" required style=\"padding:12px 14px;border-radius:8px;border:none;font-size:14px;\"\u003e\n      \u003cinput type=\"hidden\" name=\"lead_service\" value=\"Roofing Inquiry - Bushland TX\"\u003e\n      \u003cbutton type=\"submit\" style=\"padding:13px 18px;border-radius:8px;border:none;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:15px;cursor:pointer;\"\u003eRequest Bushland Callback \u0026rarr;\u003c/button\u003e\n    \u003c/form\u003e\n    \u003cdiv class=\"arc-form-status\" style=\"display:none;margin-top:10px;padding:10px;border-radius:8px;font-size:14px;font-weight:600;\"\u003e\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "d9c3cfc",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "48",
+                                         "top":  "48",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#FFFFFF",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "e0ba5a4",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;\"\u003e\n  \u003ch2 style=\"color:#0B2545;font-size:clamp(22px,2.8vw,30px);font-weight:800;margin:0 0 18px 0;\"\u003eRoofing \u0026amp; Exterior Capabilities in Bushland, TX\u003c/h2\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-bottom:36px;\"\u003e\n    \u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\u0027\u003e\u003ch3 style=\u0027color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\u0027\u003e\u003ca href=\u0027/emergency-roof-repair/\u0027 style=\u0027color:#023E8A;text-decoration:none;\u0027\u003e24/7 Emergency Leak \u0026amp; Tarp Dispatch \u0026rarr;\u003c/a\u003e\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14.5px;line-height:1.6;margin:0;\u0027\u003eImmediate waterproof tarping for torn shingles and wind-lifted ranch outbuilding panels along I-40 West.\u003c/p\u003e\u003c/div\u003e\n\u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\u0027\u003e\u003ch3 style=\u0027color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\u0027\u003e\u003ca href=\u0027/residential-roofing/\u0027 style=\u0027color:#023E8A;text-decoration:none;\u0027\u003eClass 4 Residential Roof Replacement \u0026rarr;\u003c/a\u003e\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14.5px;line-height:1.6;margin:0;\u0027\u003eUL 2218 Class 4 shingles and hidden-clip standing seam steel roofs unlocking TDI-542 Texas insurance discounts.\u003c/p\u003e\u003c/div\u003e\n\u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\u0027\u003e\u003ch3 style=\u0027color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\u0027\u003e\u003ca href=\u0027/storm-damage-roofing/\u0027 style=\u0027color:#023E8A;text-decoration:none;\u0027\u003eHail \u0026amp; Storm Claim Documentation \u0026rarr;\u003c/a\u003e\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14.5px;line-height:1.6;margin:0;\u0027\u003eFree 21-point photo test-square audits and legal Texas HB 2102 insurance documentation.\u003c/p\u003e\u003c/div\u003e\n\u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\u0027\u003e\u003ch3 style=\u0027color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\u0027\u003e\u003ca href=\u0027/gutter-installation/\u0027 style=\u0027color:#023E8A;text-decoration:none;\u0027\u003eSeamless Gutters \u0026amp; Barn Drainage \u0026rarr;\u003c/a\u003e\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14.5px;line-height:1.6;margin:0;\u0027\u003eCustom 6-inch seamless aluminum gutters protecting multi-acre concrete slabs from clay soil shifting.\u003c/p\u003e\u003c/div\u003e\n  \u003c/div\u003e\n  \u003cdiv style=\"background:#EFF6FF;border-left:4px solid #023E8A;border-radius:10px;padding:24px;\"\u003e\n    \u003ch2 style=\"color:#0B2545;font-size:22px;font-weight:800;margin:0 0 12px 0;\"\u003eWhy Bushland Properties Face Distinct Weather \u0026amp; Structural Stress\u003c/h2\u003e\n    \u003cul style=\"padding-left:20px;margin:0;color:#1E293B;font-size:15px;line-height:1.7;\"\u003e\n      \u003cli style=\u0027margin-bottom:10px;\u0027\u003e\u003cstrong\u003eUnobstructed Prairie Wind Shear:\u003c/strong\u003e Flat acreage parcels around FM 2381 expose roof eaves to 60–80 mph gusts that break cheap shingle adhesive seals.\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:10px;\u0027\u003e\u003cstrong\u003eDry-Line Hail Corridor:\u003c/strong\u003e Western Potter County is often the first ground-zero zone where spring supercells drop golf-ball hail (1.75 in.+).\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:10px;\u0027\u003e\u003cstrong\u003eDetached Ranch Workshops \u0026amp; RV Garages:\u003c/strong\u003e Broad low-slope metal shops often suffer backed-out rubber washers and ridge cap leaks requiring standing seam or silicone coating retrofits.\u003c/li\u003e\n    \u003c/ul\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "2e95a87",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "52",
+                                         "top":  "52",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#F8FAFC",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "4e3387c",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;\"\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center;margin-bottom:40px;\"\u003e\n    \u003cdiv\u003e\n      \u003cimg src=\"{{IMG_HAIL}}\" alt=\"Free 21-point hail damage inspection on Bushland TX roof\" width=\"640\" height=\"357\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:12px;box-shadow:0 10px 24px rgba(11,37,69,0.1);display:block;\"\u003e\n    \u003c/div\u003e\n    \u003cdiv\u003e\n      \u003ch2 style=\"color:#0B2545;font-size:23px;font-weight:800;margin:0 0 12px 0;\"\u003eClass 4 Impact Shingles \u0026amp; 24-Gauge Metal for Bushland Homes\u003c/h2\u003e\n      \u003cdiv style=\"color:#334155;font-size:15.5px;line-height:1.7;\"\u003e\u003cp\u003eBecause standard 3-tab shingles routinely fail after one or two Bushland hail seasons, upgrading to \u003cstrong\u003eUL 2218 Class 4 shingles\u003c/strong\u003e or \u003cstrong\u003e24-gauge standing seam steel\u003c/strong\u003e delivers superior storm survivability and qualifies Texas homeowners for 15%–25% annual insurance discounts via TDI Form TDI-542.\u003c/p\u003e\u003c/div\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:26px;\"\u003e\n    \u003cdiv style=\"background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:24px;\"\u003e\n      \u003ch2 style=\"color:#0B2545;font-size:21px;font-weight:800;margin:0 0 12px 0;\"\u003eBushland Neighborhoods, Highways \u0026amp; Corridors Served\u003c/h2\u003e\n      \u003cul style=\"padding-left:20px;margin:0;color:#334155;font-size:14.5px;line-height:1.65;\"\u003e\n        \u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u003cstrong\u003eSubdivisions:\u003c/strong\u003e Bushland Springs, Quail Springs, Coyote Run, Highland Park, and custom acreage along Bushland Road.\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u003cstrong\u003eSchool Corridors:\u003c/strong\u003e Homes around Bushland High School, Middle School, and Elementary campus.\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u003cstrong\u003eHighway Frontage:\u003c/strong\u003e Ranches, shops, and businesses along I-40 West, Historic Route 66, and FM 2381.\u003c/li\u003e\n      \u003c/ul\u003e\n    \u003c/div\u003e\n    \u003cdiv style=\"background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:24px;\"\u003e\n      \u003ch2 style=\"color:#0B2545;font-size:21px;font-weight:800;margin:0 0 12px 0;\"\u003eRoof Repair \u0026amp; Replacement Cost Factors in Bushland\u003c/h2\u003e\n      \u003cp style=\"color:#334155;font-size:14.5px;line-height:1.65;margin:0 0 10px 0;\"\u003eProject quotes in Bushland depend on total roof squares (100 sq. ft.), roof pitch steepness, tear-off layers, rotted OSB decking replacement, and material selection (UL 2218 Class 4 shingles vs. 24-gauge standing seam metal or commercial TPO).\u003c/p\u003e\n      \u003cp style=\"color:#023E8A;font-size:14px;font-weight:700;margin:0;\"\u003eTexas HB 2102 Reminder: Insurance deductibles cannot legally be waived in Texas. Dispatched contractors provide itemized scopes and legal documentation.\u003c/p\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "5658847",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "56",
+                                         "top":  "56",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#FFFFFF",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "6951867",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;\"\u003e\n  \u003cdiv style=\"background:linear-gradient(135deg,#0B2545 0%,#023E8A 100%);border-radius:14px;padding:28px 26px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:40px;\"\u003e\n    \u003cdiv\u003e\n      \u003ch2 style=\"color:#FFFFFF;font-size:22px;font-weight:800;margin:0 0 6px 0;\"\u003eSchedule Your Free Bushland Roof Assessment Today\u003c/h2\u003e\n      \u003cp style=\"color:#E2E8F0;font-size:15px;margin:0;\"\u003eFast Panhandle dispatch from Amarillo along Interstate 40 West \u0026amp; FM 2381 for leaks, hail checks, and full replacements.\u003c/p\u003e\n    \u003c/div\u003e\n    \u003cdiv style=\"display:flex;flex-wrap:wrap;gap:12px;\"\u003e\n      \u003ca href=\"tel:8066998464\" style=\"background:#EA580C;color:#FFFFFF;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;\"\u003e\u0026#9742; Call (806) 699-8464\u003c/a\u003e\n      \u003ca href=\"#loc-quote\" style=\"background:#FFFFFF;color:#0B2545;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;\"\u003eRequest Quote\u003c/a\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003ch2 style=\"color:#0B2545;font-size:24px;font-weight:800;margin:0 0 18px 0;\"\u003eFrequently Asked Questions About Bushland Roofing\u003c/h2\u003e\n  \u003cdiv style=\u0027max-width:1180px;margin:0 auto;\u0027\u003e\u003cdetails style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-left:4px solid #023E8A;border-radius:10px;margin-bottom:12px;padding:16px 20px;box-shadow:0 2px 6px rgba(11,37,69,0.03);\"\u003e\n  \u003csummary style=\"font-weight:700;font-size:16px;color:#0B2545;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;\"\u003e\n    \u003cspan\u003eWho should I call for storm damage roof repair in Bushland, TX?\u003c/span\u003e\n    \u003cspan style=\"color:#EA580C;font-size:20px;font-weight:700;line-height:1;\"\u003e+\u003c/span\u003e\n  \u003c/summary\u003e\n  \u003cdiv style=\"margin-top:12px;padding-top:12px;border-top:1px solid #F1F5F9;color:#334155;font-size:15px;line-height:1.7;\"\u003eCall Amarillo Roofing Contractor at (806) 699-8464 to connect with insured local roofing professionals serving Bushland (79012). Dispatched crews handle 24/7 emergency tarping, free 21-point photographic inspections, and HB 2102 compliant claim scopes.\u003c/div\u003e\n\u003c/details\u003e\u003cdetails style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-left:4px solid #023E8A;border-radius:10px;margin-bottom:12px;padding:16px 20px;box-shadow:0 2px 6px rgba(11,37,69,0.03);\"\u003e\n  \u003csummary style=\"font-weight:700;font-size:16px;color:#0B2545;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;\"\u003e\n    \u003cspan\u003eIs standing seam metal roofing worth it for Bushland ranches and shops?\u003c/span\u003e\n    \u003cspan style=\"color:#EA580C;font-size:20px;font-weight:700;line-height:1;\"\u003e+\u003c/span\u003e\n  \u003c/summary\u003e\n  \u003cdiv style=\"margin-top:12px;padding-top:12px;border-top:1px solid #F1F5F9;color:#334155;font-size:15px;line-height:1.7;\"\u003eYes. 24-gauge standing seam metal resists 140+ mph open-plains winds, features concealed fasteners that never back out from thermal expansion, carries a Class A fire rating, and lasts 50+ years with minimal upkeep.\u003c/div\u003e\n\u003c/details\u003e\u003cdetails style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-left:4px solid #023E8A;border-radius:10px;margin-bottom:12px;padding:16px 20px;box-shadow:0 2px 6px rgba(11,37,69,0.03);\"\u003e\n  \u003csummary style=\"font-weight:700;font-size:16px;color:#0B2545;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;\"\u003e\n    \u003cspan\u003eHow quickly can emergency roof tarping reach Bushland from Amarillo?\u003c/span\u003e\n    \u003cspan style=\"color:#EA580C;font-size:20px;font-weight:700;line-height:1;\"\u003e+\u003c/span\u003e\n  \u003c/summary\u003e\n  \u003cdiv style=\"margin-top:12px;padding-top:12px;border-top:1px solid #F1F5F9;color:#334155;font-size:15px;line-height:1.7;\"\u003eBushland is only a 12 to 15-minute drive west from Amarillo along I-40, allowing available storm dispatch crews to respond rapidly for urgent leak tarping and shingle blow-off stabilization.\u003c/div\u003e\n\u003c/details\u003e\u003cdetails style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-left:4px solid #023E8A;border-radius:10px;margin-bottom:12px;padding:16px 20px;box-shadow:0 2px 6px rgba(11,37,69,0.03);\"\u003e\n  \u003csummary style=\"font-weight:700;font-size:16px;color:#0B2545;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;\"\u003e\n    \u003cspan\u003eDo Class 4 shingles lower homeowners insurance premiums in Bushland?\u003c/span\u003e\n    \u003cspan style=\"color:#EA580C;font-size:20px;font-weight:700;line-height:1;\"\u003e+\u003c/span\u003e\n  \u003c/summary\u003e\n  \u003cdiv style=\"margin-top:12px;padding-top:12px;border-top:1px solid #F1F5F9;color:#334155;font-size:15px;line-height:1.7;\"\u003eYes. Installing UL 2218 Class 4 impact-resistant shingles or qualifying metal roofing entitles Bushland homeowners to apply for a 15% to 25% annual property insurance discount with major Texas carriers via Form TDI-542.\u003c/div\u003e\n\u003c/details\u003e\u003c/div\u003e\n  \u003cdiv style=\"margin-top:36px;padding-top:28px;border-top:1px solid #E2E8F0;\"\u003e\n    \u003ch3 style=\"color:#0B2545;font-size:19px;font-weight:800;margin:0 0 14px 0;\"\u003eExplore Core Hubs \u0026amp; Nearby Communities\u003c/h3\u003e\n    \u003cdiv style=\"display:flex;flex-wrap:wrap;gap:12px;\"\u003e\n      \u003ca href=\"/\" style=\"background:#0B2545;color:#FFFFFF;border-radius:8px;padding:12px 16px;text-decoration:none;font-weight:700;font-size:14.5px;\"\u003e\u0026larr; Amarillo Roofing Home\u003c/a\u003e\n      \u003ca href=\u0027/emergency-roof-repair/\u0027 style=\u0027background:#FFFFFF;border:1px solid #CBD5E1;border-radius:8px;padding:12px 16px;text-decoration:none;color:#023E8A;font-weight:700;font-size:14.5px;\u0027\u003e24/7 Emergency Roofing \u0026rarr;\u003c/a\u003e\n\u003ca href=\u0027/residential-roofing/\u0027 style=\u0027background:#FFFFFF;border:1px solid #CBD5E1;border-radius:8px;padding:12px 16px;text-decoration:none;color:#023E8A;font-weight:700;font-size:14.5px;\u0027\u003eResidential Roofing \u0026rarr;\u003c/a\u003e\n\u003ca href=\u0027/canyon-tx-roofing/\u0027 style=\u0027background:#FFFFFF;border:1px solid #CBD5E1;border-radius:8px;padding:12px 16px;text-decoration:none;color:#023E8A;font-weight:700;font-size:14.5px;\u0027\u003eCanyon TX Roofing \u0026rarr;\u003c/a\u003e\n\u003ca href=\u0027/storm-damage-roofing/\u0027 style=\u0027background:#FFFFFF;border:1px solid #CBD5E1;border-radius:8px;padding:12px 16px;text-decoration:none;color:#023E8A;font-weight:700;font-size:14.5px;\u0027\u003eStorm Damage Audit \u0026rarr;\u003c/a\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003cp style=\"text-align:center;color:#94A3B8;font-size:13px;max-width:920px;margin:24px auto 0 auto;line-height:1.6;\"\u003e\nDisclaimer: Amarillo Roofing Contractor is an independent local referral and information platform connecting residential and commercial property owners with qualified, licensed, and insured roofing professionals serving Bushland, Potter County, and the surrounding Texas Panhandle. All inspections, written estimates, contracts, and roofing warranties are provided directly by independent local contractor partners.\n\u003c/p\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "d26b055",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "60",
+                                         "top":  "52",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#F8FAFC",
+                         "flex_direction":  "column"
+                     }
+    }
+]

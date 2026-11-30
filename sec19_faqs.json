@@ -1,0 +1,784 @@
+﻿{
+    "id":  "56f43b7",
+    "elType":  "container",
+    "settings":  {
+                     "flex_direction":  "column",
+                     "min_height":  {
+                                        "unit":  "vh",
+                                        "size":  72,
+                                        "sizes":  [
+
+                                                  ]
+                                    },
+                     "min_height_tablet":  {
+                                               "unit":  "vh",
+                                               "size":  "",
+                                               "sizes":  [
+
+                                                         ]
+                                           },
+                     "min_height_mobile":  {
+                                               "unit":  "vh",
+                                               "size":  "",
+                                               "sizes":  [
+
+                                                         ]
+                                           },
+                     "flex_justify_content":  "center",
+                     "flex_align_items":  "center",
+                     "background_background":  "classic",
+                     "__globals__":  {
+                                         "background_color":  ""
+                                     },
+                     "background_image":  {
+                                              "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/roofing-tiles-hero.jpg",
+                                              "id":  380,
+                                              "size":  "",
+                                              "alt":  "FAQ",
+                                              "source":  "library"
+                                          },
+                     "background_position":  "center center",
+                     "background_size":  "cover",
+                     "padding":  {
+                                     "unit":  "px",
+                                     "top":  "80",
+                                     "right":  "0",
+                                     "bottom":  "80",
+                                     "left":  "0",
+                                     "isLinked":  false
+                                 },
+                     "element_pack_agbg_color_list":  [
+                                                          {
+                                                              "_id":  "d34f702"
+                                                          },
+                                                          {
+                                                              "start_color":  "#567445",
+                                                              "end_color":  "#1D1BE0",
+                                                              "_id":  "f459e2e"
+                                                          }
+                                                      ]
+                 },
+    "elements":  [
+                     {
+                         "id":  "401c638",
+                         "elType":  "container",
+                         "settings":  {
+                                          "content_width":  "full",
+                                          "element_pack_agbg_color_list":  [
+                                                                               {
+                                                                                   "_id":  "c47c08b"
+                                                                               },
+                                                                               {
+                                                                                   "start_color":  "#567445",
+                                                                                   "end_color":  "#1D1BE0",
+                                                                                   "_id":  "6629cf4"
+                                                                               }
+                                                                           ]
+                                      },
+                         "elements":  [
+                                          {
+                                              "id":  "c55021f",
+                                              "elType":  "widget",
+                                              "settings":  {
+                                                               "title":  "FAQ: Everything You Need to Know About Amarillo Roofing",
+                                                               "align":  "center",
+                                                               "typography_typography":  "custom",
+                                                               "typography_font_family":  "Poppins",
+                                                               "typography_font_size":  {
+                                                                                            "unit":  "rem",
+                                                                                            "size":  3.052,
+                                                                                            "sizes":  [
+
+                                                                                                      ]
+                                                                                        },
+                                                               "typography_font_size_tablet":  {
+                                                                                                   "unit":  "rem",
+                                                                                                   "size":  2.8,
+                                                                                                   "sizes":  [
+
+                                                                                                             ]
+                                                                                               },
+                                                               "typography_font_size_mobile":  {
+                                                                                                   "unit":  "rem",
+                                                                                                   "size":  1.7,
+                                                                                                   "sizes":  [
+
+                                                                                                             ]
+                                                                                               },
+                                                               "typography_font_weight":  "700",
+                                                               "title_color":  "#EC7505",
+                                                               "__globals__":  {
+                                                                                   "typography_typography":  "",
+                                                                                   "title_color":  "globals/colors?id=744a56f"
+                                                                               },
+                                                               "_margin":  {
+                                                                               "unit":  "px",
+                                                                               "top":  "0",
+                                                                               "right":  "0",
+                                                                               "bottom":  "0",
+                                                                               "left":  "0",
+                                                                               "isLinked":  false
+                                                                           },
+                                                               "typography_line_height":  {
+                                                                                              "unit":  "px",
+                                                                                              "size":  58,
+                                                                                              "sizes":  [
+
+                                                                                                        ]
+                                                                                          },
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+
+                                                           ],
+                                              "widgetType":  "heading"
+                                          },
+                                          {
+                                              "id":  "0b260cc",
+                                              "elType":  "widget",
+                                              "widgetType":  "nested-accordion",
+                                              "settings":  {
+                                                               "items":  [
+                                                                             {
+                                                                                 "item_title":  "How do I know if I need a repair or replacement?",
+                                                                                 "_id":  "e3143fc"
+                                                                             }
+                                                                         ],
+                                                               "accordion_item_title_position_horizontal":  "start",
+                                                               "accordion_item_title_icon_position":  "start",
+                                                               "accordion_item_title_icon":  {
+                                                                                                 "value":  "fas fa-caret-down",
+                                                                                                 "library":  "fa-solid"
+                                                                                             },
+                                                               "accordion_item_title_icon_active":  {
+                                                                                                        "value":  "fas fa-caret-up",
+                                                                                                        "library":  "fa-solid"
+                                                                                                    },
+                                                               "accordion_border_normal_border":  "solid",
+                                                               "accordion_border_normal_width":  {
+                                                                                                     "unit":  "px",
+                                                                                                     "top":  "2",
+                                                                                                     "right":  "2",
+                                                                                                     "bottom":  "2",
+                                                                                                     "left":  "2",
+                                                                                                     "isLinked":  true
+                                                                                                 },
+                                                               "accordion_border_normal_color":  "#EC7505",
+                                                               "accordion_background_hover_background":  "classic",
+                                                               "title_typography_typography":  "custom",
+                                                               "title_typography_font_family":  "Open Sans",
+                                                               "title_typography_font_size":  {
+                                                                                                  "unit":  "rem",
+                                                                                                  "size":  1.5,
+                                                                                                  "sizes":  [
+
+                                                                                                            ]
+                                                                                              },
+                                                               "title_typography_font_size_tablet":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.7,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_size_mobile":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.3,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_weight":  "400",
+                                                               "title_typography_line_height":  {
+                                                                                                    "unit":  "em",
+                                                                                                    "size":  1.8,
+                                                                                                    "sizes":  [
+
+                                                                                                              ]
+                                                                                                },
+                                                               "title_typography_line_height_tablet":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "title_typography_line_height_mobile":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "normal_title_color":  "#FFFFFF",
+                                                               "_padding":  {
+                                                                                "unit":  "px",
+                                                                                "top":  "0",
+                                                                                "right":  "0",
+                                                                                "bottom":  "0",
+                                                                                "left":  "0",
+                                                                                "isLinked":  false
+                                                                            },
+                                                               "_background_background":  "classic",
+                                                               "_background_color":  "#023E8A",
+                                                               "__globals__":  {
+                                                                                   "accordion_border_normal_color":  "globals/colors?id=9a8646b",
+                                                                                   "title_typography_typography":  "globals/typography?id=7d72162",
+                                                                                   "accordion_background_hover_color":  "",
+                                                                                   "_background_color":  "globals/colors?id=20e644c",
+                                                                                   "normal_title_color":  "globals/colors?id=744a56f",
+                                                                                   "hover_title_color":  "globals/colors?id=e3fe255",
+                                                                                   "active_title_color":  "globals/colors?id=e3fe255"
+                                                                               },
+                                                               "default_state":  "all_collapsed",
+                                                               "content_border_border":  "none",
+                                                               "title_tag":  "h3",
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+                                                               {
+                                                                   "id":  "b04bb8f",
+                                                                   "elType":  "container",
+                                                                   "settings":  {
+                                                                                    "_title":  "item #1",
+                                                                                    "content_width":  "full",
+                                                                                    "element_pack_agbg_color_list":  [
+                                                                                                                         "@{_id=c41444b}",
+                                                                                                                         "@{start_color=#567445; end_color=#1D1BE0; _id=adc4d11}"
+                                                                                                                     ]
+                                                                                },
+                                                                   "elements":  [
+                                                                                    {
+                                                                                        "id":  "40eb334",
+                                                                                        "elType":  "widget",
+                                                                                        "settings":  "@{editor=\u003cp data-start=\"7769\" data-end=\"7798\"\u003eIt depends on damage and age.\u003c/p\u003e\u003cp data-start=\"7800\" data-end=\"7864\"\u003eSmall issues = repair\u003cbr data-start=\"7821\" data-end=\"7824\" /\u003eLarge or repeated damage = replacement\u003c/p\u003e; _padding=; _background_background=classic; __globals__=; element_pack_widget_tooltip_text=This is Tooltip; element_pack_widget_effect_transition_duration=300; element_pack_widget_effect_transition_easing=ease-out}",
+                                                                                        "elements":  "",
+                                                                                        "widgetType":  "text-editor"
+                                                                                    }
+                                                                                ],
+                                                                   "isInner":  true,
+                                                                   "isLocked":  true
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "46a94f5",
+                                              "elType":  "widget",
+                                              "widgetType":  "nested-accordion",
+                                              "settings":  {
+                                                               "items":  [
+                                                                             {
+                                                                                 "item_title":  "Do storms always cause visible damage?",
+                                                                                 "_id":  "e3143fc"
+                                                                             }
+                                                                         ],
+                                                               "accordion_item_title_position_horizontal":  "start",
+                                                               "accordion_item_title_icon_position":  "start",
+                                                               "accordion_item_title_icon":  {
+                                                                                                 "value":  "fas fa-caret-down",
+                                                                                                 "library":  "fa-solid"
+                                                                                             },
+                                                               "accordion_item_title_icon_active":  {
+                                                                                                        "value":  "fas fa-caret-up",
+                                                                                                        "library":  "fa-solid"
+                                                                                                    },
+                                                               "accordion_border_normal_border":  "solid",
+                                                               "accordion_border_normal_width":  {
+                                                                                                     "unit":  "px",
+                                                                                                     "top":  "2",
+                                                                                                     "right":  "2",
+                                                                                                     "bottom":  "2",
+                                                                                                     "left":  "2",
+                                                                                                     "isLinked":  true
+                                                                                                 },
+                                                               "accordion_border_normal_color":  "#EC7505",
+                                                               "accordion_background_hover_background":  "classic",
+                                                               "title_typography_typography":  "custom",
+                                                               "title_typography_font_family":  "Open Sans",
+                                                               "title_typography_font_size":  {
+                                                                                                  "unit":  "rem",
+                                                                                                  "size":  1.5,
+                                                                                                  "sizes":  [
+
+                                                                                                            ]
+                                                                                              },
+                                                               "title_typography_font_size_tablet":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.7,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_size_mobile":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.3,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_weight":  "400",
+                                                               "title_typography_line_height":  {
+                                                                                                    "unit":  "em",
+                                                                                                    "size":  1.8,
+                                                                                                    "sizes":  [
+
+                                                                                                              ]
+                                                                                                },
+                                                               "title_typography_line_height_tablet":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "title_typography_line_height_mobile":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "normal_title_color":  "#FFFFFF",
+                                                               "_padding":  {
+                                                                                "unit":  "px",
+                                                                                "top":  "0",
+                                                                                "right":  "0",
+                                                                                "bottom":  "0",
+                                                                                "left":  "0",
+                                                                                "isLinked":  false
+                                                                            },
+                                                               "_background_background":  "classic",
+                                                               "_background_color":  "#023E8A",
+                                                               "__globals__":  {
+                                                                                   "accordion_border_normal_color":  "globals/colors?id=9a8646b",
+                                                                                   "title_typography_typography":  "globals/typography?id=7d72162",
+                                                                                   "accordion_background_hover_color":  "",
+                                                                                   "_background_color":  "globals/colors?id=20e644c",
+                                                                                   "normal_title_color":  "globals/colors?id=744a56f",
+                                                                                   "hover_title_color":  "globals/colors?id=e3fe255",
+                                                                                   "active_title_color":  "globals/colors?id=e3fe255"
+                                                                               },
+                                                               "default_state":  "all_collapsed",
+                                                               "content_border_border":  "none",
+                                                               "title_tag":  "h3",
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+                                                               {
+                                                                   "id":  "ee7136a",
+                                                                   "elType":  "container",
+                                                                   "settings":  {
+                                                                                    "_title":  "item #1",
+                                                                                    "content_width":  "full",
+                                                                                    "element_pack_agbg_color_list":  [
+                                                                                                                         "@{_id=baf266d}",
+                                                                                                                         "@{start_color=#567445; end_color=#1D1BE0; _id=0c7c33a}"
+                                                                                                                     ]
+                                                                                },
+                                                                   "elements":  [
+                                                                                    {
+                                                                                        "id":  "3c3de92",
+                                                                                        "elType":  "widget",
+                                                                                        "settings":  "@{editor=\u003cp data-start=\"7922\" data-end=\"7925\"\u003eNo.\u003c/p\u003e\u003cp data-start=\"7927\" data-end=\"7950\"\u003eMany issues are hidden.\u003c/p\u003e\u003cp data-start=\"7952\" data-end=\"7976\"\u003eInspection is important.\u003c/p\u003e; _padding=; _background_background=classic; __globals__=; element_pack_widget_tooltip_text=This is Tooltip; element_pack_widget_effect_transition_duration=300; element_pack_widget_effect_transition_easing=ease-out}",
+                                                                                        "elements":  "",
+                                                                                        "widgetType":  "text-editor"
+                                                                                    }
+                                                                                ],
+                                                                   "isInner":  true,
+                                                                   "isLocked":  true
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "f7a588d",
+                                              "elType":  "widget",
+                                              "widgetType":  "nested-accordion",
+                                              "settings":  {
+                                                               "items":  [
+                                                                             {
+                                                                                 "item_title":  "How often should I inspect my roof?",
+                                                                                 "_id":  "e3143fc"
+                                                                             }
+                                                                         ],
+                                                               "accordion_item_title_position_horizontal":  "start",
+                                                               "accordion_item_title_icon_position":  "start",
+                                                               "accordion_item_title_icon":  {
+                                                                                                 "value":  "fas fa-caret-down",
+                                                                                                 "library":  "fa-solid"
+                                                                                             },
+                                                               "accordion_item_title_icon_active":  {
+                                                                                                        "value":  "fas fa-caret-up",
+                                                                                                        "library":  "fa-solid"
+                                                                                                    },
+                                                               "accordion_border_normal_border":  "solid",
+                                                               "accordion_border_normal_width":  {
+                                                                                                     "unit":  "px",
+                                                                                                     "top":  "2",
+                                                                                                     "right":  "2",
+                                                                                                     "bottom":  "2",
+                                                                                                     "left":  "2",
+                                                                                                     "isLinked":  true
+                                                                                                 },
+                                                               "accordion_border_normal_color":  "#EC7505",
+                                                               "accordion_background_hover_background":  "classic",
+                                                               "title_typography_typography":  "custom",
+                                                               "title_typography_font_family":  "Open Sans",
+                                                               "title_typography_font_size":  {
+                                                                                                  "unit":  "rem",
+                                                                                                  "size":  1.5,
+                                                                                                  "sizes":  [
+
+                                                                                                            ]
+                                                                                              },
+                                                               "title_typography_font_size_tablet":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.7,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_size_mobile":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.3,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_weight":  "400",
+                                                               "title_typography_line_height":  {
+                                                                                                    "unit":  "em",
+                                                                                                    "size":  1.8,
+                                                                                                    "sizes":  [
+
+                                                                                                              ]
+                                                                                                },
+                                                               "title_typography_line_height_tablet":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "title_typography_line_height_mobile":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "normal_title_color":  "#FFFFFF",
+                                                               "_background_background":  "classic",
+                                                               "_background_color":  "#023E8A",
+                                                               "__globals__":  {
+                                                                                   "accordion_border_normal_color":  "globals/colors?id=9a8646b",
+                                                                                   "title_typography_typography":  "globals/typography?id=7d72162",
+                                                                                   "accordion_background_hover_color":  "",
+                                                                                   "_background_color":  "globals/colors?id=20e644c",
+                                                                                   "normal_title_color":  "globals/colors?id=744a56f",
+                                                                                   "hover_title_color":  "globals/colors?id=e3fe255",
+                                                                                   "active_title_color":  "globals/colors?id=e3fe255"
+                                                                               },
+                                                               "default_state":  "all_collapsed",
+                                                               "content_border_border":  "none",
+                                                               "_padding":  {
+                                                                                "unit":  "px",
+                                                                                "top":  "0",
+                                                                                "right":  "0",
+                                                                                "bottom":  "0",
+                                                                                "left":  "0",
+                                                                                "isLinked":  false
+                                                                            },
+                                                               "title_tag":  "h3",
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+                                                               {
+                                                                   "id":  "0203bb6",
+                                                                   "elType":  "container",
+                                                                   "settings":  {
+                                                                                    "_title":  "item #1",
+                                                                                    "content_width":  "full",
+                                                                                    "element_pack_agbg_color_list":  [
+                                                                                                                         "@{_id=f0be124}",
+                                                                                                                         "@{start_color=#567445; end_color=#1D1BE0; _id=65637ef}"
+                                                                                                                     ]
+                                                                                },
+                                                                   "elements":  [
+                                                                                    {
+                                                                                        "id":  "a59fc9f",
+                                                                                        "elType":  "widget",
+                                                                                        "settings":  "@{editor=\u003cp data-start=\"8031\" data-end=\"8053\"\u003eAt least twice a year.\u003c/p\u003e\u003cp data-start=\"8055\" data-end=\"8079\"\u003eAlso after major storms.\u003c/p\u003e; _padding=; _background_background=classic; __globals__=; element_pack_widget_tooltip_text=This is Tooltip; element_pack_widget_effect_transition_duration=300; element_pack_widget_effect_transition_easing=ease-out}",
+                                                                                        "elements":  "",
+                                                                                        "widgetType":  "text-editor"
+                                                                                    }
+                                                                                ],
+                                                                   "isInner":  true,
+                                                                   "isLocked":  true
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "87a1e9e",
+                                              "elType":  "widget",
+                                              "widgetType":  "nested-accordion",
+                                              "settings":  {
+                                                               "items":  [
+                                                                             {
+                                                                                 "item_title":  "Can roofing improve energy efficiency?",
+                                                                                 "_id":  "e3143fc"
+                                                                             }
+                                                                         ],
+                                                               "accordion_item_title_position_horizontal":  "start",
+                                                               "accordion_item_title_icon_position":  "start",
+                                                               "accordion_item_title_icon":  {
+                                                                                                 "value":  "fas fa-caret-down",
+                                                                                                 "library":  "fa-solid"
+                                                                                             },
+                                                               "accordion_item_title_icon_active":  {
+                                                                                                        "value":  "fas fa-caret-up",
+                                                                                                        "library":  "fa-solid"
+                                                                                                    },
+                                                               "accordion_border_normal_border":  "solid",
+                                                               "accordion_border_normal_width":  {
+                                                                                                     "unit":  "px",
+                                                                                                     "top":  "2",
+                                                                                                     "right":  "2",
+                                                                                                     "bottom":  "2",
+                                                                                                     "left":  "2",
+                                                                                                     "isLinked":  true
+                                                                                                 },
+                                                               "accordion_border_normal_color":  "#EC7505",
+                                                               "accordion_background_hover_background":  "classic",
+                                                               "title_typography_typography":  "custom",
+                                                               "title_typography_font_family":  "Open Sans",
+                                                               "title_typography_font_size":  {
+                                                                                                  "unit":  "rem",
+                                                                                                  "size":  1.5,
+                                                                                                  "sizes":  [
+
+                                                                                                            ]
+                                                                                              },
+                                                               "title_typography_font_size_tablet":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.7,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_size_mobile":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.3,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_weight":  "400",
+                                                               "title_typography_line_height":  {
+                                                                                                    "unit":  "em",
+                                                                                                    "size":  1.8,
+                                                                                                    "sizes":  [
+
+                                                                                                              ]
+                                                                                                },
+                                                               "title_typography_line_height_tablet":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "title_typography_line_height_mobile":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "normal_title_color":  "#FFFFFF",
+                                                               "_background_background":  "classic",
+                                                               "_background_color":  "#023E8A",
+                                                               "__globals__":  {
+                                                                                   "accordion_border_normal_color":  "globals/colors?id=9a8646b",
+                                                                                   "title_typography_typography":  "globals/typography?id=7d72162",
+                                                                                   "accordion_background_hover_color":  "",
+                                                                                   "_background_color":  "globals/colors?id=20e644c",
+                                                                                   "normal_title_color":  "globals/colors?id=744a56f",
+                                                                                   "hover_title_color":  "globals/colors?id=e3fe255",
+                                                                                   "active_title_color":  "globals/colors?id=e3fe255"
+                                                                               },
+                                                               "default_state":  "all_collapsed",
+                                                               "content_border_border":  "none",
+                                                               "_padding":  {
+                                                                                "unit":  "px",
+                                                                                "top":  "0",
+                                                                                "right":  "0",
+                                                                                "bottom":  "0",
+                                                                                "left":  "0",
+                                                                                "isLinked":  false
+                                                                            },
+                                                               "title_tag":  "h3",
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+                                                               {
+                                                                   "id":  "882c423",
+                                                                   "elType":  "container",
+                                                                   "settings":  {
+                                                                                    "_title":  "item #1",
+                                                                                    "content_width":  "full",
+                                                                                    "element_pack_agbg_color_list":  [
+                                                                                                                         "@{_id=03952d5}",
+                                                                                                                         "@{start_color=#567445; end_color=#1D1BE0; _id=a855c1e}"
+                                                                                                                     ]
+                                                                                },
+                                                                   "elements":  [
+                                                                                    {
+                                                                                        "id":  "f77ea1f",
+                                                                                        "elType":  "widget",
+                                                                                        "settings":  "@{editor=\u003cp data-start=\"8137\" data-end=\"8141\"\u003eYes.\u003c/p\u003e\u003cp data-start=\"8143\" data-end=\"8192\"\u003eProper insulation and materials reduce heat loss.\u003c/p\u003e\u003cp data-start=\"8194\" data-end=\"8315\"\u003eAccording to the \u003cspan class=\"hover:entity-accent entity-underline inline cursor-pointer align-baseline\"\u003e\u003cspan class=\"whitespace-normal\"\u003eU.S. Department of Energy\u003c/span\u003e\u003c/span\u003e, efficient roofing systems help reduce overall energy consumption.\u003c/p\u003e; _padding=; _background_background=classic; __globals__=; element_pack_widget_tooltip_text=This is Tooltip; element_pack_widget_effect_transition_duration=300; element_pack_widget_effect_transition_easing=ease-out}",
+                                                                                        "elements":  "",
+                                                                                        "widgetType":  "text-editor"
+                                                                                    }
+                                                                                ],
+                                                                   "isInner":  true,
+                                                                   "isLocked":  true
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "07c54c4",
+                                              "elType":  "widget",
+                                              "widgetType":  "nested-accordion",
+                                              "settings":  {
+                                                               "items":  [
+                                                                             {
+                                                                                 "item_title":  "Do you offer inspections?",
+                                                                                 "_id":  "e3143fc"
+                                                                             }
+                                                                         ],
+                                                               "accordion_item_title_position_horizontal":  "start",
+                                                               "accordion_item_title_icon_position":  "start",
+                                                               "accordion_item_title_icon":  {
+                                                                                                 "value":  "fas fa-caret-down",
+                                                                                                 "library":  "fa-solid"
+                                                                                             },
+                                                               "accordion_item_title_icon_active":  {
+                                                                                                        "value":  "fas fa-caret-up",
+                                                                                                        "library":  "fa-solid"
+                                                                                                    },
+                                                               "accordion_border_normal_border":  "solid",
+                                                               "accordion_border_normal_width":  {
+                                                                                                     "unit":  "px",
+                                                                                                     "top":  "2",
+                                                                                                     "right":  "2",
+                                                                                                     "bottom":  "2",
+                                                                                                     "left":  "2",
+                                                                                                     "isLinked":  true
+                                                                                                 },
+                                                               "accordion_border_normal_color":  "#EC7505",
+                                                               "accordion_background_hover_background":  "classic",
+                                                               "title_typography_typography":  "custom",
+                                                               "title_typography_font_family":  "Open Sans",
+                                                               "title_typography_font_size":  {
+                                                                                                  "unit":  "rem",
+                                                                                                  "size":  1.5,
+                                                                                                  "sizes":  [
+
+                                                                                                            ]
+                                                                                              },
+                                                               "title_typography_font_size_tablet":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.7,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_size_mobile":  {
+                                                                                                         "unit":  "rem",
+                                                                                                         "size":  1.3,
+                                                                                                         "sizes":  [
+
+                                                                                                                   ]
+                                                                                                     },
+                                                               "title_typography_font_weight":  "400",
+                                                               "title_typography_line_height":  {
+                                                                                                    "unit":  "em",
+                                                                                                    "size":  1.8,
+                                                                                                    "sizes":  [
+
+                                                                                                              ]
+                                                                                                },
+                                                               "title_typography_line_height_tablet":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "title_typography_line_height_mobile":  {
+                                                                                                           "unit":  "em",
+                                                                                                           "size":  1.2,
+                                                                                                           "sizes":  [
+
+                                                                                                                     ]
+                                                                                                       },
+                                                               "normal_title_color":  "#FFFFFF",
+                                                               "_background_background":  "classic",
+                                                               "_background_color":  "#023E8A",
+                                                               "__globals__":  {
+                                                                                   "accordion_border_normal_color":  "globals/colors?id=9a8646b",
+                                                                                   "title_typography_typography":  "globals/typography?id=7d72162",
+                                                                                   "accordion_background_hover_color":  "",
+                                                                                   "_background_color":  "globals/colors?id=20e644c",
+                                                                                   "normal_title_color":  "globals/colors?id=744a56f",
+                                                                                   "hover_title_color":  "globals/colors?id=e3fe255",
+                                                                                   "active_title_color":  "globals/colors?id=e3fe255"
+                                                                               },
+                                                               "default_state":  "all_collapsed",
+                                                               "title_tag":  "h3",
+                                                               "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                                               "element_pack_widget_effect_transition_duration":  "300",
+                                                               "element_pack_widget_effect_transition_easing":  "ease-out"
+                                                           },
+                                              "elements":  [
+                                                               {
+                                                                   "id":  "5a3bce5",
+                                                                   "elType":  "container",
+                                                                   "settings":  {
+                                                                                    "_title":  "item #1",
+                                                                                    "content_width":  "full",
+                                                                                    "element_pack_agbg_color_list":  [
+                                                                                                                         "@{_id=214e9ee}",
+                                                                                                                         "@{start_color=#567445; end_color=#1D1BE0; _id=405f7a6}"
+                                                                                                                     ]
+                                                                                },
+                                                                   "elements":  [
+                                                                                    {
+                                                                                        "id":  "ad68f7e",
+                                                                                        "elType":  "widget",
+                                                                                        "settings":  "@{editor=\u003cp\u003eYes.\u003c/p\u003e\u003cp\u003eInspections help detect issues early before costly leaks develop. \u003ca href=\"https://amarilloroofingcontractor.com/contact/\"\u003eSchedule your free roof inspection with our Amarillo team today\u003c/a\u003e.\u003c/p\u003e; _padding=; _background_background=classic; __globals__=; element_pack_widget_tooltip_text=This is Tooltip; element_pack_widget_effect_transition_duration=300; element_pack_widget_effect_transition_easing=ease-out}",
+                                                                                        "elements":  "",
+                                                                                        "widgetType":  "text-editor"
+                                                                                    }
+                                                                                ],
+                                                                   "isInner":  true,
+                                                                   "isLocked":  true
+                                                               }
+                                                           ]
+                                          }
+                                      ],
+                         "isInner":  true
+                     }
+                 ],
+    "isInner":  false
+}

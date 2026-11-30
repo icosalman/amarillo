@@ -1,0 +1,212 @@
+--- Widget #1 [ID: 76c69f3, Type: heading] ---
+Title: Roofing Contractor in Amarillo TX — Free Estimates &amp; 24/7 Emergency Response
+
+--- Widget #2 [ID: 47e1aa5, Type: text-editor] ---
+Editor:
+<p>✅ Licensed &amp; insured contractors serving Amarillo since day one</p><p>✅ Hail, wind &amp; storm damage specialists</p><p>✅ Most homeowners pay only their deductible</p>
+
+--- Widget #3 [ID: 3953571, Type: heading] ---
+Title: Get Your Free Estimate Today
+
+--- Widget #4 [ID: 0e0b7fb, Type: heading] ---
+Title: TESTIMONIALS
+
+--- Widget #5 [ID: 9ebfcfe, Type: heading] ---
+Title: What Amarillo Homeowners Are Saying
+
+--- Widget #6 [ID: 922d88b, Type: text-editor] ---
+Editor:
+<p data-start="58" data-end="219">We help homeowners across Amarillo find reliable roofing contractors for roof repair, roof replacement, storm damage restoration, and emergency roofing services.</p>
+
+--- Widget #7 [ID: c2079b8, Type: heading] ---
+Title: “After a major hail storm damaged our roof, we searched for a trusted roofing contractor in Amarillo TX and found this team. They handled the inspection, explained the insurance process clearly, and completed the roof replacement on time. The entire experience was smooth and professional.”
+
+--- Widget #8 [ID: ef626f4, Type: heading] ---
+Title: James Miller
+
+--- Widget #9 [ID: f77122a, Type: text-editor] ---
+Editor:
+<p>Homeowner in Amarillo, TX • April 2026</p>
+
+--- Widget #10 [ID: a34cabd, Type: heading] ---
+Title: “We had an emergency roof leak during heavy rain and needed fast roof repair in Amarillo. Their crew arrived quickly, identified the problem, and fixed everything the same day. Honest pricing, excellent communication, and quality workmanship.”
+
+--- Widget #11 [ID: e56ad14, Type: heading] ---
+Title: Sarah Rodriguez
+
+--- Widget #12 [ID: 765a4da, Type: text-editor] ---
+Editor:
+<p data-start="841" data-end="899">Homeowner in Canyon, TX • March 2026</p>
+
+--- Widget #13 [ID: 5607d58, Type: heading] ---
+Title: “Finding a dependable roofing company in Amarillo was stressful until we came across this service. They connected us with experienced local roofers, gave us multiple options, and helped us choose the best roof replacement for our budget.”
+
+--- Widget #14 [ID: a922a9f, Type: heading] ---
+Title: David Thompson
+
+--- Widget #15 [ID: 76481a7, Type: text-editor] ---
+Editor:
+<p data-start="1153" data-end="1215">Homeowner in Amarillo, TX • February 2026</p>
+
+--- Widget #16 [ID: d36b559, Type: heading] ---
+Title: Understanding Roofing in the Texas Panhandle
+
+--- Widget #17 [ID: dd08e3f, Type: text-editor] ---
+Editor:
+<p data-start="1071" data-end="1107">Roofing in this region is different.</p><p data-start="1109" data-end="1135">The Texas Panhandle faces:</p><ul data-start="1137" data-end="1204"><li data-section-id="qlx18f" data-start="1137" data-end="1156">High wind zones</li><li data-section-id="1hfnfsa" data-start="1157" data-end="1180">Frequent hailstorms</li><li data-section-id="nrnd12" data-start="1181" data-end="1204">Intense UV exposure</li></ul><p data-start="1206" data-end="1322">According to the <span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">National Oceanic and Atmospheric Administration</span></span>, severe storms in this region occur multiple times each year.</p><p data-start="1324" data-end="1361">This affects how roofs must be built.</p><p data-start="1363" data-end="1396">Let’s break down a few key terms:</p><ul data-start="1398" data-end="1584"><li data-section-id="1hclq98" data-start="1398" data-end="1459"><strong data-start="1400" data-end="1416">Wind uplift:</strong> Wind pressure that lifts shingles upward</li><li data-section-id="weasy4" data-start="1460" data-end="1522"><strong data-start="1462" data-end="1484">Impact resistance:</strong> A material’s ability to handle hail</li><li data-section-id="1pvsihk" data-start="1523" data-end="1584"><strong data-start="1525" data-end="1546">Class 4 shingles:</strong> Highest impact rating under UL 2218</li></ul><p data-start="1586" data-end="1670">These are not just technical terms.<br data-start="1621" data-end="1624" />They directly affect how long your roof lasts.</p>
+
+--- Widget #18 [ID: f982305, Type: heading] ---
+Title: Why Homeowners and Businesses Choose Local Roofing Experts
+
+--- Widget #19 [ID: 9d9610a, Type: text-editor] ---
+Editor:
+<p data-start="2156" data-end="2214">When you hire a local contractor, you get more than labor.</p><p data-start="2216" data-end="2262">You get experience built for your environment.</p><p data-start="2264" data-end="2290">In Amarillo, that matters.</p>
+
+--- Widget #20 [ID: 9e6fb7a, Type: icon-box] ---
+
+--- Widget #21 [ID: 7c6dcb4, Type: icon-box] ---
+
+--- Widget #22 [ID: b65572a, Type: icon-box] ---
+
+--- Widget #23 [ID: bdc65dc, Type: icon-box] ---
+
+--- Widget #24 [ID: 1e306b7, Type: icon-box] ---
+
+--- Widget #25 [ID: bcafbb9, Type: heading] ---
+Title: Our Proven Roofing Process 
+
+--- Widget #26 [ID: 150a9cd, Type: icon-box] ---
+
+--- Widget #27 [ID: dce8a1f, Type: icon-box] ---
+
+--- Widget #28 [ID: 931b3f4, Type: icon-box] ---
+
+--- Widget #29 [ID: 006a064, Type: icon-box] ---
+
+--- Widget #30 [ID: 0b240a7, Type: heading] ---
+Title: Request a Free Roof Inspection today
+
+--- Widget #31 [ID: d0cc01e, Type: heading] ---
+Title: Common Roofing Problems in Amarillo
+
+--- Widget #32 [ID: 3e320a3, Type: text-editor] ---
+Editor:
+<p data-start="5057" data-end="5081">Most issues start small.</p><p data-start="5083" data-end="5102">But they grow fast.</p>
+
+--- Widget #33 [ID: da3e9ab, Type: icon-box] ---
+
+--- Widget #34 [ID: 0b5d9d9, Type: icon-box] ---
+
+--- Widget #35 [ID: f1f0405, Type: icon-box] ---
+
+--- Widget #36 [ID: a2d600d, Type: icon-box] ---
+
+--- Widget #37 [ID: b3b6fad, Type: heading] ---
+Title: Our Roofing Services for Amarillo Properties
+
+--- Widget #38 [ID: 737ef7d, Type: text-editor] ---
+Editor:
+<p data-start="3388" data-end="3426">We provide complete roofing solutions.</p><p data-start="3428" data-end="3475">From small repairs to full system replacements.</p>
+
+--- Widget #39 [ID: b83ba17, Type: heading] ---
+Title: Residential Roofing Services
+
+--- Widget #40 [ID: b269b65, Type: text-editor] ---
+Editor:
+<p data-start="3523" data-end="3564">Your home needs a strong and stable roof.</p><p data-start="3566" data-end="3610">It protects your family and your belongings.</p><p data-start="3612" data-end="3622">We handle:</p><ul data-start="3624" data-end="3689"><li data-section-id="76keud" data-start="3624" data-end="3640">Leak repairs</li><li data-section-id="ovp7jq" data-start="3641" data-end="3662">Full replacements</li><li data-section-id="113yymp" data-start="3663" data-end="3689">Preventive inspections</li></ul><p data-start="3691" data-end="3716">Common materials include:</p><ul data-start="3718" data-end="3772"><li data-section-id="1yifb16" data-start="3718" data-end="3738">Asphalt shingles</li><li data-section-id="mjrekc" data-start="3739" data-end="3755">Metal panels</li><li data-section-id="180f7m2" data-start="3756" data-end="3772">Tile systems</li></ul><p data-start="3774" data-end="3803">Each option has its benefits.</p>
+
+--- Widget #41 [ID: 4312728, Type: heading] ---
+Title: Commercial Roofing Solutions
+
+--- Widget #42 [ID: 6968188, Type: text-editor] ---
+Editor:
+<p data-start="3851" data-end="3882">Commercial roofs are different.</p><p data-start="3884" data-end="3917">They are often flat or low-slope.</p><p data-start="3919" data-end="3930">We install:</p><ul data-start="3932" data-end="3993"><li data-section-id="1y3lmae" data-start="3932" data-end="3966">TPO (Thermoplastic Polyolefin)</li><li data-section-id="1a2wwt6" data-start="3967" data-end="3993">EPDM (rubber membrane)</li></ul><p data-start="3995" data-end="4114"><em data-start="3995" data-end="4055">TPO is a reflective material that reduces heat absorption.</em><br data-start="4055" data-end="4058" /><em data-start="4058" data-end="4114">EPDM is a durable rubber layer used for waterproofing.</em></p><p data-start="4116" data-end="4181">These systems help reduce energy use and protect large buildings.</p>
+
+--- Widget #43 [ID: ec42a5c, Type: heading] ---
+Title: Storm Damage Repair and Restoration
+
+--- Widget #44 [ID: eaaf5b4, Type: text-editor] ---
+Editor:
+<p data-start="4236" data-end="4267">Storms can cause hidden damage.</p><p data-start="4269" data-end="4304">You may not see it from the ground.</p><p data-start="4306" data-end="4319">We check for:</p><ul data-start="4321" data-end="4378"><li data-section-id="1nvarp" data-start="4321" data-end="4341">Shingle bruising</li><li data-section-id="1d3ph7x" data-start="4342" data-end="4358">Granule loss</li><li data-section-id="2glrkj" data-start="4359" data-end="4378">Flashing damage</li></ul><p data-start="4380" data-end="4417">We also provide temporary protection.</p><p data-start="4419" data-end="4478"><em data-start="4419" data-end="4478">Tarping means covering exposed areas to stop water entry.</em></p>
+
+--- Widget #45 [ID: 761a802, Type: heading] ---
+Title: Gutter and Drainage Systems
+
+--- Widget #46 [ID: 2b288bc, Type: text-editor] ---
+Editor:
+<p data-start="4525" data-end="4550">Water must be controlled.</p><p data-start="4552" data-end="4613">Without proper drainage, water collects near your foundation.</p><p data-start="4615" data-end="4646">This leads to long-term damage.</p><p data-start="4648" data-end="4659">We install:</p><ul data-start="4661" data-end="4696"><li data-section-id="pee8gd" data-start="4661" data-end="4681">Seamless gutters</li><li data-section-id="1kse1gk" data-start="4682" data-end="4696">Downspouts</li></ul><p data-start="4698" data-end="4748"><em data-start="4698" data-end="4748">Seamless means fewer joints, reducing leak risk.</em></p>
+
+--- Widget #47 [ID: 1dc2baf, Type: heading] ---
+Title: Siding Services for Exterior Protection
+
+--- Widget #48 [ID: 8c404e8, Type: text-editor] ---
+Editor:
+<p data-start="4807" data-end="4840">Your siding works with your roof.</p><p data-start="4842" data-end="4883">It protects walls from wind and moisture.</p><p data-start="4885" data-end="4896">We install:</p><ul data-start="4898" data-end="4951"><li data-section-id="y7rr1u" data-start="4898" data-end="4914">Vinyl siding</li><li data-section-id="fgmifa" data-start="4915" data-end="4931">Fiber cement</li><li data-section-id="1jmzcyr" data-start="4932" data-end="4951">Engineered wood</li></ul><p data-start="4953" data-end="5003">These materials improve durability and insulation.</p>
+
+--- Widget #49 [ID: 9cbfa93, Type: heading] ---
+Title: Serving Amarillo, Canyon, Hereford, Bushland & Nearby Areas
+
+--- Widget #50 [ID: c847849, Type: text-editor] ---
+Editor:
+<p data-start="7503" data-end="7512">We serve:</p><ul data-start="7514" data-end="7586"><li data-section-id="19sfipd" data-start="7514" data-end="7526">Amarillo</li><li data-section-id="n983fg" data-start="7527" data-end="7537">Canyon</li><li data-section-id="5k9gel" data-start="7538" data-end="7550">Hereford</li><li data-section-id="1t8dz6r" data-start="7551" data-end="7563">Bushland</li><li data-section-id="uv0hb2" data-start="7564" data-end="7586">Nearby communities</li></ul><p data-start="7588" data-end="7663">Local service means faster response and better understanding of conditions.</p>
+
+--- Widget #51 [ID: 80dad24, Type: heading] ---
+Title: Roofing Materials Built for Amarillo Weather
+
+--- Widget #52 [ID: 1805c0f, Type: text-editor] ---
+Editor:
+<p>We offer a diverse selection of materials, each chosen for its specific advantages in our local climate.</p>
+
+--- Widget #53 [ID: f6d7464, Type: image-box] ---
+
+--- Widget #54 [ID: 8c2c794, Type: image-box] ---
+
+--- Widget #55 [ID: bc8925d, Type: image-box] ---
+
+--- Widget #56 [ID: be2adee, Type: image-box] ---
+
+--- Widget #57 [ID: 14fe166, Type: icon-box] ---
+
+--- Widget #58 [ID: 4e016f5, Type: icon-box] ---
+
+--- Widget #59 [ID: 36bef82, Type: icon-box] ---
+
+--- Widget #60 [ID: 658e337, Type: icon-box] ---
+
+--- Widget #61 [ID: 6b4d044, Type: icon-box] ---
+
+--- Widget #62 [ID: a08ee7d, Type: icon-box] ---
+
+--- Widget #63 [ID: d95c505, Type: heading] ---
+Title: Proactive Maintenance Tips from Local Experts
+
+--- Widget #64 [ID: b8337dc, Type: text-editor] ---
+Editor:
+<p>A consistent care routine can save you thousands in avoided repairs. We recommend these simple steps:</p>
+
+--- Widget #65 [ID: b15722f, Type: heading] ---
+Title: Looking for a Dependable Roofing Contractor in Amarillo TX?
+
+--- Widget #66 [ID: c55021f, Type: heading] ---
+Title: FAQ: Everything You Need to Know About Amarillo Roofing
+
+--- Widget #67 [ID: 40eb334, Type: text-editor] ---
+Editor:
+<p data-start="7769" data-end="7798">It depends on damage and age.</p><p data-start="7800" data-end="7864">Small issues = repair<br data-start="7821" data-end="7824" />Large or repeated damage = replacement</p>
+
+--- Widget #68 [ID: 3c3de92, Type: text-editor] ---
+Editor:
+<p data-start="7922" data-end="7925">No.</p><p data-start="7927" data-end="7950">Many issues are hidden.</p><p data-start="7952" data-end="7976">Inspection is important.</p>
+
+--- Widget #69 [ID: a59fc9f, Type: text-editor] ---
+Editor:
+<p data-start="8031" data-end="8053">At least twice a year.</p><p data-start="8055" data-end="8079">Also after major storms.</p>
+
+--- Widget #70 [ID: f77ea1f, Type: text-editor] ---
+Editor:
+<p data-start="8137" data-end="8141">Yes.</p><p data-start="8143" data-end="8192">Proper insulation and materials reduce heat loss.</p><p data-start="8194" data-end="8315">According to the <span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">U.S. Department of Energy</span></span>, efficient roofing systems help reduce overall energy consumption.</p>
+
+--- Widget #71 [ID: ad68f7e, Type: text-editor] ---
+Editor:
+<p data-start="8360" data-end="8364">Yes.</p><p data-start="8366" data-end="8403">Inspections help detect issues early.</p>
+

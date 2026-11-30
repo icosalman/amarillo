@@ -1,0 +1,1464 @@
+﻿[
+    {
+        "id":  "8068d99",
+        "elType":  "container",
+        "settings":  {
+                         "flex_direction":  "column",
+                         "margin":  {
+                                        "unit":  "px",
+                                        "top":  "0",
+                                        "right":  "0",
+                                        "bottom":  "0",
+                                        "left":  "0",
+                                        "isLinked":  false
+                                    },
+                         "_title":  "Our Services",
+                         "shape_divider_top_height":  {
+                                                          "unit":  "px",
+                                                          "size":  100,
+                                                          "sizes":  [
+
+                                                                    ]
+                                                      },
+                         "shape_divider_top_negative":  "yes",
+                         "__globals__":  {
+                                             "shape_divider_top_color":  "globals/colors?id=20e644c",
+                                             "background_color":  "globals/colors?id=744a56f"
+                                         },
+                         "background_background":  "classic",
+                         "padding":  {
+                                         "unit":  "px",
+                                         "top":  "50",
+                                         "right":  "0",
+                                         "bottom":  "50",
+                                         "left":  "0",
+                                         "isLinked":  false
+                                     },
+                         "element_pack_agbg_color_list":  [
+                                                              {
+                                                                  "_id":  "7a48e2b"
+                                                              },
+                                                              {
+                                                                  "start_color":  "#567445",
+                                                                  "end_color":  "#1D1BE0",
+                                                                  "_id":  "31630d1"
+                                                              }
+                                                          ]
+                     },
+        "elements":  [
+                         {
+                             "id":  "b3b6fad",
+                             "elType":  "widget",
+                             "settings":  {
+                                              "title":  "Our Roofing Services for Amarillo Properties",
+                                              "align":  "center",
+                                              "__globals__":  {
+                                                                  "title_color":  "globals/colors?id=accent",
+                                                                  "typography_typography":  "globals/typography?id=c525fe9"
+                                                              },
+                                              "_margin_mobile":  {
+                                                                     "unit":  "px",
+                                                                     "top":  "0",
+                                                                     "right":  "0",
+                                                                     "bottom":  "0",
+                                                                     "left":  "0",
+                                                                     "isLinked":  false
+                                                                 },
+                                              "_padding_mobile":  {
+                                                                      "unit":  "px",
+                                                                      "top":  "0",
+                                                                      "right":  "0",
+                                                                      "bottom":  "0",
+                                                                      "left":  "0",
+                                                                      "isLinked":  true
+                                                                  },
+                                              "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                              "element_pack_widget_effect_transition_duration":  "300",
+                                              "element_pack_widget_effect_transition_easing":  "ease-out"
+                                          },
+                             "elements":  [
+
+                                          ],
+                             "widgetType":  "heading"
+                         },
+                         {
+                             "id":  "737ef7d",
+                             "elType":  "widget",
+                             "settings":  {
+                                              "editor":  "\u003cp data-start=\"3388\" data-end=\"3426\"\u003eWe provide complete roofing solutions.\u003c/p\u003e\u003cp data-start=\"3428\" data-end=\"3475\"\u003eFrom small repairs to full system replacements.\u003c/p\u003e",
+                                              "align":  "center",
+                                              "_element_width":  "initial",
+                                              "_element_custom_width":  {
+                                                                            "unit":  "%",
+                                                                            "size":  41.94
+                                                                        },
+                                              "_flex_size":  "none",
+                                              "typography_typography":  "custom",
+                                              "typography_font_family":  "Open Sans",
+                                              "typography_font_size":  {
+                                                                           "unit":  "rem",
+                                                                           "size":  1.1,
+                                                                           "sizes":  [
+
+                                                                                     ]
+                                                                       },
+                                              "typography_font_size_tablet":  {
+                                                                                  "unit":  "rem",
+                                                                                  "size":  1.1,
+                                                                                  "sizes":  [
+
+                                                                                            ]
+                                                                              },
+                                              "typography_font_size_mobile":  {
+                                                                                  "unit":  "rem",
+                                                                                  "size":  1,
+                                                                                  "sizes":  [
+
+                                                                                            ]
+                                                                              },
+                                              "typography_font_weight":  "400",
+                                              "typography_line_height":  {
+                                                                             "unit":  "em",
+                                                                             "size":  1.6,
+                                                                             "sizes":  [
+
+                                                                                       ]
+                                                                         },
+                                              "typography_line_height_tablet":  {
+                                                                                    "unit":  "em",
+                                                                                    "size":  1.4,
+                                                                                    "sizes":  [
+
+                                                                                              ]
+                                                                                },
+                                              "typography_line_height_mobile":  {
+                                                                                    "unit":  "em",
+                                                                                    "size":  1.2,
+                                                                                    "sizes":  [
+
+                                                                                              ]
+                                                                                },
+                                              "_flex_align_self":  "center",
+                                              "_element_width_tablet":  "initial",
+                                              "_element_custom_width_tablet":  {
+                                                                                   "unit":  "px",
+                                                                                   "size":  601.63
+                                                                               },
+                                              "element_pack_widget_tooltip_text":  "This is Tooltip",
+                                              "element_pack_widget_effect_transition_duration":  "300",
+                                              "element_pack_widget_effect_transition_easing":  "ease-out"
+                                          },
+                             "elements":  [
+
+                                          ],
+                             "widgetType":  "text-editor"
+                         }
+                     ],
+        "isInner":  false
+    },
+    {
+        "id":  "d93bc04",
+        "elType":  "container",
+        "settings":  {
+                         "flex_direction":  "row",
+                         "flex_gap":  {
+                                          "unit":  "px",
+                                          "size":  0,
+                                          "column":  "0",
+                                          "row":  "0"
+                                      },
+                         "background_background":  "classic",
+                         "margin":  {
+                                        "unit":  "px",
+                                        "top":  "0",
+                                        "right":  "0",
+                                        "bottom":  "0",
+                                        "left":  "0",
+                                        "isLinked":  false
+                                    },
+                         "padding":  {
+                                         "unit":  "px",
+                                         "top":  "0",
+                                         "right":  "0",
+                                         "bottom":  "0",
+                                         "left":  "0",
+                                         "isLinked":  false
+                                     },
+                         "__globals__":  {
+                                             "background_color":  "globals/colors?id=744a56f"
+                                         },
+                         "element_pack_agbg_color_list":  [
+                                                              {
+                                                                  "_id":  "bc0ab15"
+                                                              },
+                                                              {
+                                                                  "start_color":  "#567445",
+                                                                  "end_color":  "#1D1BE0",
+                                                                  "_id":  "ea48bab"
+                                                              }
+                                                          ]
+                     },
+        "elements":  [
+                         {
+                             "id":  "a9bdeba",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "content_width":  "full",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  100
+                                                        },
+                                              "width_tablet":  {
+                                                                   "unit":  "%",
+                                                                   "size":  100,
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "width_mobile":  {
+                                                                   "unit":  "%",
+                                                                   "size":  "",
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "0",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  true
+                                                          },
+                                              "min_height":  {
+                                                                 "unit":  "vh",
+                                                                 "size":  8,
+                                                                 "sizes":  [
+
+                                                                           ]
+                                                             },
+                                              "min_height_tablet":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  "",
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  0,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "_flex_align_self":  "stretch",
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "a459ff3"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "5319409"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+                                              {
+                                                  "id":  "4b30bad",
+                                                  "elType":  "container",
+                                                  "settings":  {
+                                                                   "content_width":  "full",
+                                                                   "width":  "@{unit=%; size=100; sizes=System.Object[]}",
+                                                                   "background_background":  "classic",
+                                                                   "border_border":  "solid",
+                                                                   "border_width":  "@{unit=px; top=8; right=8; bottom=8; left=8; isLinked=True}",
+                                                                   "border_radius":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=False}",
+                                                                   "margin":  "@{unit=px; top=0; right=-21; bottom=0; left=0; isLinked=False}",
+                                                                   "_flex_align_self":  "flex-start",
+                                                                   "__globals__":  "@{background_color=globals/colors?id=20e644c; border_color=globals/colors?id=9a8646b}",
+                                                                   "element_pack_agbg_color_list":  " "
+                                                               },
+                                                  "elements":  [
+                                                                   "@{id=b83ba17; elType=widget; settings=; elements=System.Object[]; widgetType=heading}",
+                                                                   "@{id=b269b65; elType=widget; settings=; elements=System.Object[]; widgetType=text-editor}",
+                                                                   "@{id=541cf43; elType=widget; settings=; elements=System.Object[]; widgetType=button}"
+                                                               ],
+                                                  "isInner":  true
+                                              }
+                                          ],
+                             "isInner":  true
+                         },
+                         {
+                             "id":  "68a041e",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  "50"
+                                                        },
+                                              "boxed_width":  {
+                                                                  "unit":  "%",
+                                                                  "size":  100,
+                                                                  "sizes":  [
+
+                                                                            ]
+                                                              },
+                                              "boxed_width_tablet":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "boxed_width_mobile":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "px",
+                                                                        "size":  200,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "background_background":  "classic",
+                                              "background_image":  {
+                                                                       "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/roofing-house.jpg",
+                                                                       "id":  841,
+                                                                       "size":  "",
+                                                                       "alt":  "Residential Roofing",
+                                                                       "source":  "library"
+                                                                   },
+                                              "background_position":  "center center",
+                                              "background_position_mobile":  "center center",
+                                              "background_size":  "cover",
+                                              "background_size_mobile":  "cover",
+                                              "border_border":  "solid",
+                                              "border_width":  {
+                                                                   "unit":  "px",
+                                                                   "top":  "4",
+                                                                   "right":  "4",
+                                                                   "bottom":  "4",
+                                                                   "left":  "4",
+                                                                   "isLinked":  true
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "0",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "margin_mobile":  {
+                                                                    "unit":  "px",
+                                                                    "top":  "0",
+                                                                    "right":  "8",
+                                                                    "bottom":  "0",
+                                                                    "left":  "8",
+                                                                    "isLinked":  false
+                                                                },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  false
+                                                          },
+                                              "padding_mobile":  {
+                                                                     "unit":  "px",
+                                                                     "top":  "0",
+                                                                     "right":  "0",
+                                                                     "bottom":  "0",
+                                                                     "left":  "0",
+                                                                     "isLinked":  false
+                                                                 },
+                                              "__globals__":  {
+                                                                  "border_color":  "globals/colors?id=9a8646b"
+                                                              },
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "2b719ed"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "7919be4"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+
+                                          ],
+                             "isInner":  true
+                         }
+                     ],
+        "isInner":  false
+    },
+    {
+        "id":  "851da4f",
+        "elType":  "container",
+        "settings":  {
+                         "flex_direction":  "row-reverse",
+                         "flex_gap":  {
+                                          "unit":  "px",
+                                          "size":  0,
+                                          "column":  "0",
+                                          "row":  "0"
+                                      },
+                         "flex_direction_mobile":  "row",
+                         "background_background":  "classic",
+                         "margin":  {
+                                        "unit":  "px",
+                                        "top":  "0",
+                                        "right":  "0",
+                                        "bottom":  "0",
+                                        "left":  "0",
+                                        "isLinked":  false
+                                    },
+                         "padding":  {
+                                         "unit":  "px",
+                                         "top":  "0",
+                                         "right":  "0",
+                                         "bottom":  "0",
+                                         "left":  "0",
+                                         "isLinked":  false
+                                     },
+                         "__globals__":  {
+                                             "background_color":  "globals/colors?id=744a56f"
+                                         },
+                         "element_pack_agbg_color_list":  [
+                                                              {
+                                                                  "_id":  "98b295a"
+                                                              },
+                                                              {
+                                                                  "start_color":  "#567445",
+                                                                  "end_color":  "#1D1BE0",
+                                                                  "_id":  "5dd75be"
+                                                              }
+                                                          ]
+                     },
+        "elements":  [
+                         {
+                             "id":  "d902ec5",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "content_width":  "full",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  100
+                                                        },
+                                              "width_tablet":  {
+                                                                   "unit":  "%",
+                                                                   "size":  100,
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "width_mobile":  {
+                                                                   "unit":  "%",
+                                                                   "size":  "",
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "0",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  true
+                                                          },
+                                              "min_height":  {
+                                                                 "unit":  "vh",
+                                                                 "size":  8,
+                                                                 "sizes":  [
+
+                                                                           ]
+                                                             },
+                                              "min_height_tablet":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  "",
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  0,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "dfeabeb"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "0472f58"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+                                              {
+                                                  "id":  "156c629",
+                                                  "elType":  "container",
+                                                  "settings":  {
+                                                                   "content_width":  "full",
+                                                                   "width":  "@{unit=%; size=100}",
+                                                                   "background_background":  "classic",
+                                                                   "border_border":  "solid",
+                                                                   "border_width":  "@{unit=px; top=8; right=8; bottom=8; left=8; isLinked=True}",
+                                                                   "border_radius":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=False}",
+                                                                   "margin":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=True}",
+                                                                   "_flex_align_self":  "flex-start",
+                                                                   "__globals__":  "@{background_color=globals/colors?id=20e644c; border_color=globals/colors?id=9a8646b}",
+                                                                   "margin_mobile":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=False}",
+                                                                   "_flex_size":  "none",
+                                                                   "_element_width":  "initial",
+                                                                   "element_pack_agbg_color_list":  " "
+                                                               },
+                                                  "elements":  [
+                                                                   "@{id=4312728; elType=widget; settings=; elements=System.Object[]; widgetType=heading}",
+                                                                   "@{id=6968188; elType=widget; settings=; elements=System.Object[]; widgetType=text-editor}",
+                                                                   "@{id=76b869a; elType=widget; settings=; elements=System.Object[]; widgetType=button}"
+                                                               ],
+                                                  "isInner":  true
+                                              }
+                                          ],
+                             "isInner":  true
+                         },
+                         {
+                             "id":  "b022464",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  "50"
+                                                        },
+                                              "boxed_width":  {
+                                                                  "unit":  "%",
+                                                                  "size":  100,
+                                                                  "sizes":  [
+
+                                                                            ]
+                                                              },
+                                              "boxed_width_tablet":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "boxed_width_mobile":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "px",
+                                                                        "size":  200,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "background_background":  "classic",
+                                              "background_image":  {
+                                                                       "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/commercial-roofing-1.jpg",
+                                                                       "id":  946,
+                                                                       "size":  "",
+                                                                       "alt":  "Commercial Roofing",
+                                                                       "source":  "library"
+                                                                   },
+                                              "background_position":  "center center",
+                                              "background_position_mobile":  "center center",
+                                              "background_size":  "cover",
+                                              "background_size_mobile":  "cover",
+                                              "border_border":  "solid",
+                                              "border_width":  {
+                                                                   "unit":  "px",
+                                                                   "top":  "4",
+                                                                   "right":  "4",
+                                                                   "bottom":  "4",
+                                                                   "left":  "4",
+                                                                   "isLinked":  true
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "0",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  false
+                                                          },
+                                              "padding_mobile":  {
+                                                                     "unit":  "px",
+                                                                     "top":  "0",
+                                                                     "right":  "0",
+                                                                     "bottom":  "0",
+                                                                     "left":  "0",
+                                                                     "isLinked":  false
+                                                                 },
+                                              "__globals__":  {
+                                                                  "border_color":  "globals/colors?id=9a8646b"
+                                                              },
+                                              "min_height":  {
+                                                                 "unit":  "px",
+                                                                 "size":  338,
+                                                                 "sizes":  [
+
+                                                                           ]
+                                                             },
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "3fe9523"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "29f99a2"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+
+                                          ],
+                             "isInner":  true
+                         }
+                     ],
+        "isInner":  false
+    },
+    {
+        "id":  "1b1a0fa",
+        "elType":  "container",
+        "settings":  {
+                         "flex_direction":  "row",
+                         "flex_gap":  {
+                                          "unit":  "px",
+                                          "size":  0,
+                                          "column":  "0",
+                                          "row":  "0"
+                                      },
+                         "background_background":  "classic",
+                         "margin":  {
+                                        "unit":  "px",
+                                        "top":  "0",
+                                        "right":  "0",
+                                        "bottom":  "0",
+                                        "left":  "0",
+                                        "isLinked":  false
+                                    },
+                         "padding":  {
+                                         "unit":  "px",
+                                         "top":  "0",
+                                         "right":  "0",
+                                         "bottom":  "20",
+                                         "left":  "0",
+                                         "isLinked":  false
+                                     },
+                         "__globals__":  {
+                                             "background_color":  "globals/colors?id=744a56f"
+                                         },
+                         "min_height":  {
+                                            "unit":  "px",
+                                            "size":  350,
+                                            "sizes":  [
+
+                                                      ]
+                                        },
+                         "element_pack_agbg_color_list":  [
+                                                              {
+                                                                  "_id":  "9f76de5"
+                                                              },
+                                                              {
+                                                                  "start_color":  "#567445",
+                                                                  "end_color":  "#1D1BE0",
+                                                                  "_id":  "e8bf555"
+                                                              }
+                                                          ]
+                     },
+        "elements":  [
+                         {
+                             "id":  "a750a02",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "content_width":  "full",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  100
+                                                        },
+                                              "width_tablet":  {
+                                                                   "unit":  "%",
+                                                                   "size":  100,
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "width_mobile":  {
+                                                                   "unit":  "%",
+                                                                   "size":  "",
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "0",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  true
+                                                          },
+                                              "min_height":  {
+                                                                 "unit":  "vh",
+                                                                 "size":  8,
+                                                                 "sizes":  [
+
+                                                                           ]
+                                                             },
+                                              "min_height_tablet":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  "",
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  0,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "__globals__":  [
+
+                                                              ],
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "3cb1d14"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "757541f"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+                                              {
+                                                  "id":  "1ffae16",
+                                                  "elType":  "container",
+                                                  "settings":  {
+                                                                   "content_width":  "full",
+                                                                   "width":  "@{unit=%; size=100; sizes=System.Object[]}",
+                                                                   "background_background":  "classic",
+                                                                   "border_border":  "solid",
+                                                                   "border_width":  "@{unit=px; top=8; right=8; bottom=8; left=8; isLinked=True}",
+                                                                   "border_radius":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=False}",
+                                                                   "margin":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=False}",
+                                                                   "_flex_align_self":  "flex-start",
+                                                                   "__globals__":  "@{background_color=globals/colors?id=20e644c; border_color=globals/colors?id=9a8646b}",
+                                                                   "element_pack_agbg_color_list":  " "
+                                                               },
+                                                  "elements":  [
+                                                                   "@{id=ec42a5c; elType=widget; settings=; elements=System.Object[]; widgetType=heading}",
+                                                                   "@{id=eaaf5b4; elType=widget; settings=; elements=System.Object[]; widgetType=text-editor}",
+                                                                   "@{id=bc706e7; elType=widget; settings=; elements=System.Object[]; widgetType=button}"
+                                                               ],
+                                                  "isInner":  true
+                                              }
+                                          ],
+                             "isInner":  true
+                         },
+                         {
+                             "id":  "423acbf",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  "50"
+                                                        },
+                                              "boxed_width":  {
+                                                                  "unit":  "%",
+                                                                  "size":  100,
+                                                                  "sizes":  [
+
+                                                                            ]
+                                                              },
+                                              "boxed_width_tablet":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "boxed_width_mobile":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "px",
+                                                                        "size":  200,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "background_background":  "classic",
+                                              "background_image":  {
+                                                                       "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/roof-damage-after-a-storm.jpg",
+                                                                       "id":  956,
+                                                                       "size":  "",
+                                                                       "alt":  "Storm Damage",
+                                                                       "source":  "library"
+                                                                   },
+                                              "background_position":  "center center",
+                                              "background_position_mobile":  "center center",
+                                              "background_size":  "cover",
+                                              "background_size_mobile":  "cover",
+                                              "border_border":  "solid",
+                                              "border_width":  {
+                                                                   "unit":  "px",
+                                                                   "top":  "4",
+                                                                   "right":  "4",
+                                                                   "bottom":  "4",
+                                                                   "left":  "4",
+                                                                   "isLinked":  true
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "0",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "margin_mobile":  {
+                                                                    "unit":  "px",
+                                                                    "top":  "0",
+                                                                    "right":  "0",
+                                                                    "bottom":  "0",
+                                                                    "left":  "0",
+                                                                    "isLinked":  true
+                                                                },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  false
+                                                          },
+                                              "padding_mobile":  {
+                                                                     "unit":  "px",
+                                                                     "top":  "0",
+                                                                     "right":  "0",
+                                                                     "bottom":  "0",
+                                                                     "left":  "0",
+                                                                     "isLinked":  false
+                                                                 },
+                                              "__globals__":  {
+                                                                  "border_color":  "globals/colors?id=9a8646b"
+                                                              },
+                                              "min_height":  {
+                                                                 "unit":  "px",
+                                                                 "size":  355,
+                                                                 "sizes":  [
+
+                                                                           ]
+                                                             },
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "36c29df"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "069f3c7"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+
+                                          ],
+                             "isInner":  true
+                         }
+                     ],
+        "isInner":  false
+    },
+    {
+        "id":  "f84242f",
+        "elType":  "container",
+        "settings":  {
+                         "flex_direction":  "row-reverse",
+                         "flex_gap":  {
+                                          "unit":  "px",
+                                          "size":  0,
+                                          "column":  "0",
+                                          "row":  "0"
+                                      },
+                         "flex_direction_mobile":  "row",
+                         "background_background":  "classic",
+                         "margin":  {
+                                        "unit":  "px",
+                                        "top":  "-20",
+                                        "right":  "0",
+                                        "bottom":  "0",
+                                        "left":  "0",
+                                        "isLinked":  false
+                                    },
+                         "padding":  {
+                                         "unit":  "px",
+                                         "top":  "0",
+                                         "right":  "0",
+                                         "bottom":  "0",
+                                         "left":  "0",
+                                         "isLinked":  false
+                                     },
+                         "__globals__":  {
+                                             "background_color":  "globals/colors?id=744a56f"
+                                         },
+                         "element_pack_agbg_color_list":  [
+                                                              {
+                                                                  "_id":  "abaa58b"
+                                                              },
+                                                              {
+                                                                  "start_color":  "#567445",
+                                                                  "end_color":  "#1D1BE0",
+                                                                  "_id":  "20117ab"
+                                                              }
+                                                          ]
+                     },
+        "elements":  [
+                         {
+                             "id":  "b03966c",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "content_width":  "full",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  100
+                                                        },
+                                              "width_tablet":  {
+                                                                   "unit":  "%",
+                                                                   "size":  100,
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "width_mobile":  {
+                                                                   "unit":  "%",
+                                                                   "size":  "",
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "0",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  true
+                                                          },
+                                              "min_height":  {
+                                                                 "unit":  "vh",
+                                                                 "size":  8,
+                                                                 "sizes":  [
+
+                                                                           ]
+                                                             },
+                                              "min_height_tablet":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  "",
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  0,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "ad73dc1"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "15868bb"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+                                              {
+                                                  "id":  "2da3411",
+                                                  "elType":  "container",
+                                                  "settings":  {
+                                                                   "content_width":  "full",
+                                                                   "width":  "@{unit=%; size=100; sizes=System.Object[]}",
+                                                                   "background_background":  "classic",
+                                                                   "border_border":  "solid",
+                                                                   "border_width":  "@{unit=px; top=8; right=8; bottom=8; left=8; isLinked=True}",
+                                                                   "border_radius":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=False}",
+                                                                   "margin":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=True}",
+                                                                   "_flex_align_self":  "flex-start",
+                                                                   "__globals__":  "@{background_color=globals/colors?id=20e644c; border_color=globals/colors?id=9a8646b}",
+                                                                   "margin_mobile":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=False}",
+                                                                   "min_height":  "@{unit=px; size=346; sizes=System.Object[]}",
+                                                                   "element_pack_agbg_color_list":  " "
+                                                               },
+                                                  "elements":  [
+                                                                   "@{id=761a802; elType=widget; settings=; elements=System.Object[]; widgetType=heading}",
+                                                                   "@{id=2b288bc; elType=widget; settings=; elements=System.Object[]; widgetType=text-editor}",
+                                                                   "@{id=06a7311; elType=widget; settings=; elements=System.Object[]; widgetType=button}"
+                                                               ],
+                                                  "isInner":  true
+                                              }
+                                          ],
+                             "isInner":  true
+                         },
+                         {
+                             "id":  "93350ae",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  "50"
+                                                        },
+                                              "boxed_width":  {
+                                                                  "unit":  "%",
+                                                                  "size":  100,
+                                                                  "sizes":  [
+
+                                                                            ]
+                                                              },
+                                              "boxed_width_tablet":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "boxed_width_mobile":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "px",
+                                                                        "size":  200,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "background_background":  "classic",
+                                              "background_image":  {
+                                                                       "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/gutter-Downspouts-1.jpg",
+                                                                       "id":  689,
+                                                                       "size":  "",
+                                                                       "alt":  "Gutter \u0026 Downspouts",
+                                                                       "source":  "library"
+                                                                   },
+                                              "background_position":  "center center",
+                                              "background_position_mobile":  "center center",
+                                              "background_size":  "cover",
+                                              "background_size_mobile":  "cover",
+                                              "border_border":  "solid",
+                                              "border_width":  {
+                                                                   "unit":  "px",
+                                                                   "top":  "4",
+                                                                   "right":  "4",
+                                                                   "bottom":  "4",
+                                                                   "left":  "4",
+                                                                   "isLinked":  true
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "0",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  false
+                                                          },
+                                              "padding_mobile":  {
+                                                                     "unit":  "px",
+                                                                     "top":  "0",
+                                                                     "right":  "0",
+                                                                     "bottom":  "0",
+                                                                     "left":  "0",
+                                                                     "isLinked":  false
+                                                                 },
+                                              "__globals__":  {
+                                                                  "border_color":  "globals/colors?id=9a8646b"
+                                                              },
+                                              "min_height":  {
+                                                                 "unit":  "px",
+                                                                 "size":  338,
+                                                                 "sizes":  [
+
+                                                                           ]
+                                                             },
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "21b2b88"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "b3c8274"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+
+                                          ],
+                             "isInner":  true
+                         }
+                     ],
+        "isInner":  false
+    },
+    {
+        "id":  "29ac25d",
+        "elType":  "container",
+        "settings":  {
+                         "flex_direction":  "row",
+                         "flex_gap":  {
+                                          "unit":  "px",
+                                          "size":  0,
+                                          "column":  "0",
+                                          "row":  "0"
+                                      },
+                         "background_background":  "classic",
+                         "margin":  {
+                                        "unit":  "px",
+                                        "top":  "0",
+                                        "right":  "0",
+                                        "bottom":  "0",
+                                        "left":  "0",
+                                        "isLinked":  false
+                                    },
+                         "padding":  {
+                                         "unit":  "px",
+                                         "top":  "0",
+                                         "right":  "0",
+                                         "bottom":  "0",
+                                         "left":  "0",
+                                         "isLinked":  false
+                                     },
+                         "__globals__":  {
+                                             "background_color":  "globals/colors?id=744a56f"
+                                         },
+                         "min_height":  {
+                                            "unit":  "px",
+                                            "size":  350,
+                                            "sizes":  [
+
+                                                      ]
+                                        },
+                         "element_pack_agbg_color_list":  [
+                                                              {
+                                                                  "_id":  "200a1bd"
+                                                              },
+                                                              {
+                                                                  "start_color":  "#567445",
+                                                                  "end_color":  "#1D1BE0",
+                                                                  "_id":  "da676af"
+                                                              }
+                                                          ]
+                     },
+        "elements":  [
+                         {
+                             "id":  "416860b",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "content_width":  "full",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  100
+                                                        },
+                                              "width_tablet":  {
+                                                                   "unit":  "%",
+                                                                   "size":  100,
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "width_mobile":  {
+                                                                   "unit":  "%",
+                                                                   "size":  "",
+                                                                   "sizes":  [
+
+                                                                             ]
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "80",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  true
+                                                          },
+                                              "min_height":  {
+                                                                 "unit":  "vh",
+                                                                 "size":  8,
+                                                                 "sizes":  [
+
+                                                                           ]
+                                                             },
+                                              "min_height_tablet":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  "",
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "vh",
+                                                                        "size":  0,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "__globals__":  [
+
+                                                              ],
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "2199d8c"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "9a4188d"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+                                              {
+                                                  "id":  "d5f01f8",
+                                                  "elType":  "container",
+                                                  "settings":  {
+                                                                   "content_width":  "full",
+                                                                   "width":  "@{unit=%; size=100; sizes=System.Object[]}",
+                                                                   "background_background":  "classic",
+                                                                   "border_border":  "solid",
+                                                                   "border_width":  "@{unit=px; top=8; right=8; bottom=8; left=8; isLinked=True}",
+                                                                   "border_radius":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=False}",
+                                                                   "margin":  "@{unit=px; top=0; right=0; bottom=0; left=0; isLinked=False}",
+                                                                   "_flex_align_self":  "flex-start",
+                                                                   "__globals__":  "@{background_color=globals/colors?id=20e644c; border_color=globals/colors?id=9a8646b}",
+                                                                   "element_pack_agbg_color_list":  " "
+                                                               },
+                                                  "elements":  [
+                                                                   "@{id=1dc2baf; elType=widget; settings=; elements=System.Object[]; widgetType=heading}",
+                                                                   "@{id=8c404e8; elType=widget; settings=; elements=System.Object[]; widgetType=text-editor}",
+                                                                   "@{id=d32a974; elType=widget; settings=; elements=System.Object[]; widgetType=button}"
+                                                               ],
+                                                  "isInner":  true
+                                              }
+                                          ],
+                             "isInner":  true
+                         },
+                         {
+                             "id":  "c5baead",
+                             "elType":  "container",
+                             "settings":  {
+                                              "flex_direction":  "column",
+                                              "width":  {
+                                                            "unit":  "%",
+                                                            "size":  "50"
+                                                        },
+                                              "boxed_width":  {
+                                                                  "unit":  "%",
+                                                                  "size":  100,
+                                                                  "sizes":  [
+
+                                                                            ]
+                                                              },
+                                              "boxed_width_tablet":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "boxed_width_mobile":  {
+                                                                         "unit":  "%",
+                                                                         "size":  "",
+                                                                         "sizes":  [
+
+                                                                                   ]
+                                                                     },
+                                              "min_height_mobile":  {
+                                                                        "unit":  "px",
+                                                                        "size":  200,
+                                                                        "sizes":  [
+
+                                                                                  ]
+                                                                    },
+                                              "background_background":  "classic",
+                                              "background_image":  {
+                                                                       "url":  "https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Siding.jpg",
+                                                                       "id":  690,
+                                                                       "size":  "",
+                                                                       "alt":  "Professional siding repair service for a home in Amarillo, TX",
+                                                                       "source":  "library"
+                                                                   },
+                                              "background_position":  "center center",
+                                              "background_position_mobile":  "center center",
+                                              "background_size":  "cover",
+                                              "background_size_mobile":  "cover",
+                                              "border_border":  "solid",
+                                              "border_width":  {
+                                                                   "unit":  "px",
+                                                                   "top":  "4",
+                                                                   "right":  "4",
+                                                                   "bottom":  "4",
+                                                                   "left":  "4",
+                                                                   "isLinked":  true
+                                                               },
+                                              "margin":  {
+                                                             "unit":  "px",
+                                                             "top":  "0",
+                                                             "right":  "0",
+                                                             "bottom":  "80",
+                                                             "left":  "0",
+                                                             "isLinked":  false
+                                                         },
+                                              "margin_mobile":  {
+                                                                    "unit":  "px",
+                                                                    "top":  "-80",
+                                                                    "right":  "0",
+                                                                    "bottom":  "0",
+                                                                    "left":  "0",
+                                                                    "isLinked":  false
+                                                                },
+                                              "padding":  {
+                                                              "unit":  "px",
+                                                              "top":  "0",
+                                                              "right":  "0",
+                                                              "bottom":  "0",
+                                                              "left":  "0",
+                                                              "isLinked":  false
+                                                          },
+                                              "padding_mobile":  {
+                                                                     "unit":  "px",
+                                                                     "top":  "0",
+                                                                     "right":  "0",
+                                                                     "bottom":  "0",
+                                                                     "left":  "0",
+                                                                     "isLinked":  false
+                                                                 },
+                                              "__globals__":  {
+                                                                  "border_color":  "globals/colors?id=9a8646b"
+                                                              },
+                                              "min_height":  {
+                                                                 "unit":  "px",
+                                                                 "size":  355,
+                                                                 "sizes":  [
+
+                                                                           ]
+                                                             },
+                                              "element_pack_agbg_color_list":  [
+                                                                                   {
+                                                                                       "_id":  "b5dac82"
+                                                                                   },
+                                                                                   {
+                                                                                       "start_color":  "#567445",
+                                                                                       "end_color":  "#1D1BE0",
+                                                                                       "_id":  "c6ac837"
+                                                                                   }
+                                                                               ]
+                                          },
+                             "elements":  [
+
+                                          ],
+                             "isInner":  true
+                         }
+                     ],
+        "isInner":  false
+    }
+]

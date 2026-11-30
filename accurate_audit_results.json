@@ -373,40 +373,6 @@
     "externalLinksCount": 0
   },
   {
-    "url": "https://amarilloroofingcontractor.com/borger-tx-roofing/",
-    "status": 200,
-    "title": "Roofing Contractor in Borger TX | Roof Repair &amp; Replacement",
-    "titleLength": 63,
-    "metaDesc": "Reliable roofing contractor in Borger, TX. Fast storm damage repair, commercial flat roofing &amp; residential roof replacement. Call (806) 699-8464 today.",
-    "metaDescLength": 155,
-    "canonical": "https://amarilloroofingcontractor.com/borger-tx-roofing/",
-    "canonicalValid": true,
-    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-    "h1s": [
-      "Roofing Contractor in Borger TX — Roof Repair &amp; Replacement"
-    ],
-    "h1Count": 1,
-    "h2Count": 8,
-    "h3Count": 0,
-    "schemasFound": [
-      "WebPage",
-      "BreadcrumbList",
-      "WebSite",
-      "Person+Organization",
-      "RoofingContractor",
-      "FAQPage"
-    ],
-    "hasFaqSchema": true,
-    "hasRoofingContractorSchema": true,
-    "hasServiceSchema": false,
-    "totalImages": 2,
-    "missingAltCount": 0,
-    "missingAltSamples": [],
-    "wordCount": 647,
-    "internalLinksCount": 38,
-    "externalLinksCount": 0
-  },
-  {
     "url": "https://amarilloroofingcontractor.com/bushland-tx-roofing/",
     "status": 200,
     "title": "Roofing Contractor in Bushland TX | Emergency Roof Repair",
@@ -420,7 +386,7 @@
       "Roofing Contractor in Bushland TX — Roof Repair &amp; Replacement"
     ],
     "h1Count": 1,
-    "h2Count": 8,
+    "h2Count": 7,
     "h3Count": 0,
     "schemasFound": [
       "WebPage",
@@ -436,8 +402,42 @@
     "totalImages": 2,
     "missingAltCount": 0,
     "missingAltSamples": [],
-    "wordCount": 583,
-    "internalLinksCount": 38,
+    "wordCount": 582,
+    "internalLinksCount": 39,
+    "externalLinksCount": 0
+  },
+  {
+    "url": "https://amarilloroofingcontractor.com/borger-tx-roofing/",
+    "status": 200,
+    "title": "Roofing Contractor in Borger TX | Roof Repair &amp; Replacement",
+    "titleLength": 63,
+    "metaDesc": "Reliable roofing contractor in Borger, TX. Fast storm damage repair, commercial flat roofing &amp; residential roof replacement. Call (806) 699-8464 today.",
+    "metaDescLength": 155,
+    "canonical": "https://amarilloroofingcontractor.com/borger-tx-roofing/",
+    "canonicalValid": true,
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1s": [
+      "Roofing Contractor in Borger TX — Roof Repair &amp; Replacement"
+    ],
+    "h1Count": 1,
+    "h2Count": 7,
+    "h3Count": 0,
+    "schemasFound": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite",
+      "Person+Organization",
+      "RoofingContractor",
+      "FAQPage"
+    ],
+    "hasFaqSchema": true,
+    "hasRoofingContractorSchema": true,
+    "hasServiceSchema": false,
+    "totalImages": 2,
+    "missingAltCount": 0,
+    "missingAltSamples": [],
+    "wordCount": 646,
+    "internalLinksCount": 39,
     "externalLinksCount": 0
   },
   {

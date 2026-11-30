@@ -1,0 +1,402 @@
+[
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "24d9255",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:32px;align-items:center;max-width:1180px;margin:0 auto;\"\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"display:inline-block;background:rgba(234,88,12,0.18);border:1px solid rgba(234,88,12,0.45);color:#FED7AA;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px;margin-bottom:12px;\"\u003e24/7 EMERGENCY ROOF DISPATCH\u003c/div\u003e\n    \u003ch1 style=\"color:#FFFFFF;font-size:clamp(26px,3.5vw,40px);font-weight:800;line-height:1.18;margin:0 0 14px 0;\"\u003e24/7 Emergency Roof Repair \u0026amp; Tarping in Amarillo, TX\u003c/h1\u003e\n    \u003cp style=\"color:#F1F5F9;font-size:16.5px;line-height:1.6;margin:0 0 14px 0;font-weight:600;\"\u003eRapid emergency roof tarping, active leak triage, and storm blow-off containment across Potter and Randall Counties.\u003c/p\u003e\n    \u003cp style=\"color:#CBD5E1;font-size:15px;line-height:1.65;margin:0 0 22px 0;\"\u003eWater pouring through a ceiling light fixture or shingles ripped away by 70 mph Panhandle gusts cannot wait until next week. Call our 24/7 Amarillo dispatch line to connect with emergency roof crews equipped for urgent containment.\u003c/p\u003e\n    \u003cdiv style=\"display:flex;flex-wrap:wrap;gap:12px;\"\u003e\n      \u003ca href=\"tel:8066998464\" style=\"background:#EA580C;color:#FFFFFF;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15.5px;\"\u003e\u0026#9742; Call (806) 699-8464\u003c/a\u003e\n      \u003ca href=\"#service-quote\" style=\"background:#FFFFFF;color:#0B2545;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15.5px;\"\u003eFree Inspection \u0026rarr;\u003c/a\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003cdiv\u003e\n    \u003cimg src=\"{{IMG_EMERGENCY}}\" alt=\"Emergency blue waterproof roof tarp anchored over storm-damaged shingles in Amarillo TX\" width=\"640\" height=\"357\" fetchpriority=\"high\" loading=\"eager\" decoding=\"sync\" style=\"width:100%;height:auto;border-radius:14px;box-shadow:0 16px 36px rgba(0,0,0,0.35);display:block;\"\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "2d0e530",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "44",
+                                         "top":  "48",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#0B2545",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "4a68c8a",
+                             "settings":  {
+                                              "html":  "\u003cdiv class=\"arc-trust-grid\" style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;width:100%;max-width:1180px;margin:0 auto;\"\u003e\n\u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:16px 14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,0.04);\"\u003e\n  \u003cspan style=\"display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:13px;margin-top:2px;\"\u003e\u0026#10003;\u003c/span\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"font-weight:700;color:#0B2545;font-size:14px;line-height:1.3;margin-bottom:3px;\"\u003e24/7 Dispatch Line\u003c/div\u003e\n    \u003cdiv style=\"color:#475569;font-size:13px;line-height:1.4;\"\u003eDay, night \u0026amp; weekend triage\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e\u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:16px 14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,0.04);\"\u003e\n  \u003cspan style=\"display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:13px;margin-top:2px;\"\u003e\u0026#10003;\u003c/span\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"font-weight:700;color:#0B2545;font-size:14px;line-height:1.3;margin-bottom:3px;\"\u003eHeavy-Duty Tarping\u003c/div\u003e\n    \u003cdiv style=\"color:#475569;font-size:13px;line-height:1.4;\"\u003eWeighted \u0026amp; battened dry-in\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e\u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:16px 14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,0.04);\"\u003e\n  \u003cspan style=\"display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:13px;margin-top:2px;\"\u003e\u0026#10003;\u003c/span\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"font-weight:700;color:#0B2545;font-size:14px;line-height:1.3;margin-bottom:3px;\"\u003eActive Leak Mitigation\u003c/div\u003e\n    \u003cdiv style=\"color:#475569;font-size:13px;line-height:1.4;\"\u003eFlashing \u0026amp; breach sealing\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e\u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:16px 14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,0.04);\"\u003e\n  \u003cspan style=\"display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:13px;margin-top:2px;\"\u003e\u0026#10003;\u003c/span\u003e\n  \u003cdiv\u003e\n    \u003cdiv style=\"font-weight:700;color:#0B2545;font-size:14px;line-height:1.3;margin-bottom:3px;\"\u003eTexas HB 2102 Safe\u003c/div\u003e\n    \u003cdiv style=\"color:#475569;font-size:13px;line-height:1.4;\"\u003eTransparent emergency scopes\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "ab1dbf6",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "24",
+                                         "top":  "24",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#F1F5F9",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "7c38c22",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;\"\u003e\n  \u003ch2 style=\"color:#0B2545;font-size:clamp(22px,2.8vw,30px);font-weight:800;margin:0 0 14px 0;\"\u003eFast Emergency Roof Stabilization Before Interior Damage Spreads\u003c/h2\u003e\n  \u003cdiv style=\"color:#334155;font-size:15.5px;line-height:1.75;margin-bottom:24px;\"\u003e\u003cp\u003eWhen dry-line thunderstorms or straight-line Panhandle wind gusts puncture your roof deck, every hour of water intrusion saturates attic fiberglass insulation, warps OSB sheathing, and risks drywall ceiling collapse. Calling our emergency line routes your address directly to available Amarillo storm crews ready to secure exposed decking with 6-mil reinforced waterproof tarps, furring strips, and storm flashing patches.\u003c/p\u003e\u003cp\u003eOnce the active leak is stabilized, you can transition smoothly to our \u003ca href=\u0027/storm-damage-roofing/\u0027 style=\u0027color:#023E8A;font-weight:700;\u0027\u003ehail and storm insurance restoration hub\u003c/a\u003e or full \u003ca href=\u0027/residential-roofing/\u0027 style=\u0027color:#023E8A;font-weight:700;\u0027\u003eresidential roof replacement options\u003c/a\u003e.\u003c/p\u003e\u003c/div\u003e\n  \u003cdiv id=\"service-quote\" style=\"background:#0F2D52;border-radius:14px;padding:20px 24px;\"\u003e\n    \u003cdiv style=\"display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;\"\u003e\n      \u003cstrong style=\"color:#FFFFFF;font-size:17px;\"\u003eUrgent Leak or Blow-Off? Request Immediate Callback\u003c/strong\u003e\n      \u003cspan style=\"color:#CBD5E1;font-size:13px;\"\u003eServing Amarillo, Potter \u0026amp; Randall Counties \u0026bull; Free Assessment\u003c/span\u003e\n    \u003c/div\u003e\n    \u003cform class=\"arc-lead-form\" style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;\"\u003e\n      \u003cinput type=\"text\" name=\"lead_name\" placeholder=\"Your Name*\" required style=\"padding:12px 14px;border-radius:8px;border:none;font-size:14px;\"\u003e\n      \u003cinput type=\"tel\" name=\"lead_phone\" placeholder=\"Phone Number*\" required style=\"padding:12px 14px;border-radius:8px;border:none;font-size:14px;\"\u003e\n      \u003cinput type=\"text\" name=\"lead_area\" placeholder=\"Amarillo Neighborhood or ZIP*\" required style=\"padding:12px 14px;border-radius:8px;border:none;font-size:14px;\"\u003e\n      \u003cinput type=\"hidden\" name=\"lead_service\" value=\"24/7 Emergency Roof Repair\"\u003e\n      \u003cbutton type=\"submit\" style=\"padding:13px 18px;border-radius:8px;border:none;background:#EA580C;color:#FFFFFF;font-weight:700;font-size:15px;cursor:pointer;\"\u003eRequest Free Callback \u0026rarr;\u003c/button\u003e\n    \u003c/form\u003e\n    \u003cdiv class=\"arc-form-status\" style=\"display:none;margin-top:10px;padding:10px;border-radius:8px;font-size:14px;font-weight:600;\"\u003e\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "0051aae",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "48",
+                                         "top":  "48",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#FFFFFF",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "2c12c58",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;\"\u003e\n  \u003cdiv style=\"background:#EFF6FF;border-left:4px solid #023E8A;border-radius:10px;padding:22px 24px;margin-bottom:36px;\"\u003e\n    \u003ch2 style=\"color:#0B2545;font-size:22px;font-weight:800;margin:0 0 12px 0;\"\u003eWhat Is Included in Our Emergency Roof Repair Service\u003c/h2\u003e\n    \u003cul style=\"list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 24px;color:#1E293B;font-size:15px;line-height:1.6;\"\u003e\n      \u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u003cstrong\u003e\u0026#10003;\u003c/strong\u003e 24/7 emergency intake \u0026amp; rapid local crew routing\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u003cstrong\u003e\u0026#10003;\u003c/strong\u003e Heavy-duty waterproof tarp installation with wood batten strips\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u003cstrong\u003e\u0026#10003;\u003c/strong\u003e Temporary sealing around exposed skylights, vents \u0026amp; chimneys\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u003cstrong\u003e\u0026#10003;\u003c/strong\u003e High-resolution photographic documentation for insurance adjusters\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u003cstrong\u003e\u0026#10003;\u003c/strong\u003e Interior moisture \u0026amp; attic decking damage triage assessment\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u003cstrong\u003e\u0026#10003;\u003c/strong\u003e Clear itemized written estimate before permanent repair begins\u003c/li\u003e\n    \u003c/ul\u003e\n  \u003c/div\u003e\n  \u003ch2 style=\"color:#0B2545;font-size:clamp(22px,2.8vw,30px);font-weight:800;margin:0 0 18px 0;\"\u003eEmergency Roofing Situations We Triage 24/7\u003c/h2\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;\"\u003e\n    \u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\u0027\u003e\u003ch3 style=\u0027color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\u0027\u003eEmergency Roof Tarping\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14.5px;line-height:1.65;margin:0;\u0027\u003eSecured with wood furring strips and reinforced polyethylene sheeting to survive ongoing Amarillo wind gusts without tearing loose.\u003c/p\u003e\u003c/div\u003e\n\u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\u0027\u003e\u003ch3 style=\u0027color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\u0027\u003eActive Ceiling \u0026amp; Attic Leaks\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14.5px;line-height:1.65;margin:0;\u0027\u003eTracing water travel down rafters from cracked pipe boots, lifted valley metal, or hail-punctured shingles.\u003c/p\u003e\u003c/div\u003e\n\u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\u0027\u003e\u003ch3 style=\u0027color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\u0027\u003eHigh-Wind Shingle Blow-Offs\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14.5px;line-height:1.65;margin:0;\u0027\u003eReplacing torn shingle tabs and re-sealing wind-creased ridges along exposed gable eaves.\u003c/p\u003e\u003c/div\u003e\n\u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:20px;\u0027\u003e\u003ch3 style=\u0027color:#023E8A;font-size:18px;font-weight:700;margin:0 0 8px 0;\u0027\u003eDebris \u0026amp; Tree Limb Punctures\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14.5px;line-height:1.65;margin:0;\u0027\u003eSafe limb removal triage, temporary OSB sheathing patching, and dry-in waterproofing after severe weather.\u003c/p\u003e\u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "6fff40e",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "52",
+                                         "top":  "52",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#F8FAFC",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "0c6a097",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:42px;\"\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center;\"\u003e\n    \u003cdiv\u003e\n      \u003cimg src=\"{{IMG_HAIL}}\" alt=\"Inspector documenting storm and hail roof breaches for emergency claim\" width=\"640\" height=\"357\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:12px;box-shadow:0 10px 24px rgba(11,37,69,0.1);display:block;\"\u003e\n    \u003c/div\u003e\n    \u003cdiv\u003e\n      \u003ch2 style=\"color:#0B2545;font-size:24px;font-weight:800;margin:0 0 12px 0;\"\u003eWhy Emergency Tarping Protects Your Insurance Claim\u003c/h2\u003e\n      \u003cdiv style=\"color:#334155;font-size:15.5px;line-height:1.7;\"\u003e\u003cp\u003eUnder almost all Texas homeowners insurance policies, property owners have a legal duty to mitigate further damage after a storm event. Failing to tarp an active roof opening can result in insurers denying subsequent interior drywall, hardwood floor, or mold remediation claims.\u003c/p\u003e\u003cp\u003eDispatched crews capture timestamped before-and-after photos of every torn shingle and puncture site so your adjuster has undisputed proof of the emergency mitigation work.\u003c/p\u003e\u003c/div\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center;\"\u003e\n    \u003cdiv\u003e\n      \u003ch2 style=\"color:#0B2545;font-size:24px;font-weight:800;margin:0 0 12px 0;\"\u003eFrom Temporary Dry-In to Code-Compliant Permanent Repair\u003c/h2\u003e\n      \u003cdiv style=\"color:#334155;font-size:15.5px;line-height:1.7;\"\u003e\u003cp\u003eBlue poly tarps are designed strictly for short-term protection until dry weather allows permanent carpentry and roofing. As soon as storms clear, crews inspect the damaged rafters, replace saturated OSB decking, install high-temp ice-and-water membrane, and restore matching UL 2218 shingles or standing seam panels.\u003c/p\u003e\u003c/div\u003e\n    \u003c/div\u003e\n    \u003cdiv\u003e\n      \u003cimg src=\"{{IMG_CRAFT}}\" alt=\"Roofers fastening drip edge and waterproof synthetic underlayment over roof deck\" width=\"640\" height=\"357\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:auto;border-radius:12px;box-shadow:0 10px 24px rgba(11,37,69,0.1);display:block;\"\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "35c6766",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "56",
+                                         "top":  "56",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#FFFFFF",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "3960dae",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;\"\u003e\n  \u003ch2 style=\"color:#0B2545;font-size:clamp(22px,2.8vw,28px);font-weight:800;margin:0 0 18px 0;\"\u003eHow It Works: 4-Step Emergency Roof Repair Process\u003c/h2\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:40px;\"\u003e\n    \u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:18px;\u0027\u003e\u003cdiv style=\u0027color:#EA580C;font-weight:800;font-size:14px;margin-bottom:6px;\u0027\u003eSTEP 1\u003c/div\u003e\u003ch3 style=\u0027color:#0B2545;font-size:17px;font-weight:700;margin:0 0 6px 0;\u0027\u003eCall 24/7 Dispatch\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14px;line-height:1.55;margin:0;\u0027\u003eShare your Amarillo neighborhood, leak severity, and roof type at (806) 699-8464.\u003c/p\u003e\u003c/div\u003e\u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:18px;\u0027\u003e\u003cdiv style=\u0027color:#EA580C;font-weight:800;font-size:14px;margin-bottom:6px;\u0027\u003eSTEP 2\u003c/div\u003e\u003ch3 style=\u0027color:#0B2545;font-size:17px;font-weight:700;margin:0 0 6px 0;\u0027\u003eSame-Day Triage \u0026amp; Tarp\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14px;line-height:1.55;margin:0;\u0027\u003eAvailable emergency crews install battened waterproof tarps and stop active water entry.\u003c/p\u003e\u003c/div\u003e\u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:18px;\u0027\u003e\u003cdiv style=\u0027color:#EA580C;font-weight:800;font-size:14px;margin-bottom:6px;\u0027\u003eSTEP 3\u003c/div\u003e\u003ch3 style=\u0027color:#0B2545;font-size:17px;font-weight:700;margin:0 0 6px 0;\u0027\u003e21-Point Photo Proof\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14px;line-height:1.55;margin:0;\u0027\u003eReceive documented photos of wind or hail damage for your insurance claim file.\u003c/p\u003e\u003c/div\u003e\u003cdiv style=\u0027background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:18px;\u0027\u003e\u003cdiv style=\u0027color:#EA580C;font-weight:800;font-size:14px;margin-bottom:6px;\u0027\u003eSTEP 4\u003c/div\u003e\u003ch3 style=\u0027color:#0B2545;font-size:17px;font-weight:700;margin:0 0 6px 0;\u0027\u003ePermanent Restoration\u003c/h3\u003e\u003cp style=\u0027color:#475569;font-size:14px;line-height:1.55;margin:0;\u0027\u003eComplete permanent shingle, flashing, or metal replacement once weather stabilizes.\u003c/p\u003e\u003c/div\u003e\n  \u003c/div\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:26px;\"\u003e\n    \u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:24px;\"\u003e\n      \u003ch2 style=\"color:#0B2545;font-size:21px;font-weight:800;margin:0 0 12px 0;\"\u003eWhen to Book: Warning Signs to Watch For\u003c/h2\u003e\n      \u003cul style=\"padding-left:20px;color:#334155;font-size:14.5px;line-height:1.65;margin:0 0 14px 0;\"\u003e\n        \u003cli style=\u0027margin-bottom:8px;\u0027\u003eActive water dripping from recessed lights, smoke detectors, or ceiling drywall\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003eMissing shingle sections exposing dark felt underlayment or bare plywood\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003eSudden brown water rings spreading across hallway or bedroom ceilings\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003eBent aluminum ridge vents, skylights, or chimney flashing after high winds\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003eDaylight visible inside the attic after hail or debris impact\u003c/li\u003e\n      \u003c/ul\u003e\n      \u003cdiv style=\"background:#FEF2F2;border-left:4px solid #DC2626;padding:12px 14px;border-radius:6px;color:#7F1D1D;font-size:14px;font-weight:600;\"\u003eEmergency Safety Tip: Never climb a wet, wind-swept, or lightning-exposed roof yourself. Place buckets indoors, move electronics away, and call (806) 699-8464 immediately.\u003c/div\u003e\n    \u003c/div\u003e\n    \u003cdiv style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:24px;\"\u003e\n      \u003ch2 style=\"color:#0B2545;font-size:21px;font-weight:800;margin:0 0 12px 0;\"\u003eEmergency Tarping \u0026amp; Urgent Repair Cost Drivers\u003c/h2\u003e\n      \u003cul style=\"padding-left:20px;color:#334155;font-size:14.5px;line-height:1.65;margin:0 0 14px 0;\"\u003e\n        \u003cli style=\u0027margin-bottom:8px;\u0027\u003eTotal square footage requiring emergency tarp \u0026amp; furring strip framing\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003eRoof slope steepness (two-story pitch requires harness safety rigging)\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003eAfter-hours storm mobilization vs. standard daytime dispatch\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003eWhether temporary OSB decking or flashing patches are needed\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003eInsurance policy reimbursement eligibility for emergency storm mitigation\u003c/li\u003e\n      \u003c/ul\u003e\n      \u003cdiv style=\"background:#EFF6FF;border-left:4px solid #023E8A;padding:12px 14px;border-radius:6px;color:#1E3A8A;font-size:14px;font-weight:600;\"\u003eIn verified storm events, emergency tarping \u0026amp; mitigation invoices are typically reimbursable under your policy\u0026#39;s reasonable emergency repair clause.\u003c/div\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "a101749",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "56",
+                                         "top":  "56",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#F1F5F9",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "4ca39bf",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;\"\u003e\n  \u003cdiv style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:28px;margin-bottom:40px;\"\u003e\n    \u003cdiv\u003e\n      \u003ch2 style=\"color:#0B2545;font-size:23px;font-weight:800;margin:0 0 12px 0;\"\u003eWhy Choose Our Amarillo Network\u003c/h2\u003e\n      \u003cul style=\"list-style:none;padding:0;margin:0;color:#334155;font-size:15px;line-height:1.7;\"\u003e\n        \u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u0026#10003; 24/7 emergency intake line routing directly to Amarillo storm crews\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u0026#10003; Proper batten-strip tarping that does not blow off in 50+ mph Panhandle gusts\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u0026#10003; Timestamped inspection photos protecting your Texas insurance claim\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u0026#10003; Zero illegal deductible waivers — 100% Texas HB 2102 compliant\u003c/li\u003e\n\u003cli style=\u0027margin-bottom:8px;\u0027\u003e\u0026#10003; Seamless transition to permanent \u003ca href=\u0027/residential-roofing/\u0027 style=\u0027color:#023E8A;\u0027\u003eresidential\u003c/a\u003e or \u003ca href=\u0027/commercial-roofing/\u0027 style=\u0027color:#023E8A;\u0027\u003ecommercial\u003c/a\u003e repairs\u003c/li\u003e\n      \u003c/ul\u003e\n    \u003c/div\u003e\n    \u003cdiv style=\"background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:24px;\"\u003e\n      \u003ch2 style=\"color:#0B2545;font-size:23px;font-weight:800;margin:0 0 12px 0;\"\u003eLocal Amarillo Challenges \u0026amp; Panhandle Factors\u003c/h2\u003e\n      \u003cdiv style=\"color:#334155;font-size:15px;line-height:1.7;\"\u003e\u003cp\u003eAmarillo sits in an open prairie wind corridor where spring dry-line storms frequently produce 60–80 mph outflow winds after sunset. Loosely stapled DIY tarps regularly tear loose within hours, causing secondary ceiling damage.\u003c/p\u003e\u003c/div\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003ch2 style=\"color:#0B2545;font-size:23px;font-weight:800;margin:0 0 14px 0;\"\u003eTemporary DIY Tarp vs. Professional Battened Emergency Dry-In\u003c/h2\u003e\n  \u003cdiv style=\"overflow-x:auto;border:1px solid #E2E8F0;border-radius:12px;\"\u003e\n    \u003ctable style=\"width:100%;border-collapse:collapse;font-size:14.5px;text-align:left;background:#FFFFFF;min-width:560px;\"\u003e\n      \u003cthead\u003e\n        \u003ctr style=\"background:#0B2545;color:#FFFFFF;\"\u003e\n          \u003cth style=\"padding:14px 16px;\"\u003eProtection Factor\u003c/th\u003e\n          \u003cth style=\"padding:14px 16px;\"\u003eDIY Stapled Plastic\u003c/th\u003e\n          \u003cth style=\"padding:14px 16px;\"\u003eProfessional Battened Emergency Tarp\u003c/th\u003e\n        \u003c/tr\u003e\n      \u003c/thead\u003e\n      \u003ctbody\u003e\u003ctr style=\u0027background:#F8FAFC;border-bottom:1px solid #E2E8F0;\u0027\u003e\u003ctd style=\u0027padding:12px 16px;font-weight:700;color:#0B2545;\u0027\u003eWind Resistance\u003c/td\u003e\u003ctd style=\u0027padding:12px 16px;color:#475569;\u0027\u003eTears off under 40 mph gusts\u003c/td\u003e\u003ctd style=\u0027padding:12px 16px;color:#023E8A;font-weight:600;\u0027\u003eAnchored with wood battens \u0026amp; screws\u003c/td\u003e\u003c/tr\u003e\u003ctr style=\u0027background:#FFFFFF;border-bottom:1px solid #E2E8F0;\u0027\u003e\u003ctd style=\u0027padding:12px 16px;font-weight:700;color:#0B2545;\u0027\u003eSafety Risk\u003c/td\u003e\u003ctd style=\u0027padding:12px 16px;color:#475569;\u0027\u003eHigh fall hazard on wet shingles\u003c/td\u003e\u003ctd style=\u0027padding:12px 16px;color:#023E8A;font-weight:600;\u0027\u003eHarness-secured storm crews\u003c/td\u003e\u003c/tr\u003e\u003ctr style=\u0027background:#F8FAFC;border-bottom:1px solid #E2E8F0;\u0027\u003e\u003ctd style=\u0027padding:12px 16px;font-weight:700;color:#0B2545;\u0027\u003eShingle Preservation\u003c/td\u003e\u003ctd style=\u0027padding:12px 16px;color:#475569;\u0027\u003eCan nail into wrong shingle courses\u003c/td\u003e\u003ctd style=\u0027padding:12px 16px;color:#023E8A;font-weight:600;\u0027\u003eInstalled to minimize permanent damage\u003c/td\u003e\u003c/tr\u003e\u003ctr style=\u0027background:#FFFFFF;border-bottom:1px solid #E2E8F0;\u0027\u003e\u003ctd style=\u0027padding:12px 16px;font-weight:700;color:#0B2545;\u0027\u003eInsurance Proof\u003c/td\u003e\u003ctd style=\u0027padding:12px 16px;color:#475569;\u0027\u003eOften lacks adjuster-ready photos\u003c/td\u003e\u003ctd style=\u0027padding:12px 16px;color:#023E8A;font-weight:600;\u0027\u003eTimestamped pre-repair photo log\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\n    \u003c/table\u003e\n  \u003c/div\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "6a011d8",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "56",
+                                         "top":  "56",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#FFFFFF",
+                         "flex_direction":  "column"
+                     }
+    },
+    {
+        "isInner":  false,
+        "elements":  [
+                         {
+                             "widgetType":  "html",
+                             "elements":  [
+
+                                          ],
+                             "elType":  "widget",
+                             "id":  "769d4eb",
+                             "settings":  {
+                                              "html":  "\u003cdiv style=\"max-width:1180px;margin:0 auto;\"\u003e\n  \u003cdiv style=\"margin-bottom:32px;\"\u003e\n    \u003ch2 style=\"color:#0B2545;font-size:22px;font-weight:800;margin:0 0 10px 0;\"\u003eAmarillo Neighborhoods \u0026amp; Panhandle Areas Covered\u003c/h2\u003e\n    \u003cp style=\"color:#334155;font-size:15px;line-height:1.7;margin:0;\"\u003e\n      Full coverage across \u003cstrong\u003eWolflin, Puckett, Olsen Park, Sleepy Hollow, The Colonies, Downtown Amarillo, Westgate\u003c/strong\u003e, and neighboring hubs:\n      \u003ca href=\"/bushland-tx-roofing/\" style=\"color:#023E8A;font-weight:600;\"\u003eBushland TX\u003c/a\u003e \u0026middot;\n      \u003ca href=\"/canyon-tx-roofing/\" style=\"color:#023E8A;font-weight:600;\"\u003eCanyon TX\u003c/a\u003e \u0026middot;\n      \u003ca href=\"/hereford-tx/\" style=\"color:#023E8A;font-weight:600;\"\u003eHereford TX\u003c/a\u003e \u0026middot;\n      \u003ca href=\"/borger-tx-roofing/\" style=\"color:#023E8A;font-weight:600;\"\u003eBorger TX\u003c/a\u003e.\n    \u003c/p\u003e\n  \u003c/div\u003e\n  \u003cdiv style=\"background:linear-gradient(135deg,#0B2545 0%,#023E8A 100%);border-radius:14px;padding:28px 26px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:40px;\"\u003e\n    \u003cdiv\u003e\n      \u003ch2 style=\"color:#FFFFFF;font-size:22px;font-weight:800;margin:0 0 6px 0;\"\u003eActive Leak Right Now? Dispatch an Emergency Roof Crew.\u003c/h2\u003e\n      \u003cp style=\"color:#E2E8F0;font-size:15px;margin:0;\"\u003eDirect local dispatch and free photographic roof evaluations across Amarillo.\u003c/p\u003e\n    \u003c/div\u003e\n    \u003cdiv style=\"display:flex;flex-wrap:wrap;gap:12px;\"\u003e\n      \u003ca href=\"tel:8066998464\" style=\"background:#EA580C;color:#FFFFFF;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;\"\u003e\u0026#9742; Call (806) 699-8464\u003c/a\u003e\n      \u003ca href=\"#service-quote\" style=\"background:#FFFFFF;color:#0B2545;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;\"\u003eGet Free Quote\u003c/a\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003ch2 style=\"color:#0B2545;font-size:24px;font-weight:800;margin:0 0 18px 0;\"\u003eFrequently Asked Questions: Emergency Roof Repair\u003c/h2\u003e\n  \u003cdiv style=\u0027max-width:1180px;margin:0 auto;\u0027\u003e\u003cdetails style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-left:4px solid #023E8A;border-radius:10px;margin-bottom:12px;padding:16px 20px;box-shadow:0 2px 6px rgba(11,37,69,0.03);\"\u003e\n  \u003csummary style=\"font-weight:700;font-size:16px;color:#0B2545;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;\"\u003e\n    \u003cspan\u003eHow fast can emergency roof tarping be arranged in Amarillo?\u003c/span\u003e\n    \u003cspan style=\"color:#EA580C;font-size:20px;font-weight:700;line-height:1;\"\u003e+\u003c/span\u003e\n  \u003c/summary\u003e\n  \u003cdiv style=\"margin-top:12px;padding-top:12px;border-top:1px solid #F1F5F9;color:#334155;font-size:15px;line-height:1.7;\"\u003eCalling (806) 699-8464 puts your property in immediate priority triage. Depending on storm volume across Potter and Randall Counties, emergency crews typically mobilize for waterproof tarping and leak containment within a few hours to stop ongoing interior damage.\u003c/div\u003e\n\u003c/details\u003e\u003cdetails style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-left:4px solid #023E8A;border-radius:10px;margin-bottom:12px;padding:16px 20px;box-shadow:0 2px 6px rgba(11,37,69,0.03);\"\u003e\n  \u003csummary style=\"font-weight:700;font-size:16px;color:#0B2545;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;\"\u003e\n    \u003cspan\u003eWill homeowners insurance cover emergency roof tarping costs?\u003c/span\u003e\n    \u003cspan style=\"color:#EA580C;font-size:20px;font-weight:700;line-height:1;\"\u003e+\u003c/span\u003e\n  \u003c/summary\u003e\n  \u003cdiv style=\"margin-top:12px;padding-top:12px;border-top:1px solid #F1F5F9;color:#334155;font-size:15px;line-height:1.7;\"\u003eYes, most Texas homeowners policies require policyholders to prevent further water damage after a storm and reimburse reasonable emergency tarping expenses. Dispatched crews provide itemized invoices and timestamped photos specifically formatted for your adjuster.\u003c/div\u003e\n\u003c/details\u003e\u003cdetails style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-left:4px solid #023E8A;border-radius:10px;margin-bottom:12px;padding:16px 20px;box-shadow:0 2px 6px rgba(11,37,69,0.03);\"\u003e\n  \u003csummary style=\"font-weight:700;font-size:16px;color:#0B2545;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;\"\u003e\n    \u003cspan\u003eHow long can an emergency blue roof tarp safely remain on my home?\u003c/span\u003e\n    \u003cspan style=\"color:#EA580C;font-size:20px;font-weight:700;line-height:1;\"\u003e+\u003c/span\u003e\n  \u003c/summary\u003e\n  \u003cdiv style=\"margin-top:12px;padding-top:12px;border-top:1px solid #F1F5F9;color:#334155;font-size:15px;line-height:1.7;\"\u003eA properly battened heavy-duty tarp is designed as temporary protection for roughly 15 to 45 days while materials are ordered or insurance scopes are approved. Leaving standard poly tarps exposed to intense West Texas UV sunlight for months causes breakdown.\u003c/div\u003e\n\u003c/details\u003e\u003cdetails style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-left:4px solid #023E8A;border-radius:10px;margin-bottom:12px;padding:16px 20px;box-shadow:0 2px 6px rgba(11,37,69,0.03);\"\u003e\n  \u003csummary style=\"font-weight:700;font-size:16px;color:#0B2545;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;\"\u003e\n    \u003cspan\u003eShould I poke a hole in a bulging wet drywall ceiling?\u003c/span\u003e\n    \u003cspan style=\"color:#EA580C;font-size:20px;font-weight:700;line-height:1;\"\u003e+\u003c/span\u003e\n  \u003c/summary\u003e\n  \u003cdiv style=\"margin-top:12px;padding-top:12px;border-top:1px solid #F1F5F9;color:#334155;font-size:15px;line-height:1.7;\"\u003eIf water is pooling above sagging ceiling drywall, placing a large bucket underneath and gently puncturing the lowest center bulge with a screwdriver can relieve weight and prevent an entire ceiling panel from collapsing, while you wait for exterior tarping.\u003c/div\u003e\n\u003c/details\u003e\u003cdetails style=\"background:#FFFFFF;border:1px solid #E2E8F0;border-left:4px solid #023E8A;border-radius:10px;margin-bottom:12px;padding:16px 20px;box-shadow:0 2px 6px rgba(11,37,69,0.03);\"\u003e\n  \u003csummary style=\"font-weight:700;font-size:16px;color:#0B2545;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;\"\u003e\n    \u003cspan\u003eDo you handle after-hours commercial flat roof leaks too?\u003c/span\u003e\n    \u003cspan style=\"color:#EA580C;font-size:20px;font-weight:700;line-height:1;\"\u003e+\u003c/span\u003e\n  \u003c/summary\u003e\n  \u003cdiv style=\"margin-top:12px;padding-top:12px;border-top:1px solid #F1F5F9;color:#334155;font-size:15px;line-height:1.7;\"\u003eYes. Our network connects Amarillo warehouse, retail, and office managers with commercial crews equipped for emergency TPO seam welding, EPDM patching, and scupper drain clearing 24/7.\u003c/div\u003e\n\u003c/details\u003e\u003c/div\u003e\n  \u003cdiv style=\"margin-top:36px;padding-top:28px;border-top:1px solid #E2E8F0;\"\u003e\n    \u003ch3 style=\"color:#0B2545;font-size:19px;font-weight:800;margin:0 0 14px 0;\"\u003eRelated Roofing Services \u0026amp; Hubs\u003c/h3\u003e\n    \u003cdiv style=\"display:flex;flex-wrap:wrap;gap:12px;\"\u003e\n      \u003ca href=\"/\" style=\"background:#0B2545;color:#FFFFFF;border-radius:8px;padding:12px 16px;text-decoration:none;font-weight:700;font-size:14.5px;\"\u003e\u0026larr; Amarillo Roofing Home\u003c/a\u003e\n      \u003ca href=\u0027/storm-damage-roofing/\u0027 style=\u0027background:#FFFFFF;border:1px solid #CBD5E1;border-radius:8px;padding:12px 16px;text-decoration:none;color:#023E8A;font-weight:700;font-size:14.5px;\u0027\u003eStorm \u0026amp; Hail Restoration \u0026rarr;\u003c/a\u003e\n\u003ca href=\u0027/residential-roofing/\u0027 style=\u0027background:#FFFFFF;border:1px solid #CBD5E1;border-radius:8px;padding:12px 16px;text-decoration:none;color:#023E8A;font-weight:700;font-size:14.5px;\u0027\u003eResidential Roofing \u0026rarr;\u003c/a\u003e\n\u003ca href=\u0027/commercial-roofing/\u0027 style=\u0027background:#FFFFFF;border:1px solid #CBD5E1;border-radius:8px;padding:12px 16px;text-decoration:none;color:#023E8A;font-weight:700;font-size:14.5px;\u0027\u003eCommercial Flat Roofing \u0026rarr;\u003c/a\u003e\n\u003ca href=\u0027/bushland-tx-roofing/\u0027 style=\u0027background:#FFFFFF;border:1px solid #CBD5E1;border-radius:8px;padding:12px 16px;text-decoration:none;color:#023E8A;font-weight:700;font-size:14.5px;\u0027\u003eBushland TX Roofing \u0026rarr;\u003c/a\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e\n  \u003cp style=\"text-align:center;color:#94A3B8;font-size:13px;max-width:920px;margin:24px auto 0 auto;line-height:1.6;\"\u003e\nDisclaimer: Amarillo Roofing Contractor is an independent local referral and information platform connecting residential and commercial property owners with qualified, licensed, and insured roofing professionals serving Amarillo, Potter County, and Randall County. All inspections, written estimates, contracts, and roofing warranties are provided directly by independent local contractor partners.\n\u003c/p\u003e\n\u003c/div\u003e"
+                                          }
+                         }
+                     ],
+        "elType":  "container",
+        "id":  "2ba3076",
+        "settings":  {
+                         "content_width":  "boxed",
+                         "flex_gap":  {
+                                          "row":  "16",
+                                          "size":  16,
+                                          "column":  "16",
+                                          "unit":  "px"
+                                      },
+                         "boxed_width":  {
+                                             "unit":  "px",
+                                             "size":  1180
+                                         },
+                         "padding_mobile":  {
+                                                "left":  "16",
+                                                "bottom":  "36",
+                                                "top":  "36",
+                                                "right":  "16",
+                                                "isLinked":  false,
+                                                "unit":  "px"
+                                            },
+                         "padding":  {
+                                         "left":  "24",
+                                         "bottom":  "60",
+                                         "top":  "52",
+                                         "right":  "24",
+                                         "isLinked":  false,
+                                         "unit":  "px"
+                                     },
+                         "background_background":  "classic",
+                         "background_color":  "#F8FAFC",
+                         "flex_direction":  "column"
+                     }
+    }
+]

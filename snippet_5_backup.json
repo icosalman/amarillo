@@ -1,0 +1,19 @@
+{
+  "id": 5,
+  "name": "Google Verification & Local SEO Schema",
+  "desc": "Injects Google Search Console verification meta tag and Local RoofingContractor Schema into wp_head.",
+  "code": "add_action( 'wp_head', function () {\n    ?>\n    <!-- Google Search Console Verification -->\n    <meta name=\"google-site-verification\" content=\"4hWpHwzT4OPyWQ1vNY6xAZSyREP8xLq8QxBd9po97pg\" />\n    \n    <!-- LocalBusiness / RoofingContractor Schema -->\n    <script type=\"application/ld+json\">\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"RoofingContractor\",\n      \"@id\": \"https://amarilloroofingcontractor.com/#roofingcontractor\",\n      \"name\": \"Amarillo Roofing Contractor\",\n      \"alternateName\": \"Amarillo Roofing & Exterior Services\",\n      \"url\": \"https://amarilloroofingcontractor.com/\",\n      \"logo\": \"https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Logo.png\",\n      \"image\": \"https://amarilloroofingcontractor.com/wp-content/uploads/2025/12/Flat-Roof.jpg\",\n      \"telephone\": \"(806) 699-8464\",\n      \"priceRange\": \"$$\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Amarillo\",\n        \"addressRegion\": \"TX\",\n        \"addressCountry\": \"US\"\n      },\n      \"geo\": {\n        \"@type\": \"GeoCoordinates\",\n        \"latitude\": \"35.221997\",\n        \"longitude\": \"-101.831297\"\n      },\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"dayOfWeek\": [\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\n          \"opens\": \"00:00\",\n          \"closes\": \"23:59\"\n        }\n      ],\n      \"areaServed\": [\n        {\"@type\": \"City\", \"name\": \"Amarillo\"},\n        {\"@type\": \"City\", \"name\": \"Canyon\"},\n        {\"@type\": \"City\", \"name\": \"Hereford\"},\n        {\"@type\": \"City\", \"name\": \"Bushland\"},\n        {\"@type\": \"AdministrativeArea\", \"name\": \"Potter County\"},\n        {\"@type\": \"AdministrativeArea\", \"name\": \"Randall County\"}\n      ]\n    }\n    </script>\n    <style>body:not(.single) .page-header, body:not(.single) .entry-title-header { display: none !important; }</style>\n    <?php\n}, 1 );",
+  "tags": [],
+  "scope": "front-end",
+  "condition_id": 0,
+  "active": true,
+  "trashed": false,
+  "locked": false,
+  "priority": 1,
+  "network": false,
+  "shared_network": false,
+  "modified": "2026-09-27T11:45:02+00:00",
+  "last_active": "0",
+  "code_error": null,
+  "code_error_trace": null
+}

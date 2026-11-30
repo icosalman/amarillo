@@ -1,0 +1,11 @@
+# Robots.txt for https://amarilloroofingcontractor.com/
+# Optimized for Googlebot, Bingbot, and AI Search Crawlers
+
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /readme.html
+Disallow: /license.txt
+
+# Correct XML Sitemap Index
+Sitemap: https://amarilloroofingcontractor.com/sitemap_index.xml
