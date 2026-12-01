@@ -57,22 +57,22 @@
 ### Group A: Core Social & Video Entities (সবচেয়ে আগে করবেন)
 | Platform | Signup URL | Address ছাড়াই হবে? | আপনার তৈরি করা Live URL (এখানে লিখে রাখুন) |
 |:---|:---|:---|:---|
-| **Facebook Page** | facebook.com/pages/create | হ্যাঁ (Service Area হিসেবে Amarillo + surrounding cities দিন) | `[URL লিখুন]` |
-| **LinkedIn Company** | linkedin.com/company/setup/new | হ্যাঁ (Location: Amarillo, TX) | `[URL লিখুন]` |
-| **YouTube Channel** | youtube.com/account | হ্যাঁ (About সেকশনে ওয়েবসাইট ও ফোন দিন) | `[URL লিখুন]` |
-| **X (Twitter)** | x.com | হ্যাঁ (Location: Amarillo, TX) | `[URL লিখুন]` |
-| **Pinterest Business** | business.pinterest.com | হ্যাঁ (সাইট URL + বুকমার্ক পিন) | `[URL লিখুন]` |
-| **Instagram** | instagram.com | হ্যাঁ (Bio-তে লিংক ও `(806) 699-8464`) | `[URL লিখুন]` |
+| **Facebook Page** | facebook.com/pages/create | হ্যাঁ (Service Area হিসেবে Amarillo + surrounding cities দিন) | `https://www.facebook.com/amarilloroofingcontractor` |
+| **LinkedIn Company** | linkedin.com/company/setup/new | হ্যাঁ (Location: Amarillo, TX) | `https://www.linkedin.com/company/amarillo-roofing-contractor/` |
+| **YouTube Channel** | youtube.com/account | হ্যাঁ (About সেকশনে ওয়েবসাইট ও ফোন দিন) | `https://www.youtube.com/@amarilloroofingcontractor` |
+| **X (Twitter)** | x.com | হ্যাঁ (Location: Amarillo, TX) | `https://x.com/amarilloroofers` |
+| **Pinterest Business** | business.pinterest.com | হ্যাঁ (সাইট URL + বুকমার্ক পিন) | `https://www.pinterest.com/amarilloroofingcontractor/` (Website Claimed!) |
+| **Instagram** | instagram.com | হ্যাঁ (Bio-তে লিংক ও `(806) 699-8464`) | `https://www.instagram.com/amarilloroofingcontractor/` |
 
 ### Group B: Authority Profiles & Web 2.0 Citations (উচ্চ DA ব্যাকলিংক + ব্র্যান্ড ট্রাস্ট)
 | Platform | কীভাবে ব্যবহার করবেন | আপনার Live URL |
 |:---|:---|:---|
-| **Gravatar** | `info@amarilloroofingcontractor.com` দিয়ে অ্যাকাউন্ট খুলে Long Bio ও সব সার্ভিস লিংক দিন | `[URL লিখুন]` |
-| **About.me** | `about.me/amarilloroofing` টাইপ প্রোফাইল ও CTA লিংক | `[URL লিখুন]` |
-| **Medium** | অ্যাকাউন্ট খুলে *Amarillo Hail Claim Guide* এর সারাংশ পাবলিশ করে মূল গাইড ও হোমপেজে লিংক দিন | `[URL লিখুন]` |
-| **Crunchbase** | Organization Profile হিসেবে যোগ করুন (Location: Amarillo, TX) | `[URL লিখুন]` |
-| **Issuu / SlideShare** | আপনার *21-Point Hail Inspection Checklist* একটি ২-পৃষ্ঠার সুন্দর PDF বানিয়ে আপলোড করুন | `[URL লিখুন]` |
-| **Wakelet / Linktree** | ব্র্যান্ডের সব পিলার ও সোশ্যাল প্রোফাইল একত্রে সাজিয়ে পাবলিক কালেকশন লিংক নিন | `[URL লিখুন]` |
+| **Gravatar** | `info@amarilloroofingcontractor.com` দিয়ে অ্যাকাউন্ট খুলে Long Bio ও সব সার্ভিস লিংক দিন | `https://gravatar.com/amarilloroofingcontractor` |
+| **About.me** | `about.me/amarilloroofing` টাইপ প্রোফাইল ও CTA লিংক | `https://about.me/amarilloroofingcontractor` |
+| **Medium** | অ্যাকাউন্ট খুলে *Amarillo Hail Claim Guide* এর সারাংশ পাবলিশ করে মূল গাইড ও হোমপেজে লিংক দিন | `https://medium.com/@amarilloroofingcontractor` (Article published: `.../b3e1c4645399`) |
+| **Crunchbase** | Organization Profile হিসেবে যোগ করুন (Location: Amarillo, TX) | `https://www.crunchbase.com/organization/amarillo-roofing-contractor` |
+| **Issuu / SlideShare** | আপনার *21-Point Hail Inspection Checklist* একটি ২-পৃষ্ঠার সুন্দর PDF বানিয়ে আপলোড করুন | `https://issuu.com/amarilloroofingcontractor` (Checklist PDF published) |
+| **Wakelet / Linktree** | ব্র্যান্ডের সব পিলার ও সোশ্যাল প্রোফাইল একত্রে সাজিয়ে পাবলিক কালেকশন লিংক নিন | `https://wakelet.com/@amarilloroofingcontractor` (Collection: `https://wakelet.com/wake/MDAHC1885DUXUKrzLMKgL`) |
 
 ### Group C: Service-Area Business Directories (শুধু যেগুলো Street Address ছাড়া নেয়)
 * **Alignable** (`alignable.com`) — Amarillo, TX নেটওয়ার্ক হিসেবে জয়েন করুন (ফেক স্ট্রিট অ্যাড্রেস না দিয়ে সিটি-ভিত্তিক প্রোফাইল দিন)।

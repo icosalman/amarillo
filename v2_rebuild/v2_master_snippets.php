@@ -8,6 +8,9 @@
 // 1. GLOBAL STYLES, LCP PRELOAD & SEO META TITLES / DESCRIPTIONS
 // =========================================================================
 add_action('wp_head', function() {
+    echo '<meta name="p:domain_verify" content="7a251313daa853585f25777409855d93"/>' . "\n";
+    echo '<link rel="icon" href="https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/arc-site-icon-512.png" sizes="512x512" type="image/png">' . "\n";
+    echo '<link rel="apple-touch-icon" href="https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/arc-site-icon-512.png">' . "\n";
     $uri = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
     if ($uri === '') {
         echo '<link rel="preload" as="image" href="https://amarilloroofingcontractor.com/wp-content/uploads/2026/11/amarillo-roofing-hero.jpg" fetchpriority="high">' . "\n";
@@ -19,9 +22,9 @@ add_action('wp_head', function() {
         /* Hide default Hello Elementor header/footer to render unified V2 conversion header/footer */
         header.site-header, footer.site-footer, .elementor-location-header, .elementor-location-footer { display: none !important; }
         .arc-header { position: sticky; top: 0; z-index: 9999; background: #FFFFFF; border-bottom: 1px solid #E2E8F0; box-shadow: 0 2px 12px rgba(11,37,69,0.06); }
-        .arc-header-inner { max-width: 1240px; margin: 0 auto; padding: 10px 18px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-        .arc-logo { font-size: 15.5px; font-weight: 800; color: #0B2545; text-decoration: none; display: flex; align-items: center; gap: 6px; line-height: 1.15; white-space: nowrap; flex-shrink: 0; }
-        .arc-logo span { color: #EA580C; }
+        .arc-header-inner { max-width: 1240px; margin: 0 auto; padding: 7px 18px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+        .arc-logo { text-decoration: none; display: flex; align-items: center; flex-shrink: 0; }
+        .arc-logo img { height: 48px; width: auto; display: block; }
         .arc-nav { display: flex; align-items: center; gap: 10px; list-style: none; margin: 0; padding: 0; }
         .arc-nav li { position: relative; white-space: nowrap; }
         .arc-nav a { color: #1E293B; text-decoration: none; font-weight: 600; font-size: 13px; padding: 8px 2px; display: inline-block; }
@@ -240,6 +243,11 @@ add_filter('wpseo_robots', function($robots) {
     return $robots;
 }, 99);
 add_action('template_redirect', function() {
+    $uri = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
+    if ($uri === 'residential-roofing/class-4-shingles') {
+        wp_safe_redirect(home_url('/residential-roofing/class-4-impact-shingles/'), 301);
+        exit;
+    }
     if (is_author()) {
         wp_safe_redirect(home_url('/'), 301);
         exit;
@@ -267,7 +275,7 @@ add_action('wp_body_open', function() {
     <header class="arc-header" role="banner">
         <div class="arc-header-inner">
             <a href="/" class="arc-logo" aria-label="Amarillo Roofing Contractor Home">
-                <span>&#9650;</span> Amarillo Roofing Contractor
+                <img src="https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/arc-logo-header.png" alt="Amarillo Roofing Contractor" width="99" height="48" loading="eager" decoding="sync">
             </a>
             <button class="arc-mobile-toggle" type="button" onclick="document.getElementById('arcNav').classList.toggle('open')" aria-label="Toggle Menu">&#9776;</button>
             <ul id="arcNav" class="arc-nav" role="navigation">
@@ -496,7 +504,29 @@ add_action('wp_head', function() {
             '@id' => "$siteUrl/#roofingcontractor",
             'name' => 'Amarillo Roofing Contractor',
             'url' => "$siteUrl/",
+            'logo' => [
+                '@type' => 'ImageObject',
+                'url' => 'https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/arc-logo-header.png',
+                'width' => 320,
+                'height' => 156,
+            ],
+            'image' => 'https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/arc-logo-header.png',
             'telephone' => '+1-806-699-8464',
+            'email' => 'info@amarilloroofingcontractor.com',
+            'sameAs' => [
+                'https://www.facebook.com/amarilloroofingcontractor',
+                'https://www.linkedin.com/company/amarillo-roofing-contractor/',
+                'https://www.youtube.com/@amarilloroofingcontractor',
+                'https://x.com/amarilloroofers',
+                'https://www.pinterest.com/amarilloroofingcontractor/',
+                'https://www.instagram.com/amarilloroofingcontractor/',
+                'https://gravatar.com/amarilloroofingcontractor',
+                'https://about.me/amarilloroofingcontractor',
+                'https://medium.com/@amarilloroofingcontractor',
+                'https://www.crunchbase.com/organization/amarillo-roofing-contractor',
+                'https://issuu.com/amarilloroofingcontractor',
+                'https://wakelet.com/@amarilloroofingcontractor',
+            ],
             'address' => [
                 '@type' => 'PostalAddress',
                 'addressLocality' => 'Amarillo',
