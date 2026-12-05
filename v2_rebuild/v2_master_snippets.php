@@ -244,8 +244,14 @@ add_filter('wpseo_robots', function($robots) {
 }, 99);
 add_action('template_redirect', function() {
     $uri = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
-    if ($uri === 'residential-roofing/class-4-shingles') {
-        wp_safe_redirect(home_url('/residential-roofing/class-4-impact-shingles/'), 301);
+    $redirects = [
+        'residential-roofing/class-4-shingles' => '/residential-roofing/class-4-impact-shingles/',
+        'commercial-roofing/modified-bitumen-roofing-commercial-amarillo-tx' => '/commercial-roofing/',
+        'hereford-tx/professional-roofing-contractor-in-hereford-tx' => '/hereford-tx/',
+        'wp-content/uploads/*' => '/',
+    ];
+    if (isset($redirects[$uri])) {
+        wp_safe_redirect(home_url($redirects[$uri]), 301);
         exit;
     }
     if (is_author()) {
