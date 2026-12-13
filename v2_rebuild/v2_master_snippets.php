@@ -182,6 +182,57 @@ function arc_v2_get_seo_meta() {
             'desc'  => 'Connect with Gray County roofing pros in Pampa, TX (79065) for Class 4 shingles, metal barn roofs, storm repair & commercial TPO. (806) 699-8464.',
             'img'   => "$imgBase/standing-seam-metal-roof-panhandle.jpg",
         ],
+        // Wave 2 Money Pages
+        'residential-roofing/roof-replacement' => [
+            'title' => 'Roof Replacement Amarillo TX | Full Tear-Off Systems',
+            'desc'  => 'Full tear-off roof replacement in Amarillo, TX with UL 2218 Class 4 shingles, synthetic underlayment & balanced ridge venting. Call (806) 699-8464.',
+            'img'   => "$imgBase/amarillo-roofing-hero.jpg",
+        ],
+        'storm-damage-roofing/hail-damage-roof-repair' => [
+            'title' => 'Hail Damage Roof Repair Amarillo TX | 10x10 Test Audit',
+            'desc'  => 'Verify mat fractures, soft-metal dents & 10x10 test squares after Amarillo hailstorms. Free 21-point photo audit, HB 2102 compliant. (806) 699-8464.',
+            'img'   => "$imgBase/hail-damage-roof-inspection-amarillo.jpg",
+        ],
+        'storm-damage-roofing/wind-damage-roof-repair' => [
+            'title' => 'Wind Damage Roof Repair Amarillo TX | Creased Shingles',
+            'desc'  => 'Fix wind-lifted tabs, horizontal shingle creases & unsealed rakes from 60-80 mph Amarillo dry-line gusts. Free inspection: (806) 699-8464.',
+            'img'   => 'https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/wave2_wind_damage_shingles.jpg',
+        ],
+        'storm-damage-roofing/roof-insurance-claim-documentation' => [
+            'title' => 'Roof Insurance Claim Documentation Amarillo TX (HB 2102)',
+            'desc'  => 'Pre-claim 21-point photo reports, IRC code upgrade lists & Texas HB 2102 RCV/deductible compliance for Amarillo homeowners. Call (806) 699-8464.',
+            'img'   => "$imgBase/hail-damage-roof-inspection-amarillo.jpg",
+        ],
+        'commercial-roofing/epdm-rubber-roofing' => [
+            'title' => 'EPDM Rubber Roof Repair Amarillo TX | Flat Roof Pros',
+            'desc'  => 'Stop commercial EPDM seam shrinkage, curb leaks & membrane splits in Amarillo. Seam tape repair, silicone recover & TPO replacement. (806) 699-8464.',
+            'img'   => 'https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/wave2_epdm_rubber_roof.jpg',
+        ],
+        'commercial-roofing/commercial-roof-coatings' => [
+            'title' => 'Commercial Roof Coatings Amarillo TX | 100% Silicone',
+            'desc'  => 'Save 40-60% vs tear-off with high-solids 100% silicone & acrylic commercial roof coatings in Amarillo. Ponding water resistant. Call (806) 699-8464.',
+            'img'   => 'https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/wave2_commercial_roof_coating.jpg',
+        ],
+        'commercial-roofing/commercial-metal-roofing' => [
+            'title' => 'Commercial Metal Roof Repair Amarillo TX | R-Panel & TPO',
+            'desc'  => 'Fix backed-out R-panel screws, rusted laps & skylight leaks—or install flute-fill TPO retrofits on Amarillo metal buildings. (806) 699-8464.',
+            'img'   => "$imgBase/standing-seam-metal-roof-panhandle.jpg",
+        ],
+        'pipe-boot-roof-vent-repair' => [
+            'title' => 'Pipe Boot & Roof Vent Repair Amarillo TX | Stop Leaks',
+            'desc'  => 'Replace UV-cracked neoprene plumbing pipe boots & loose attic box vents in Amarillo with lifetime silicone collars. Call (806) 699-8464.',
+            'img'   => "$imgBase/wave1_pipe_boot_leak_repair.jpg",
+        ],
+        'dumas-tx-roofing' => [
+            'title' => 'Roofing Contractor Dumas TX (79029) | Storm & Metal',
+            'desc'  => 'Moore County roofing pros in Dumas, TX (79029) for UL 2218 Class 4 shingles, 24-ga steel roofs, hail inspections & commercial TPO. (806) 699-8464.',
+            'img'   => 'https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/wave2_dumas_metal_roof.jpg',
+        ],
+        'southwest-amarillo-roofing' => [
+            'title' => 'Southwest Amarillo Roofing (79109, 79119) | Wolflin',
+            'desc'  => 'Class 4 designer shingles, chimney flashing & 6" gutters for Wolflin, Sleepy Hollow, Puckett & The Colonies in Southwest Amarillo. (806) 699-8464.',
+            'img'   => 'https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/wave2_southwest_amarillo_roof_v2.jpg',
+        ],
     ];
     if (strpos($uri, 'hail-damage-roof-repair-amarillo-guide') !== false) {
         return [
@@ -248,6 +299,13 @@ add_action('template_redirect', function() {
         'residential-roofing/class-4-shingles' => '/residential-roofing/class-4-impact-shingles/',
         'commercial-roofing/modified-bitumen-roofing-commercial-amarillo-tx' => '/commercial-roofing/',
         'hereford-tx/professional-roofing-contractor-in-hereford-tx' => '/hereford-tx/',
+        'hereford-tx/storm-damage-roofing-and-emergency-roof-repair' => '/hereford-tx/',
+        'siding/fiber-cement-siding-amarillo-tx-home' => '/siding/',
+        'home/nice-roof' => '/',
+        'home/metal-roofing-2' => '/residential-roofing/metal-roofing/',
+        'residential-roofing/residential-roofing-amarillo-tx/feed' => '/residential-roofing/',
+        'home/roof-ventilation-2/feed' => '/residential-roofing/',
+        'home/flat-roof' => '/commercial-roofing/',
         'wp-content/uploads/*' => '/',
     ];
     if (isset($redirects[$uri])) {

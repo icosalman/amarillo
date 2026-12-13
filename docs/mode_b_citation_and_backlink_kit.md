@@ -76,7 +76,7 @@
 
 ### Group C: Service-Area Business Directories (শুধু যেগুলো Street Address ছাড়া নেয়)
 * **Alignable** (`alignable.com`) — Amarillo, TX নেটওয়ার্ক হিসেবে জয়েন করুন (ফেক স্ট্রিট অ্যাড্রেস না দিয়ে সিটি-ভিত্তিক প্রোফাইল দিন)।
-* **Brownbook** (`brownbook.net`), **Hotfrog** (`hotfrog.com`), **Cylex USA** (`cylex.us.com`), **ProvenExpert** (`provenexpert.com`), **Bark** (`bark.com`) — রেজিস্ট্রেশনের সময় শুধু `City: Amarillo, State: TX, ZIP: 79101` সাপোর্ট করলে তবেই সাবমিট করুন; Street Address বাধ্যতামূলক হলে স্কিপ করুন।
+* **Brownbook** (`brownbook.net` — Live: `https://www.brownbook.net/business/56192960/amarillo-roofing-contractor`), **Hotfrog** (`hotfrog.com` — Live: `https://www.hotfrog.com/company/AaJtTrotcJqzetEqhWUedQ/amarillo-roofing-contractor/amarillo/home-improvement`), **Cylex USA** (`cylex.us.com` — Geo-blocked), **ProvenExpert** (`provenexpert.com` — Live: `https://www.provenexpert.com/amarillo-roofing-contractor/`), **Bark** (`bark.com`) — রেজিস্ট্রেশনের সময় শুধু `City: Amarillo, State: TX, ZIP: 79101` সাপোর্ট করলে তবেই সাবমিট করুন; Street Address বাধ্যতামূলক হলে স্কিপ করুন।
 
 ---
 
