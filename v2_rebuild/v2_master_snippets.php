@@ -355,6 +355,7 @@ add_action('wp_body_open', function() {
                     <a href="/residential-roofing/">Residential &#9662;</a>
                     <ul class="arc-dropdown">
                         <li><a href="/residential-roofing/" class="arc-dd-hub">Residential Roofing Hub</a></li>
+                        <li><a href="/residential-roofing/roof-replacement/">Full Roof Replacement</a></li>
                         <li><a href="/residential-roofing/metal-roofing/">Metal Roofing (Standing Seam &amp; R-Panel)</a></li>
                         <li><a href="/residential-roofing/class-4-impact-shingles/">Class 4 Impact Shingles (TDI-542)</a></li>
                     </ul>
@@ -364,6 +365,9 @@ add_action('wp_body_open', function() {
                     <ul class="arc-dropdown">
                         <li><a href="/storm-damage-roofing/" class="arc-dd-hub">Storm &amp; Hail Restoration Hub</a></li>
                         <li><a href="/storm-damage-roofing/free-hail-roof-inspection/">Free 21-Point Hail Inspection</a></li>
+                        <li><a href="/storm-damage-roofing/hail-damage-roof-repair/">Hail Damage Roof Repair</a></li>
+                        <li><a href="/storm-damage-roofing/wind-damage-roof-repair/">Wind Damage Roof Repair</a></li>
+                        <li><a href="/storm-damage-roofing/roof-insurance-claim-documentation/">Insurance Claim Docs (HB 2102)</a></li>
                         <li><a href="/2026/09/27/hail-damage-roof-repair-amarillo-guide/">Amarillo Hail Claim Guide</a></li>
                     </ul>
                 </li>
@@ -372,6 +376,9 @@ add_action('wp_body_open', function() {
                     <ul class="arc-dropdown">
                         <li><a href="/commercial-roofing/" class="arc-dd-hub">Commercial Roofing Hub</a></li>
                         <li><a href="/commercial-roofing/tpo-flat-roofing/">TPO Flat Roofing (60 &amp; 80-Mil)</a></li>
+                        <li><a href="/commercial-roofing/epdm-rubber-roofing/">EPDM Rubber Roofing</a></li>
+                        <li><a href="/commercial-roofing/commercial-roof-coatings/">Commercial Roof Coatings</a></li>
+                        <li><a href="/commercial-roofing/commercial-metal-roofing/">Commercial Metal Roofing</a></li>
                     </ul>
                 </li>
                 <li>
@@ -387,17 +394,20 @@ add_action('wp_body_open', function() {
                     <ul class="arc-dropdown">
                         <li><a href="/roof-leak-repair-amarillo/">Roof Leak Repair Amarillo</a></li>
                         <li><a href="/chimney-skylight-flashing-repair/">Chimney &amp; Skylight Flashing</a></li>
+                        <li><a href="/pipe-boot-roof-vent-repair/">Pipe Boot &amp; Vent Repair</a></li>
                     </ul>
                 </li>
                 <li>
                     <a href="/bushland-tx-roofing/">Areas &#9662;</a>
                     <ul class="arc-dropdown" style="left:auto;right:0;">
                         <li><a href="/" class="arc-dd-hub">Amarillo, TX (Home)</a></li>
+                        <li><a href="/southwest-amarillo-roofing/">Southwest Amarillo (79109/79119)</a></li>
                         <li><a href="/bushland-tx-roofing/">Bushland, TX (79012)</a></li>
                         <li><a href="/canyon-tx-roofing/">Canyon, TX (79015)</a></li>
                         <li><a href="/hereford-tx/">Hereford, TX (79045)</a></li>
                         <li><a href="/borger-tx-roofing/">Borger, TX (79007)</a></li>
                         <li><a href="/pampa-tx-roofing/">Pampa, TX (79065)</a></li>
+                        <li><a href="/dumas-tx-roofing/">Dumas, TX (79029)</a></li>
                         <li><a href="/about-us/" style="border-top:1px solid #F1F5F9;margin-top:4px;padding-top:10px;">About Our Network</a></li>
                         <li><a href="/contact/">Contact &amp; Free Inspection</a></li>
                     </ul>
