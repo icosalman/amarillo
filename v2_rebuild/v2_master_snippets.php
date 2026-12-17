@@ -306,7 +306,14 @@ add_action('template_redirect', function() {
         'residential-roofing/residential-roofing-amarillo-tx/feed' => '/residential-roofing/',
         'home/roof-ventilation-2/feed' => '/residential-roofing/',
         'home/flat-roof' => '/commercial-roofing/',
+        'home/roof-damage-after-a-storm' => '/storm-damage-roofing/',
+        'gutter-downspout' => '/gutter-installation/',
+        'siding/engineered-wood-siding-amarillo-texas-2' => '/siding/',
+        'residential-roofing/residential-roofing-amarillo-tx-webp' => '/residential-roofing/',
+        'storm-damage-roofing/hail-damage-roof-repair-amarillo-tx' => '/storm-damage-roofing/hail-damage-roof-repair/',
         'wp-content/uploads/*' => '/',
+        'wp-content/plugins/*' => '/',
+        'wp-content/*' => '/',
     ];
     if (isset($redirects[$uri])) {
         wp_safe_redirect(home_url($redirects[$uri]), 301);
