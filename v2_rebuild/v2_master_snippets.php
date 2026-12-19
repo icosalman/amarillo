@@ -308,6 +308,7 @@ add_action('template_redirect', function() {
         'home/flat-roof' => '/commercial-roofing/',
         'home/roof-damage-after-a-storm' => '/storm-damage-roofing/',
         'gutter-downspout' => '/gutter-installation/',
+        'gutter-installation/clog-free-gutter-guards-installation-amarillo-tx' => '/gutter-installation/',
         'siding/engineered-wood-siding-amarillo-texas-2' => '/siding/',
         'residential-roofing/residential-roofing-amarillo-tx-webp' => '/residential-roofing/',
         'storm-damage-roofing/hail-damage-roof-repair-amarillo-tx' => '/storm-damage-roofing/hail-damage-roof-repair/',
