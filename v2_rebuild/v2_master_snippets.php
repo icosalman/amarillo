@@ -608,6 +608,10 @@ add_action('wp_head', function() {
                 'https://www.crunchbase.com/organization/amarillo-roofing-contractor',
                 'https://issuu.com/amarilloroofingcontractor',
                 'https://wakelet.com/@amarilloroofingcontractor',
+                'https://www.brownbook.net/business/56192960/amarillo-roofing-contractor',
+                'https://www.hotfrog.com/company/AaJtTrotcJqzetEqhWUedQ/amarillo-roofing-contractor/amarillo/home-improvement',
+                'https://www.provenexpert.com/amarillo-roofing-contractor/',
+                'https://amarilloroofingcontractor.substack.com/',
             ],
             'address' => [
                 '@type' => 'PostalAddress',

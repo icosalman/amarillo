@@ -71,7 +71,8 @@
 | **About.me** | `about.me/amarilloroofing` টাইপ প্রোফাইল ও CTA লিংক | `https://about.me/amarilloroofingcontractor` |
 | **Medium** | অ্যাকাউন্ট খুলে *Amarillo Hail Claim Guide* এর সারাংশ পাবলিশ করে মূল গাইড ও হোমপেজে লিংক দিন | `https://medium.com/@amarilloroofingcontractor` (Article published: `.../b3e1c4645399`) |
 | **Crunchbase** | Organization Profile হিসেবে যোগ করুন (Location: Amarillo, TX) | `https://www.crunchbase.com/organization/amarillo-roofing-contractor` |
-| **Issuu / SlideShare** | আপনার *21-Point Hail Inspection Checklist* একটি ২-পৃষ্ঠার সুন্দর PDF বানিয়ে আপলোড করুন | `https://issuu.com/amarilloroofingcontractor` (Checklist PDF published) |
+| **Issuu / SlideShare / Scribd** | আপনার *21-Point Hail Inspection Checklist* PDF আপলোড করুন | `https://issuu.com/amarilloroofingcontractor` (Live), `https://www.scribd.com/document/1108922607/21-Point-Amarillo-Roof-Hail-Damage-Inspection-Checklist-Texas-HB-2102-Guide` (Live), `https://www.slideshare.net/slideshow/21-point-amarillo-roof-hail-damage-inspection-checklist-texas-hb-2102-guide/289637191` (Live) |
+| **Substack** | Amarillo Roof & Storm Guide পাবলিকেশন ও পোস্ট | `https://amarilloroofingcontractor.substack.com/` (Post live: `https://amarilloroofingcontractor.substack.com/p/why-amarillo-roofs-fail-early-6080`) |
 | **Wakelet / Linktree** | ব্র্যান্ডের সব পিলার ও সোশ্যাল প্রোফাইল একত্রে সাজিয়ে পাবলিক কালেকশন লিংক নিন | `https://wakelet.com/@amarilloroofingcontractor` (Collection: `https://wakelet.com/wake/MDAHC1885DUXUKrzLMKgL`) |
 
 ### Group C: Service-Area Business Directories (শুধু যেগুলো Street Address ছাড়া নেয়)
@@ -214,3 +215,21 @@
 2. **সপ্তাহ ১–২:** Group A + Group B-এর **১২–১৫টি প্রোফাইল ও Safe Citation** তৈরি করে তাদের লাইভ URL-গুলো এই লিস্টে সংরক্ষণ করে আমাকে দিন (আমি Schema `sameAs`-এ বসিয়ে দেব)।
 3. **সপ্তাহ ২ শেষের দিকে:** আমাকে জানালে আমরা সাইটের **Linkable Data Asset** ("2026 Amarillo Hail & Storm Tracker Guide") এবং **Wave 2** (পরের ৮–১০টি মানি পেজ ও ব্লগ) প্রস্তুত করা শুরু করব।
 4. **সপ্তাহ ৩ থেকে:** Wave 2 পাবলিশিং + উপরের Template 1–4 ব্যবহার করে সপ্তাহে ১০–১৫টি কোয়ালিটি লোকাল/ব্লগ আউটরিচ শুরু।
+
+---
+
+## ৯. প্রগ্রেস লগ (১৯ ডিসেম্বর ২০২৬ — \$0 বাজেট DA/PA রোডম্যাপ)
+
+* **ধাপ ১ (সম্পূর্ণ):**
+  * `Brownbook`, `Hotfrog`, `ProvenExpert` লাইভ ওয়েবসাইটের `sameAs` স্কিমায় যুক্ত ও ভেরিফায়েড (মোট ১৫টি লাইভ, প্লাস `Substack` কোডে যুক্ত)।
+  * **Bing Webmaster Tools** কানেক্টেড + Microsoft **IndexNow Plugin** ইনস্টল ও অটো-সাবমিশন চালু।
+* **ধাপ ২ (সম্পূর্ণ — ১৮টি হাই-DA এন্টিটি লাইভ):**
+  * **Scribd (DA 94):** `https://www.scribd.com/document/1108922607/21-Point-Amarillo-Roof-Hail-Damage-Inspection-Checklist-Texas-HB-2102-Guide`
+  * **SlideShare (DA 95):** `https://www.slideshare.net/slideshow/21-point-amarillo-roof-hail-damage-inspection-checklist-texas-hb-2102-guide/289637191`
+  * **Substack (DA 92):** `https://amarilloroofingcontractor.substack.com/p/why-amarillo-roofs-fail-early-6080`
+  * নতুন প্রফেশনাল আউটরিচ ইমেইল তৈরি: `salman@amarilloroofingcontractor.com`
+* **কম্পিটিটর অ্যানালাইসিস নোট:**
+  * টপ ৫ কম্পিটিটর (`kelleyroofingamarillo.com`, `andrusbrothersroofing.com`, `mayfieldroofinginc.com`, `rhynehart.com`, `blueridgeroof.com`) মূলত Amarillo Chamber, BBB, RCAT/TPBA ও ম্যানুফ্যাকচারার ডিরেক্টরির ওপর নির্ভরশীল (`blueridgeroof.com`-এর `wtamu.edu` স্পন্সর লিংক আছে), তবে কেউই Digital PR (Featured/Qwoted) বা এডিটোরিয়াল আউটরিচ করে না।
+* **পরবর্তী ধাপ (আগামী সেশন):**
+  * **ধাপ ৩:** Featured.com ও Qwoted-এ `salman@amarilloroofingcontractor.com` দিয়ে ফ্রি DA 50–80+ Digital PR উত্তর সাবমিট।
+  * **ধাপ ৪:** Amarillo-র ১০টি আসল Realtor / Insurance / Home Inspector ওয়েবসাইটে ফ্রি রিসোর্স লিংক আউটরিচ।
