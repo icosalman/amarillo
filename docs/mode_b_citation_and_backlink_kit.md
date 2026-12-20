@@ -231,5 +231,5 @@
 * **কম্পিটিটর অ্যানালাইসিস নোট:**
   * টপ ৫ কম্পিটিটর (`kelleyroofingamarillo.com`, `andrusbrothersroofing.com`, `mayfieldroofinginc.com`, `rhynehart.com`, `blueridgeroof.com`) মূলত Amarillo Chamber, BBB, RCAT/TPBA ও ম্যানুফ্যাকচারার ডিরেক্টরির ওপর নির্ভরশীল (`blueridgeroof.com`-এর `wtamu.edu` স্পন্সর লিংক আছে), তবে কেউই Digital PR (Featured/Qwoted) বা এডিটোরিয়াল আউটরিচ করে না।
 * **পরবর্তী ধাপ (আগামী সেশন):**
-  * **ধাপ ৩:** Featured.com ও Qwoted-এ `salman@amarilloroofingcontractor.com` দিয়ে ফ্রি DA 50–80+ Digital PR উত্তর সাবমিট।
-  * **ধাপ ৪:** Amarillo-র ১০টি আসল Realtor / Insurance / Home Inspector ওয়েবসাইটে ফ্রি রিসোর্স লিংক আউটরিচ।
+  * **ধাপ ৩ (২০ ডিসেম্বর ২০২৬ — শুরু সম্পন্ন):** Featured.com (`Monitor HARO` + `Journalist Requests`) অটোপাইলটে চালু; Qwoted পাবলিক প্রোফাইল লাইভ (`https://app.qwoted.com/sources/sayeed-salman`); ১ম পিচ সাবমিট (`Remodel Your Home` — ০ ক্রেডিট, ৭/৭ ক্রেডিট অক্ষত)।
+  * **ধাপ ৪ (২০ ডিসেম্বর ২০২৬ — Batch 1 সেন্ড ডান):** ৫টি আসল Amarillo বিজনেসে (`ennisinspections.com`, `greendooramarillo.com`, `blazeproperty.com`, `jbrebrokerage.com`, `minnixproperties.com`) `salman@amarilloroofingcontractor.com` থেকে কাস্টম ইমেইল সেন্ড সম্পন্ন (বিস্তারিত: `docs/step4_amarillo_outreach_batch1.md`)। ফলো-আপ তারিখ: ২৫ ডিসেম্বর ২০২৬। Batch 2 তারিখ: ২২ ডিসেম্বর ২০২৬।
