@@ -97,13 +97,13 @@ function arc_v2_get_seo_meta() {
             'img'   => "$imgBase/seamless-gutters-siding-amarillo.jpg",
         ],
         'bushland-tx-roofing' => [
-            'title' => 'Roofing Contractor Bushland TX (79012) | Ranch & Home',
-            'desc'  => 'Trusted roofing referrals in Bushland, TX (79012) for open-plains homes, ranches & shops. Class 4 shingles & 24-gauge metal roofs. (806) 699-8464.',
+            'title' => 'Bushland TX Roofing, Hail & Flat Roof Repair (79012)',
+            'desc'  => 'Trusted roofing referrals in Bushland, TX (79012) for hail damage repair, flat/TPO roofs, Class 4 shingles & 24-gauge metal. Free photo audit: (806) 699-8464.',
             'img'   => "$imgBase/standing-seam-metal-roof-panhandle.jpg",
         ],
         'canyon-tx-roofing' => [
-            'title' => 'Roofing Contractor Canyon TX (79015) | Hail & Shingles',
-            'desc'  => 'Reliable roofing in Canyon, TX & Randall County (79015). Protect homes near WTAMU & Palo Duro winds with Class 4 roofing. Call (806) 699-8464.',
+            'title' => 'Canyon TX Roofing & Hail Roof Replacement (79015)',
+            'desc'  => 'Reliable roofing & hail roof replacement in Canyon, TX & Randall County (79015). Protect homes near WTAMU & Palo Duro with Class 4 shingles. (806) 699-8464.',
             'img'   => "$imgBase/amarillo-roof-underlayment-craftsmanship.jpg",
         ],
         'hereford-tx' => [
@@ -112,8 +112,8 @@ function arc_v2_get_seo_meta() {
             'img'   => "$imgBase/standing-seam-metal-roof-panhandle.jpg",
         ],
         'borger-tx-roofing' => [
-            'title' => 'Roofing Contractor Borger TX (79007) | Storm & TPO',
-            'desc'  => 'Full-service roofing referrals in Borger, TX & Hutchinson County (79007). Urgent tarping, Class 4 shingles & commercial flat roofs. (806) 699-8464.',
+            'title' => 'Borger TX Roof Replacement, Metal & Storm Repair (79007)',
+            'desc'  => 'Roof replacement, storm repair & standing seam metal roofing in Borger, TX & Hutchinson County (79007). Urgent tarping & commercial TPO. (806) 699-8464.',
             'img'   => "$imgBase/amarillo-roof-underlayment-craftsmanship.jpg",
         ],
         'about-us' => [
@@ -204,8 +204,8 @@ function arc_v2_get_seo_meta() {
             'img'   => "$imgBase/hail-damage-roof-inspection-amarillo.jpg",
         ],
         'commercial-roofing/epdm-rubber-roofing' => [
-            'title' => 'EPDM Rubber Roof Repair Amarillo TX | Flat Roof Pros',
-            'desc'  => 'Stop commercial EPDM seam shrinkage, curb leaks & membrane splits in Amarillo. Seam tape repair, silicone recover & TPO replacement. (806) 699-8464.',
+            'title' => 'EPDM Rubber Roof Repair & Replacement Amarillo TX',
+            'desc'  => 'Commercial EPDM rubber roof repair & replacement in Amarillo, TX. Stop seam shrinkage, curb leaks & splits with silicone recover or TPO. (806) 699-8464.',
             'img'   => 'https://amarilloroofingcontractor.com/wp-content/uploads/2026/12/wave2_epdm_rubber_roof.jpg',
         ],
         'commercial-roofing/commercial-roof-coatings' => [
@@ -312,6 +312,8 @@ add_action('template_redirect', function() {
         'siding/engineered-wood-siding-amarillo-texas-2' => '/siding/',
         'residential-roofing/residential-roofing-amarillo-tx-webp' => '/residential-roofing/',
         'storm-damage-roofing/hail-damage-roof-repair-amarillo-tx' => '/storm-damage-roofing/hail-damage-roof-repair/',
+        'home/epdm-roofing-2' => '/commercial-roofing/epdm-rubber-roofing/',
+        'commercial-roofing/commercial-roofing-services-amarillo-tx' => '/commercial-roofing/',
         'wp-content/uploads/*' => '/',
         'wp-content/plugins/*' => '/',
         'wp-content/*' => '/',
