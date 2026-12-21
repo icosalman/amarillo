@@ -314,6 +314,14 @@ add_action('template_redirect', function() {
         'storm-damage-roofing/hail-damage-roof-repair-amarillo-tx' => '/storm-damage-roofing/hail-damage-roof-repair/',
         'home/epdm-roofing-2' => '/commercial-roofing/epdm-rubber-roofing/',
         'commercial-roofing/commercial-roofing-services-amarillo-tx' => '/commercial-roofing/',
+        'siding/energy-efficient-siding-amarillo-tx-home' => '/siding/',
+        'home/siding-3' => '/siding/',
+        'home/gutter-downspouts' => '/gutter-installation/',
+        'home/gutter-downspouts-2' => '/gutter-installation/',
+        'home/flat-roof-webp' => '/commercial-roofing/',
+        'home/tpo-roofing-2' => '/commercial-roofing/tpo-flat-roofing/',
+        'home/roof-installation-2' => '/residential-roofing/roof-replacement/',
+        'home/roof-repair-2' => '/emergency-roof-repair/',
         'wp-content/uploads/*' => '/',
         'wp-content/plugins/*' => '/',
         'wp-content/*' => '/',
@@ -324,6 +332,15 @@ add_action('template_redirect', function() {
     }
     if (is_author()) {
         wp_safe_redirect(home_url('/'), 301);
+        exit;
+    }
+    if (is_attachment()) {
+        global $post;
+        $parentUrl = ($post && !empty($post->post_parent)) ? get_permalink($post->post_parent) : home_url('/');
+        if (!$parentUrl || is_wp_error($parentUrl)) {
+            $parentUrl = home_url('/');
+        }
+        wp_safe_redirect($parentUrl, 301);
         exit;
     }
 });
@@ -918,6 +935,8 @@ add_filter('the_content', function($content) {
                 ['/roof-leak-repair-amarillo/', 'Thermal Leak Trace', 'Roof Leak Repair Amarillo TX'],
                 ['/chimney-skylight-flashing-repair/', '26-Ga Step Flashing', 'Chimney &amp; Skylight Flashing'],
                 ['/pampa-tx-roofing/', 'Gray County (79065)', 'Roofing Contractor Pampa TX'],
+                ['/dumas-tx-roofing/', 'Moore County (79029)', 'Roofing Contractor Dumas TX'],
+                ['/southwest-amarillo-roofing/', '79119 / 79124', 'Southwest Amarillo Roofing'],
             ],
         ],
         'emergency-roof-repair' => [
@@ -932,8 +951,9 @@ add_filter('the_content', function($content) {
         'residential-roofing' => [
             'heading' => 'Specialized Residential Roofing Systems for Amarillo Homes',
             'cards' => [
-                ['/residential-roofing/metal-roofing/', '140 MPH WIND RATED', '24-Ga Standing Seam &amp; R-Panel Metal'],
+                ['/residential-roofing/roof-replacement/', 'FULL TEAR-OFF', 'Complete Roof Replacement Amarillo TX'],
                 ['/residential-roofing/class-4-impact-shingles/', 'TDI-542 CREDIT', 'UL 2218 Class 4 Impact Shingles'],
+                ['/residential-roofing/metal-roofing/', '140 MPH WIND RATED', '24-Ga Standing Seam &amp; R-Panel Metal'],
                 ['/chimney-skylight-flashing-repair/', 'LEAK PREVENTION', 'Chimney &amp; Skylight Flashing Repair'],
                 ['/storm-damage-roofing/free-hail-roof-inspection/', 'FREE INSPECTION', 'Free 21-Point Hail Roof Audit'],
             ],
@@ -941,19 +961,21 @@ add_filter('the_content', function($content) {
         'storm-damage-roofing' => [
             'heading' => 'Specialized Storm &amp; Hail Claim Services in Amarillo',
             'cards' => [
+                ['/storm-damage-roofing/hail-damage-roof-repair/', '10x10 TEST AUDIT', 'Hail Damage Roof Repair Amarillo TX'],
+                ['/storm-damage-roofing/wind-damage-roof-repair/', '60-80 MPH GUSTS', 'Wind Damage Roof Repair Amarillo TX'],
                 ['/storm-damage-roofing/free-hail-roof-inspection/', 'STEP 1: EVIDENCE', 'Free 21-Point Hail Roof Inspection'],
+                ['/storm-damage-roofing/roof-insurance-claim-documentation/', 'TEXAS HB 2102', 'Roof Insurance Claim Documentation'],
                 ['/emergency-roof-repair/roof-tarping/', 'URGENT MITIGATION', 'Emergency Roof Tarping (2-4 Hrs)'],
-                ['/residential-roofing/class-4-impact-shingles/', 'TDI-542 UPGRADE', 'Class 4 Impact-Resistant Shingles'],
-                ['/pampa-tx-roofing/', 'GRAY COUNTY', 'Pampa TX (79065) Storm Roofing'],
             ],
         ],
         'commercial-roofing' => [
             'heading' => 'Specialized Commercial Flat Roof Systems in Amarillo',
             'cards' => [
                 ['/commercial-roofing/tpo-flat-roofing/', 'FM I-90 &amp; R-30', '60-Mil &amp; 80-Mil Commercial TPO Roofing'],
+                ['/commercial-roofing/epdm-rubber-roofing/', 'RUBBER FLAT ROOFS', 'EPDM Rubber Roof Repair &amp; Replacement'],
+                ['/commercial-roofing/commercial-roof-coatings/', 'SAVE 40-60%', '100% Silicone Commercial Roof Coatings'],
+                ['/commercial-roofing/commercial-metal-roofing/', 'R-PANEL &amp; RETROFIT', 'Commercial Metal Roofing Amarillo TX'],
                 ['/storm-damage-roofing/free-hail-roof-inspection/', 'COMMERCIAL AUDIT', 'Free 21-Point Hail Roof Inspection'],
-                ['/emergency-roof-repair/active-roof-leak-repair/', 'URGENT RESPONSE', 'Same-Day Commercial Leak Repair'],
-                ['/roof-leak-repair-amarillo/', 'DIAGNOSTICS', 'Thermal Roof Leak Detection'],
             ],
         ],
         'gutter-installation' => [
@@ -988,3 +1010,19 @@ add_filter('the_content', function($content) {
     $html .= '</div></div></div>';
     return $content . $html;
 }, 25);
+
+add_action('rest_api_init', function() {
+    register_rest_route('arc/v1', '/purge-cache', [
+        'methods' => 'POST',
+        'permission_callback' => function() {
+            return current_user_can('manage_options');
+        },
+        'callback' => function() {
+            if (function_exists('wp_cache_flush')) {
+                wp_cache_flush();
+            }
+            do_action('litespeed_purge_all');
+            return ['purged' => true, 'timestamp' => gmdate('c')];
+        },
+    ]);
+});
